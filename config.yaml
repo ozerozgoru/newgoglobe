@@ -29,10 +29,11 @@ pillars:
   - {id: science_space, name: "Bilim ve uzay", weight: 4}
   - {id: good_news, name: "İyi haber", weight: 3}
 
-claude:
-  model: "claude-sonnet-5-5"
-  use_web_search: true      # gerçekleri kaynakla doğrulamak için
-  max_tokens: 4000
+llm:
+  # Ücretsiz: Google AI Studio (Gemini) anahtarı. Yedek olarak GROQ_API_KEY varsa Groq kullanılır.
+  gemini_model: "gemini-flash-latest"
+  groq_model: "openai/gpt-oss-120b"
+  use_web_search: true      # Google arama ile doğrulama; ücretsiz kotada yoksa aramasız devam eder
 
 images:
   provider: "pexels"         # pexels | ai (ai için images.py içindeki fonksiyonu doldur)
@@ -55,7 +56,9 @@ instagram:
   post_story: true           # gönderinin kapağını hikaye olarak da paylaş
 
 tiktok:
-  enabled: true
+  # Ücretsiz kurulumda kapalı: TikTok foto API'si doğrulanmış alan adı ister.
+  # Şimdilik TikTok'a görselleri telefondan elle at (queue klasöründen indir).
+  enabled: false
   # DIRECT_POST: denetimden geçmiş uygulama gerekir (yoksa gönderiler gizli kalır)
   # MEDIA_UPLOAD: taslak olarak TikTok gelen kutuna düşer, tek dokunuşla yayınlarsın
   post_mode: "MEDIA_UPLOAD"
@@ -63,7 +66,7 @@ tiktok:
   auto_add_music: true
 
 storage:
-  # Görseller herkese açık URL'den çekilir. Cloudflare R2 (S3 uyumlu) önerilir.
-  # TikTok PULL_FROM_URL için bu alan adını TikTok geliştirici panelinde doğrulaman gerekir.
+  provider: "jsdelivr"       # ücretsiz; depo herkese açık olmalı. Alternatif: s3 (Cloudflare R2)
+  github_repo: "ozerozgoru/newgoglobe"
   public_base_url: "https://cdn.newgoglobe.com"
   bucket: "newgoglobe"

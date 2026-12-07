@@ -1,4 +1,4 @@
-"""Claude API ile günün gönderi planlarını üretir (konu, başlık, kareler, açıklama, hikaye anketi)."""
+"""Ücretsiz LLM (Gemini, yedek Groq) ile günün gönderi planlarını üretir (konu, başlık, kareler, açıklama, hikaye anketi)."""
 from __future__ import annotations
 
 import json
@@ -9,7 +9,8 @@ import requests
 
 from common import CFG, DATA, env, log, read_json, write_json
 
-API_URL = "https://api.anthropic.com/v1/messages"
+GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
 
 SYSTEM = """Sen "NewGo Globe" adlı Türkçe Instagram/TikTok keşif hesabının baş editörüsün.
 Kitle: 18-40 yaş, Türkiye. Ton: merak uyandıran, samimi, "siz" hitabı, abartısız, doğru.
@@ -66,7 +67,6 @@ def _extract_json(text: str) -> dict:
 
 
 def generate_post(pillar: dict, avoid: list[str]) -> dict:
-    c = CFG["claude"]
     n_slides = random.randint(CFG["render"]["slides_min"], CFG["render"]["slides_max"])
     user = (
         f"Sütun: {pillar['name']} (id: {pillar['id']}).\n"
@@ -74,30 +74,57 @@ def generate_post(pillar: dict, avoid: list[str]) -> dict:
         f"Daha önce işlenen konular, TEKRARLAMA: {', '.join(avoid[-60:]) or 'yok'}.\n"
         "Bu hafta ilgi çekecek, az bilinen ama doğrulanabilir bir konu seç ve gönderiyi üret."
     )
-    body = {
-        "model": c["model"],
-        "max_tokens": c["max_tokens"],
-        "system": SYSTEM,
-        "messages": [{"role": "user", "content": user}],
-    }
-    if c.get("use_web_search"):
-        body["tools"] = [{"type": "web_search_20250305", "name": "web_search", "max_uses": 5}]
-
-    r = requests.post(
-        API_URL,
-        headers={
-            "x-api-key": env("ANTHROPIC_API_KEY"),
-            "anthropic-version": "2023-06-01",
-            "content-type": "application/json",
-        },
-        json=body,
-        timeout=300,
-    )
-    r.raise_for_status()
-    text = "".join(b.get("text", "") for b in r.json()["content"] if b.get("type") == "text")
+    text = ask_llm(user)
     post = _extract_json(text)
     validate(post)
     return post
+
+
+def ask_gemini(user: str) -> str:
+    c = CFG["llm"]
+    body = {
+        "systemInstruction": {"parts": [{"text": SYSTEM}]},
+        "contents": [{"role": "user", "parts": [{"text": user}]}],
+        "generationConfig": {"temperature": 0.9, "maxOutputTokens": 8192},
+    }
+    url = GEMINI_URL.format(model=c["gemini_model"])
+    headers = {"x-goog-api-key": env("GEMINI_API_KEY"), "Content-Type": "application/json"}
+    if c.get("use_web_search"):
+        r = requests.post(url, headers=headers, json={**body, "tools": [{"google_search": {}}]}, timeout=180)
+        if r.ok:
+            return _gemini_text(r.json())
+        log.warning("Gemini web araması kullanılamadı (%s), aramasız deneniyor", r.status_code)
+    r = requests.post(url, headers=headers, json=body, timeout=180)
+    r.raise_for_status()
+    return _gemini_text(r.json())
+
+
+def _gemini_text(data: dict) -> str:
+    parts = data["candidates"][0]["content"]["parts"]
+    return "".join(p.get("text", "") for p in parts)
+
+
+def ask_groq(user: str) -> str:
+    r = requests.post(
+        GROQ_URL,
+        headers={"Authorization": f"Bearer {env('GROQ_API_KEY')}"},
+        json={"model": CFG["llm"]["groq_model"], "temperature": 0.9,
+              "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": user}]},
+        timeout=180,
+    )
+    r.raise_for_status()
+    return r.json()["choices"][0]["message"]["content"]
+
+
+def ask_llm(user: str) -> str:
+    """Önce Gemini (ücretsiz), olmazsa GROQ_API_KEY varsa Groq (ücretsiz)."""
+    try:
+        return ask_gemini(user)
+    except Exception as e:  # noqa: BLE001
+        if not env("GROQ_API_KEY", required=False):
+            raise
+        log.warning("Gemini başarısız (%s), Groq'a geçiliyor", e)
+        return ask_groq(user)
 
 
 def validate(post: dict) -> None:
