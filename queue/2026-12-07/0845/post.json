@@ -1,0 +1,139 @@
+{
+  "topic": "Tokyo vs Reykjavik Şehir Planlaması",
+  "pillar": "comparison",
+  "cover_headline": "Zıt kutuplardaki *iki model*: Tokyo ve Reykjavik",
+  "cover_image_query": "split screen tokyo neon tokyo street and reykjavik colorful houses",
+  "slides": [
+    {
+      "title": "İki Farklı Dünya",
+      "text": "Japonya'nın mega kenti Tokyo ile İzlanda'nın başkenti Reykjavik, nüfus ve coğrafya olarak taban tabana zıt iki yerleşim yeri. Biri milyonları barındırırken diğeri doğayla iç içe.",
+      "image_query": "tokyo skyline vs reykjavik mountains aerial view",
+      "source_url": "https://www.britannica.com/place/Tokyo"
+    },
+    {
+      "title": "Nüfus ve Ölçek",
+      "text": "Tokyo metropolü yaklaşık 37 milyon insana ev sahipliği yapıyor. Reykjavik ise tüm ülkenin kalbi olmasına rağmen sadece 135 bin civarı nüfusa sahip.",
+      "image_query": "crowded tokyo pedestrian crossing shibuya",
+      "source_url": "https://www.statista.com/statistics/279116/number-of-inhabitants-in-tokyo/"
+    },
+    {
+      "title": "Isınma ve Enerji",
+      "text": "Reykjavik, dünyanın ilk tamamen yenilenebilir enerjiyle ısınan başkenti. Şehir, evleri ısıtmak için doğrudan yer altındaki volkanik sıcak suları kullanıyor.",
+      "image_query": "reykjavik geothermal power plant steam landscape",
+      "source_url": "https://www.or.is/en/"
+    },
+    {
+      "title": "Tokyo'da Akıllı Altyapı",
+      "text": "Tokyo ise olası afetler için yer altında devasa su sarnıçları barındırıyor. Şehir, dünyanın en yoğun nüfusuna rağmen dünyanın en düşük suç oranlarından birine sahip.",
+      "image_query": "tokyo underground flood control facility architecture",
+      "source_url": "https://www.japan.travel/en/destinations/kanto/tokyo/"
+    },
+    {
+      "title": "Ulaşım Alışkanlıkları",
+      "text": "Tokyo saniyesinde bile aksamayan devasa bir tren ağına sahipken, Reykjavik'te toplu taşıma olsa bile halkın büyük kısmı özel araç kullanmayı tercih ediyor.",
+      "image_query": "tokyo train station rush hour platforms",
+      "source_url": "https://www.japan-guide.com/e/e2017.html"
+    },
+    {
+      "title": "Mimari ve Dikey Yaşam",
+      "text": "Tokyo gökdelenleriyle dikey olarak büyürken, Reykjavik'in silüeti tarihi renkli evleri korumak adına alçak katlı mimariyle şekilleniyor.",
+      "image_query": "reykjavik colorful wooden houses church in background",
+      "source_url": "https://guidetoiceland.is/travel-iceland/drive/reykjavik"
+    },
+    {
+      "title": "Gıda ve Yerel Üretim",
+      "text": "Tokyo dünya mutfaklarının merkeziyken, Reykjavik jeotermal seralarda İzlanda iklimine rağmen yıl boyunca taze domates ve salatalık üretiyor.",
+      "image_query": "greenhouse farming iceland tomatoes",
+      "source_url": "https://www.icelandthecoolestplace.com/"
+    },
+    {
+      "title": "Şehir Yaşamı Dengesi",
+      "text": "Biri teknolojinin ve kalabalığın merkezi, diğeri sessizliğin ve doğanın başkenti. İkisi de kendi ölçeklerinde dünyanın en yaşanabilir yerleri arasında gösteriliyor.",
+      "image_query": "tokyo night street neon lights vs reykjavik northern lights",
+      "source_url": "https://www.numbeo.com/quality-of-life/"
+    }
+  ],
+  "caption": "Farklı coğrafyalar, bambaşka çözümler... Biri teknolojinin sınırlarını zorlarken diğeri tamamen doğayla uyumlu bir yaşam kurmuş durumda. Siz hangi şehirde yaşamak isterdiniz?\n\nKaydet, sonra tekrar bak.\n\nSence hangi model geleceğe daha uygun?",
+  "hashtags": [
+    "#Tokyo",
+    "#Reykjavik",
+    "#Seyahat",
+    "#Travel",
+    "#Mimari",
+    "#Architecture",
+    "#NewGoGlobe",
+    "#Keşfet",
+    "#Dünya"
+  ],
+  "story_poll": {
+    "question": "Hangi şehirde yaşamak isterdin?",
+    "options": [
+      "Tokyo (Mega Kent)",
+      "Reykjavik (Doğa)"
+    ]
+  },
+  "tiktok_title": "Zıt kutuplardaki iki model: Tokyo vs Reykjavik",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "r-q",
+      "url": "https://pixabay.com/photos/tokyo-japan-city-skyscraper-put-up-9593234/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "hdscpt",
+      "url": "https://pixabay.com/photos/city-tokyo-panorama-buildings-6149846/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "sofi5t",
+      "url": "https://pixabay.com/photos/japan-asia-neon-streetm-city-4141581/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Tilgnerpictures",
+      "url": "https://pixabay.com/photos/winter-train-travel-4521532/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "konpik",
+      "url": "https://pixabay.com/photos/cityscape-architecture-building-9567180/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Chuotanhls",
+      "url": "https://pixabay.com/photos/woman-beauty-outdoors-railway-girl-8509279/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Jupilu",
+      "url": "https://pixabay.com/photos/traditional-ao-dai-vietnam-couple-10119096/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "MilatulUlfa",
+      "url": "https://pixabay.com/photos/hydroponic-cherry-tomatoes-3543644/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "yoonason23",
+      "url": "https://pixabay.com/photos/street-city-japan-dusk-shinjuku-6884533/"
+    }
+  ],
+  "sources": [
+    "https://guidetoiceland.is/travel-iceland/drive/reykjavik",
+    "https://www.britannica.com/place/Tokyo",
+    "https://www.icelandthecoolestplace.com/",
+    "https://www.japan-guide.com/e/e2017.html",
+    "https://www.japan.travel/en/destinations/kanto/tokyo/",
+    "https://www.numbeo.com/quality-of-life/",
+    "https://www.or.is/en/",
+    "https://www.statista.com/statistics/279116/number-of-inhabitants-in-tokyo/"
+  ],
+  "final_caption": "Farklı coğrafyalar, bambaşka çözümler... Biri teknolojinin sınırlarını zorlarken diğeri tamamen doğayla uyumlu bir yaşam kurmuş durumda. Siz hangi şehirde yaşamak isterdiniz?\n\nKaydet, sonra tekrar bak.\n\nSence hangi model geleceğe daha uygun?\n\n📷 Chuotanhls (Pixabay), Jupilu (Pixabay), MilatulUlfa (Pixabay), Tilgnerpictures (Pixabay), hdscpt (Pixabay), konpik (Pixabay), r-q (Pixabay), sofi5t (Pixabay), yoonason23 (Pixabay)\nKaynak: britannica.com, guidetoiceland.is, icelandthecoolestplace.com, japan-guide.com, japan.travel, numbeo.com, or.is, statista.com\n\n#Tokyo #Reykjavik #Seyahat #Travel #Mimari #Architecture #NewGoGlobe #Keşfet #Dünya",
+  "slot": "08:45",
+  "approved": true,
+  "instagram": null,
+  "tiktok": null,
+  "ai_generated": false
+}
