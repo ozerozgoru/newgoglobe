@@ -81,22 +81,35 @@ def generate_post(pillar: dict, avoid: list[str]) -> dict:
 
 
 def ask_gemini(user: str) -> str:
+    """Ücretsiz Gemini. Yoğunluk (429/503) ve zaman aşımında bekleyip tekrar dener, sonra yedek modele geçer."""
+    import time
+
     c = CFG["llm"]
     body = {
         "systemInstruction": {"parts": [{"text": SYSTEM}]},
         "contents": [{"role": "user", "parts": [{"text": user}]}],
-        "generationConfig": {"temperature": 0.9, "maxOutputTokens": 8192},
+        "generationConfig": {"temperature": 0.9, "maxOutputTokens": 8192,
+                             "responseMimeType": "application/json"},
     }
-    url = GEMINI_URL.format(model=c["gemini_model"])
-    headers = {"x-goog-api-key": env("GEMINI_API_KEY"), "Content-Type": "application/json"}
     if c.get("use_web_search"):
-        r = requests.post(url, headers=headers, json={**body, "tools": [{"google_search": {}}]}, timeout=180)
-        if r.ok:
-            return _gemini_text(r.json())
-        log.warning("Gemini web araması kullanılamadı (%s), aramasız deneniyor", r.status_code)
-    r = requests.post(url, headers=headers, json=body, timeout=180)
-    r.raise_for_status()
-    return _gemini_text(r.json())
+        body["tools"] = [{"google_search": {}}]
+        body["generationConfig"].pop("responseMimeType")
+    headers = {"x-goog-api-key": env("GEMINI_API_KEY"), "Content-Type": "application/json"}
+    last = None
+    for model in c["gemini_models"]:
+        for attempt in range(3):
+            try:
+                r = requests.post(GEMINI_URL.format(model=model), headers=headers, json=body, timeout=120)
+                if r.status_code in (429, 500, 503):
+                    raise RuntimeError(f"{model} meşgul ({r.status_code})")
+                r.raise_for_status()
+                return _gemini_text(r.json())
+            except Exception as e:  # noqa: BLE001
+                last = e
+                wait = 15 * (attempt + 1)
+                log.warning("Gemini %s denemesi %d başarısız: %s — %ds bekleniyor", model, attempt + 1, e, wait)
+                time.sleep(wait)
+    raise RuntimeError(f"Gemini yanıt vermedi: {last}")
 
 
 def _gemini_text(data: dict) -> str:
@@ -140,7 +153,7 @@ def generate_day(n: int) -> list[dict]:
     avoid = recent_topics()
     posts = []
     for pillar in pick_pillars(n):
-        for attempt in range(3):
+        for attempt in range(2):
             try:
                 post = generate_post(pillar, avoid)
                 avoid.append(post["topic"])
@@ -150,7 +163,9 @@ def generate_day(n: int) -> list[dict]:
             except Exception as e:  # noqa: BLE001
                 log.warning("Üretim denemesi %d başarısız (%s): %s", attempt + 1, pillar["id"], e)
         else:
-            raise RuntimeError(f"{pillar['id']} için gönderi üretilemedi")
+            log.error("%s için gönderi üretilemedi, atlanıyor", pillar["id"])
+    if not posts:
+        raise RuntimeError("Hiç gönderi üretilemedi")
     return posts
 
 

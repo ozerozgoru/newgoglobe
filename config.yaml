@@ -31,9 +31,9 @@ pillars:
 
 llm:
   # Ücretsiz: Google AI Studio (Gemini) anahtarı. Yedek olarak GROQ_API_KEY varsa Groq kullanılır.
-  gemini_model: "gemini-flash-latest"
+  gemini_models: ["gemini-flash-latest", "gemini-flash-lite-latest"]   # sırayla denenir
   groq_model: "openai/gpt-oss-120b"
-  use_web_search: true      # Google arama ile doğrulama; ücretsiz kotada yoksa aramasız devam eder
+  use_web_search: false     # ücretsiz kotada Google arama yok (429); ücretli anahtarla true yapılabilir
 
 images:
   provider: "pixabay"        # pixabay | pexels | ai (ai için images.py içindeki fonksiyonu doldur)
