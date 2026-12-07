@@ -51,8 +51,15 @@ def tokens(text: str) -> list[tuple[str, bool]]:
     """'Dünyanın *en soğuk* köyü' -> [(Dünyanın,False),(en,True),(soğuk,True),(köyü,False)]"""
     out = []
     for part in re.split(r"(\*[^*]+\*)", text):
+        if not part:
+            continue
         hl = part.startswith("*") and part.endswith("*")
-        for w in part.strip("*").split():
+        words = part.strip("*").split()
+        if words and out and not hl and not part[0].isspace():
+            # "*iki model*:" -> ":" bir önceki kelimeye yapışık kalsın
+            prev, prev_hl = out.pop()
+            out.append((prev + words.pop(0), prev_hl))
+        for w in words:
             out.append((w, hl))
     return out
 

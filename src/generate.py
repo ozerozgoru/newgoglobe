@@ -22,8 +22,10 @@ Kurallar:
   Vurgulanacak 1-3 kelimeyi *yıldız* içine al (ör: "Dünyanın *en soğuk* köyünde hayat").
 - Başka hesapların başlıklarını kopyalama; özgün yaz.
 - Kare metinleri kısa: başlık en fazla 45 karakter, açıklama en fazla 160 karakter.
-- image_query İngilizce olsun ve stok fotoğraf sitesinde bulunabilecek somut bir sahne tarif etsin
-  (ör: "yakutsk winter street fog", "japanese school lunch classroom"). Gerçek kişi adı kullanma.
+- image_query: Pixabay'de aranacak 1-3 İngilizce kelime. Önce yerin/nesnenin ADI, sonra tür
+  (ör: "Dallol Ethiopia", "Svalbard mountains", "seed vault", "Tokyo skyline"). Soyut kavram,
+  duygu, insan portresi veya "woman/man/people" YAZMA; görsel o karede anlatılan şeyi göstermeli.
+  Kapak için en çarpıcı, konuyu tek bakışta anlatan sahneyi seç. Gerçek kişi adı kullanma.
 - Siyaset, trajedi istismarı, sağlık tavsiyesi ve komplo teorisi yok.
 - Açıklamanın ilk satırı kanca, sonra 2-3 cümle, sonra "Kaydet, sonra tekrar bak." ve soru.
 - 8-12 Türkçe+İngilizce karışık hashtag.
@@ -97,9 +99,9 @@ def ask_gemini(user: str) -> str:
     headers = {"x-goog-api-key": env("GEMINI_API_KEY"), "Content-Type": "application/json"}
     last = None
     for model in c["gemini_models"]:
-        for attempt in range(3):
+        for attempt in range(2):
             try:
-                r = requests.post(GEMINI_URL.format(model=model), headers=headers, json=body, timeout=120)
+                r = requests.post(GEMINI_URL.format(model=model), headers=headers, json=body, timeout=75)
                 if r.status_code in (429, 500, 503):
                     raise RuntimeError(f"{model} meşgul ({r.status_code})")
                 r.raise_for_status()
@@ -130,14 +132,19 @@ def ask_groq(user: str) -> str:
 
 
 def ask_llm(user: str) -> str:
-    """Önce Gemini (ücretsiz), olmazsa GROQ_API_KEY varsa Groq (ücretsiz)."""
-    try:
-        return ask_gemini(user)
-    except Exception as e:  # noqa: BLE001
-        if not env("GROQ_API_KEY", required=False):
-            raise
-        log.warning("Gemini başarısız (%s), Groq'a geçiliyor", e)
-        return ask_groq(user)
+    """Sıra config.yaml > llm.order: varsayılan önce Groq (hızlı, ücretsiz), sonra Gemini (ücretsiz)."""
+    funcs = {"groq": (ask_groq, "GROQ_API_KEY"), "gemini": (ask_gemini, "GEMINI_API_KEY")}
+    last = None
+    for name in CFG["llm"].get("order", ["groq", "gemini"]):
+        fn, key = funcs[name]
+        if not env(key, required=False):
+            continue
+        try:
+            return fn(user)
+        except Exception as e:  # noqa: BLE001
+            last = e
+            log.warning("%s başarısız (%s), sıradakine geçiliyor", name, e)
+    raise RuntimeError(f"Hiçbir dil modeli yanıt vermedi: {last}")
 
 
 def validate(post: dict) -> None:

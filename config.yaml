@@ -30,8 +30,9 @@ pillars:
   - {id: good_news, name: "İyi haber", weight: 3}
 
 llm:
+  order: ["groq", "gemini"]   # önce Groq (hızlı), olmazsa Gemini
   # Ücretsiz: Google AI Studio (Gemini) anahtarı. Yedek olarak GROQ_API_KEY varsa Groq kullanılır.
-  gemini_models: ["gemini-flash-latest", "gemini-flash-lite-latest"]   # sırayla denenir
+  gemini_models: ["gemini-flash-lite-latest", "gemini-flash-latest"]   # sırayla denenir
   groq_model: "openai/gpt-oss-120b"
   use_web_search: false     # ücretsiz kotada Google arama yok (429); ücretli anahtarla true yapılabilir
 
