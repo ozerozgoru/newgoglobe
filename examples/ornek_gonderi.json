@@ -1,0 +1,17 @@
+{
+  "topic": "Oymyakon",
+  "pillar": "extreme_places",
+  "cover_headline": "Termometrenin *-67°C* gösterdiği köyde hayat nasıl?",
+  "cover_image_query": "snowy village fog winter",
+  "slides": [
+    {"title": "Dünyanın en soğuk köyü", "text": "Sibirya'daki Oymyakon'da 1933'te -67,7°C ölçüldü. Kuzey Yarımküre'de kalıcı yerleşimdeki en düşük sıcaklık.", "image_query": "siberia village", "source_url": "https://en.wikipedia.org/wiki/Oymyakon"},
+    {"title": "Arabalar hiç kapatılmıyor", "text": "Motor durursa yakıt donabiliyor. Sürücüler aracı gün boyu çalışır halde bırakıyor ya da ısıtmalı garajda tutuyor.", "image_query": "car snow", "source_url": "https://en.wikipedia.org/wiki/Oymyakon"},
+    {"title": "Okul ancak -52°C'de tatil", "text": "Çocuklar soğuk -50'lere inene kadar okula gidiyor. Sınıflar odun ve kömürle ısıtılıyor.", "image_query": "school winter", "source_url": "https://en.wikipedia.org/wiki/Oymyakon"},
+    {"title": "Sebze yok, et ve balık var", "text": "Toprak yıl boyu donuk olduğu için tarım neredeyse imkânsız. Ren geyiği eti ve donmuş balık sofranın temeli.", "image_query": "frozen fish", "source_url": "https://en.wikipedia.org/wiki/Oymyakon"},
+    {"title": "Yazın +30°C olabiliyor", "text": "Kışla yaz arasındaki fark 100 dereceye yaklaşıyor; bu, dünyadaki en uç sıcaklık farklarından biri.", "image_query": "siberia summer", "source_url": "https://en.wikipedia.org/wiki/Oymyakon"}
+  ],
+  "caption": "Burada dışarı çıkmadan önce 15 dakika giyiniyorsunuz.\n\nOymyakon, Kuzey Yarımküre'nin en soğuk yerleşim yeri. Peki insanlar burada nasıl yaşıyor?\n\nKaydet, sonra tekrar bak. Sen -50°C'de bir gün dayanabilir miydin?",
+  "hashtags": ["#newgoglobe", "#oymyakon", "#sibirya", "#ilginçbilgiler", "#keşfet", "#dünya", "#coldestvillage", "#travel"],
+  "story_poll": {"question": "-50°C'de bir gün dayanır mıydın?", "options": ["Kesinlikle", "Asla"]},
+  "tiktok_title": "Dünyanın en soğuk köyünde hayat"
+}
