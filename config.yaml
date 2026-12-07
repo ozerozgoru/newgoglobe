@@ -36,7 +36,7 @@ llm:
   use_web_search: true      # Google arama ile doğrulama; ücretsiz kotada yoksa aramasız devam eder
 
 images:
-  provider: "pexels"         # pexels | ai (ai için images.py içindeki fonksiyonu doldur)
+  provider: "pixabay"        # pixabay | pexels | ai (ai için images.py içindeki fonksiyonu doldur)
   min_width: 1080
 
 render:
