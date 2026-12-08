@@ -1,0 +1,128 @@
+{
+  "topic": "Venüs Süperrotasyonu",
+  "pillar": "science_space",
+  "cover_headline": "Venüs’ün *hızlı* dönen atmosferinin gizemi",
+  "cover_image_query": "Venus clouds",
+  "slides": [
+    {
+      "title": "Venüs Atmosferi: Yoğun ve Asitli",
+      "text": "Venüs, %96 karbondioksit ve sülfür asidi bulutlarıyla Dünya'dan çok farklı bir atmosfer taşır.",
+      "image_query": "Venus atmosphere",
+      "source_url": "https://solarsystem.nasa.gov/planets/venus/facts/"
+    },
+    {
+      "title": "Super-rotasyon Nedir?",
+      "text": "Atmosferin, gezegenin kendi ekseninden çok daha hızlı, batıdan doğuya doğru dönmesi fenomenine denir.",
+      "image_query": "Venus wind pattern",
+      "source_url": "https://www.esa.int/Science_Exploration/Space_Science/Venus_super-rotation"
+    },
+    {
+      "title": "Uzay Araçları Nasıl Ölçtü?",
+      "text": "Pioneer Venus, Venus Express ve JAXA'nın Akatsuki'si, atmosferik hızları radyo dalgaları ve bulut takibiyle kaydetti.",
+      "image_query": "Akatsuki spacecraft",
+      "source_url": "https://global.jaxa.jp/projects/sat/akatsuki/"
+    },
+    {
+      "title": "Termal Dalga Teorisi",
+      "text": "Gün ışığının yoğun ısınması, atmosferde dalgalar oluşturur ve bu dalgalar momentum transferiyle süperrotasyonu besler.",
+      "image_query": "Venus thermal tide illustration",
+      "source_url": "https://www.nasa.gov/feature/goddard/2020/venus-super-rotation"
+    },
+    {
+      "title": "Akatsuki'nin Son Keşifleri",
+      "text": "Japon uzay aracı, bulut üstü rüzgârlarda 100 m/s'yi geçen hızlar tespit etti; bu, teorileri destekliyor.",
+      "image_query": "Venus cloud motion",
+      "source_url": "https://global.jaxa.jp/projects/sat/akatsuki/press_release/2020_08_10.html"
+    },
+    {
+      "title": "Exoplanetlerde Benzer Şartlar?",
+      "text": "Süperrotasyon, sıcak Jüpiter benzeri gezegenlerde de görülüyor; Venüs, dış dünyamız için bir laboratuvar.",
+      "image_query": "Exoplanet atmosphere",
+      "source_url": "https://exoplanets.nasa.gov/news/1640/super-rotation-on-exoplanets/"
+    },
+    {
+      "title": "Gelecek Misyonlar ve Beklentiler",
+      "text": "NASA'nın DAVINCI+ ve ESA'nın EnVision projesi, atmosferin derinliklerini ve kimyasını inceleyecek.",
+      "image_query": "Venus mission concept",
+      "source_url": "https://www.nasa.gov/mission_pages/davinci/; https://www.esa.int/Science_Exploration/Space_Science/Venus_EnVision"
+    }
+  ],
+  "caption": "Venüs’ün devasa bulutları, aslında bir yarış pistinden farksız!\nAtmosferi Dünya’dan 60 kat daha yoğun ve sülfür asidiyle kaplı. Ancak en çarpıcı yönü, bulutların gezegenin kendi dönüşünden çok daha hızlı, batıdan doğuya dönmesi. Bu fenomen, hâlâ tam anlamıyla çözülemeyen bir bulmaca.\nKaydet, sonra tekrar bak.\nSizce Venüs’ün süperrotasyonu hangi mekanizma tarafından sürdürülebilir?",
+  "hashtags": [
+    "#Venüs",
+    "#SuperRotation",
+    "#Uzay",
+    "#Astronomi",
+    "#SpaceScience",
+    "#NASA",
+    "#JAXA",
+    "#Exoplanet",
+    "#PlanetaryScience",
+    "#Bilim"
+  ],
+  "story_poll": {
+    "question": "Venüs’ün süperrotasyonu hakkında ne düşünüyorsunuz?",
+    "options": [
+      "Dalga etkisi",
+      "Diğer bir mekanizma"
+    ]
+  },
+  "tiktok_title": "Venüs’ün *hızlı* dönen atmosferinin sırrı: Nasıl 4 günde bir gün yapıyor?",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "LoboStudioHamburg",
+      "url": "https://pixabay.com/photos/berlin-germany-tempodrom-tourism-1266336/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "WikiImages",
+      "url": "https://pixabay.com/photos/earth-globe-planet-world-space-11015/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "mokhaladmusavi",
+      "url": "https://pixabay.com/photos/desert-sand-texture-pattern-shadow-7915031/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Baggeb",
+      "url": "https://pixabay.com/photos/ufo-aliens-spaceship-sky-desert-5293574/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "isherman",
+      "url": "https://pixabay.com/photos/yellowstone-geyser-wyoming-steam-5375106/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "RezaAskarii",
+      "url": "https://pixabay.com/photos/sea-ocean-rocks-flowing-water-5603351/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "LeonPendragon",
+      "url": "https://pixabay.com/photos/planet-cottage-space-cosmos-6725253/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "12019",
+      "url": "https://pixabay.com/photos/carmel-mission-california-catholic-1597709/"
+    }
+  ],
+  "sources": [
+    "https://exoplanets.nasa.gov/news/1640/super-rotation-on-exoplanets/",
+    "https://global.jaxa.jp/projects/sat/akatsuki/",
+    "https://global.jaxa.jp/projects/sat/akatsuki/press_release/2020_08_10.html",
+    "https://solarsystem.nasa.gov/planets/venus/facts/",
+    "https://www.esa.int/Science_Exploration/Space_Science/Venus_super-rotation",
+    "https://www.nasa.gov/feature/goddard/2020/venus-super-rotation",
+    "https://www.nasa.gov/mission_pages/davinci/; https://www.esa.int/Science_Exploration/Space_Science/Venus_EnVision"
+  ],
+  "final_caption": "Venüs’ün devasa bulutları, aslında bir yarış pistinden farksız!\nAtmosferi Dünya’dan 60 kat daha yoğun ve sülfür asidiyle kaplı. Ancak en çarpıcı yönü, bulutların gezegenin kendi dönüşünden çok daha hızlı, batıdan doğuya dönmesi. Bu fenomen, hâlâ tam anlamıyla çözülemeyen bir bulmaca.\nKaydet, sonra tekrar bak.\nSizce Venüs’ün süperrotasyonu hangi mekanizma tarafından sürdürülebilir?\n\n📷 12019 (Pixabay), Baggeb (Pixabay), LeonPendragon (Pixabay), LoboStudioHamburg (Pixabay), RezaAskarii (Pixabay), WikiImages (Pixabay), isherman (Pixabay), mokhaladmusavi (Pixabay)\nKaynak: esa.int, exoplanets.nasa.gov, global.jaxa.jp, nasa.gov, solarsystem.nasa.gov\n\n#Venüs #SuperRotation #Uzay #Astronomi #SpaceScience #NASA #JAXA #Exoplanet #PlanetaryScience #Bilim",
+  "slot": "08:45",
+  "approved": true,
+  "instagram": null,
+  "tiktok": null,
+  "ai_generated": false
+}
