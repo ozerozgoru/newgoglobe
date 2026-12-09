@@ -1,0 +1,78 @@
+name: NewGo Globe otomasyonu
+
+# Tüm saatler UTC. Türkiye = UTC+3.
+on:
+  schedule:
+    # Her saat :17'de (TR 06:17–23:17) çalışır: kuyruk yoksa üretir, saati gelen gönderiyi yayınlar.
+    # GitHub zamanlayıcısı gecikse bile kaçan gönderi bir sonraki saatte paylaşılır.
+    - cron: "17 3-20 * * *"
+    - cron: "0 4 * * 1"          # Pazartesi 07:00 TR -> rapor + token yenileme
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "auto | generate | test-instagram | report"
+        required: true
+        default: "auto"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: newgoglobe
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+      IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: sudo apt-get install -y -qq fonts-inter && pip install -r requirements.txt
+
+      - name: Görevi seç
+        id: task
+        run: |
+          S="${{ github.event.schedule }}"
+          T="${{ github.event.inputs.task }}"
+          if [ -z "$T" ]; then
+            case "$S" in
+              "0 4 * * 1") T=weekly ;;
+              *) T=auto ;;
+            esac
+          fi
+          echo "task=$T" >> "$GITHUB_OUTPUT"
+
+      - name: Çalıştır
+        if: steps.task.outputs.task != 'weekly'
+        run: python src/main.py ${{ steps.task.outputs.task }}
+
+      - name: Haftalık rapor
+        if: steps.task.outputs.task == 'weekly'
+        run: python src/main.py report
+
+      - name: Instagram token yenile
+        if: steps.task.outputs.task == 'weekly'
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}   # repo secrets yazma yetkili kişisel erişim token'ı
+        run: |
+          [ -z "$GH_TOKEN" ] && { echo "GH_PAT yok, token yenileme atlandı"; exit 0; }
+          NEW=$(python src/main.py refresh-ig-token)
+          gh secret set IG_ACCESS_TOKEN --body "$NEW" --repo "$GITHUB_REPOSITORY"
+
+      - name: Kuyruğu kaydet
+        run: |
+          git config user.name "newgoglobe-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add queue data || true
+          git diff --cached --quiet || git commit -m "otomasyon: ${{ steps.task.outputs.task }} $(date -u +%F' '%H:%M)"
+          git push || (git pull --rebase && git push)
