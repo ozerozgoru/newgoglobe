@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import time
 import random
 import re
 
@@ -62,10 +63,18 @@ def recent_topics(limit: int = 120) -> list[str]:
 
 
 def _extract_json(text: str) -> dict:
+    """Model çıktısından JSON'u toleranslı biçimde çıkarır (kod bloğu, sondaki virgül vb.)."""
+    text = re.sub(r"```(?:json)?", "", text or "")
     match = re.search(r"\{.*\}", text, re.S)
     if not match:
-        raise ValueError("Claude yanıtında JSON bulunamadı")
-    return json.loads(match.group(0))
+        raise ValueError("Model yanıtında JSON bulunamadı")
+    raw = match.group(0)
+    for candidate in (raw, re.sub(r",\s*([}\]])", r"\1", raw)):
+        try:
+            return json.loads(candidate)
+        except json.JSONDecodeError:
+            continue
+    return json.loads(raw)  # asıl hatayı göster
 
 
 def generate_post(pillar: dict, avoid: list[str]) -> dict:
@@ -120,15 +129,28 @@ def _gemini_text(data: dict) -> str:
 
 
 def ask_groq(user: str) -> str:
-    r = requests.post(
-        GROQ_URL,
-        headers={"Authorization": f"Bearer {env('GROQ_API_KEY')}"},
-        json={"model": CFG["llm"]["groq_model"], "temperature": 0.9,
-              "messages": [{"role": "system", "content": SYSTEM}, {"role": "user", "content": user}]},
-        timeout=180,
-    )
-    r.raise_for_status()
-    return r.json()["choices"][0]["message"]["content"]
+    """Ücretsiz Groq. JSON modu açık; hız sınırında (429) bekleyip tekrar dener."""
+    import time
+
+    body = {"model": CFG["llm"]["groq_model"], "temperature": 0.8,
+            "max_completion_tokens": 6000,
+            "response_format": {"type": "json_object"},
+            "messages": [{"role": "system", "content": SYSTEM},
+                         {"role": "user", "content": user + "\nYalnızca JSON döndür."}]}
+    for attempt in range(3):
+        r = requests.post(GROQ_URL, headers={"Authorization": f"Bearer {env('GROQ_API_KEY')}"},
+                          json=body, timeout=120)
+        if r.status_code == 429:
+            wait = min(int(float(r.headers.get("retry-after", 30))) + 2, 90)
+            log.warning("Groq hız sınırı, %ds bekleniyor", wait)
+            time.sleep(wait)
+            continue
+        if r.status_code == 400 and "response_format" in r.text:
+            body.pop("response_format")  # model JSON modunu desteklemiyorsa
+            continue
+        r.raise_for_status()
+        return r.json()["choices"][0]["message"].get("content") or ""
+    raise RuntimeError("Groq hız sınırı aşılamadı")
 
 
 def ask_llm(user: str) -> str:
@@ -165,6 +187,7 @@ def generate_day(n: int) -> list[dict]:
                 post = generate_post(pillar, avoid)
                 avoid.append(post["topic"])
                 posts.append(post)
+                time.sleep(15)  # ücretsiz kotaları zorlamamak için
                 log.info("Üretildi: %s", post["topic"])
                 break
             except Exception as e:  # noqa: BLE001
