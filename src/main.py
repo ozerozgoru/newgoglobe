@@ -10,6 +10,7 @@
 from __future__ import annotations
 
 import argparse
+import os
 import random
 import statistics
 import time
@@ -140,6 +141,51 @@ def cmd_publish_instagram(args) -> None:
         write_json(folder / "post.json", meta)
 
 
+def next_due(now_dt=None) -> Path | None:
+    """Saati gelmiş (ya da geçmiş) ve henüz yayınlanmamış en erken gönderi. Gecikmeli çalışmaya dayanıklı."""
+    t = now_dt or now()
+    d = day_dir(t)
+    for slot in slots_for(t):
+        h, m = map(int, slot.split(":"))
+        if t < t.replace(hour=h, minute=m, second=0, microsecond=0):
+            continue
+        folder = d / slot.replace(":", "")
+        meta = read_json(folder / "post.json")
+        if meta and not meta.get("instagram") and meta.get("approved"):
+            return folder
+    return None
+
+
+def cmd_auto(args) -> None:
+    """Saatlik tetikleyici: bugünün kuyruğu yoksa üret, sonra saati gelmiş tek bir gönderiyi yayınla."""
+    import types
+
+    d = day_dir(now())
+    if not (d.exists() and any(d.glob("*/post.json"))):
+        log.info("Bugünün kuyruğu yok, üretiliyor")
+        cmd_generate(types.SimpleNamespace(force=False))
+    if not CFG["instagram"]["enabled"] or not os.environ.get("IG_ACCESS_TOKEN"):
+        log.info("Instagram bağlı değil, yayın atlandı")
+        return
+    folder = next_due()
+    if not folder:
+        log.info("Saati gelmiş gönderi yok")
+        return
+    cmd_publish_instagram(types.SimpleNamespace(folder=str(folder), no_jitter=args.no_jitter))
+
+
+def cmd_test_instagram(args) -> None:
+    """Bağlantı testi: en son kuyruktaki yayınlanmamış ilk gönderiyi hemen yayınla."""
+    import types
+
+    for meta_path in sorted(QUEUE.glob("*/*/post.json"), reverse=True):
+        meta = read_json(meta_path)
+        if not meta.get("instagram"):
+            cmd_publish_instagram(types.SimpleNamespace(folder=str(meta_path.parent), no_jitter=True))
+            return
+    log.info("Yayınlanmamış gönderi yok")
+
+
 def cmd_publish_tiktok(args) -> None:
     import publish_tiktok as tt
 
@@ -243,6 +289,8 @@ def main() -> None:
     p.set_defaults(fn=cmd_publish_instagram)
     sub.add_parser("publish-tiktok").set_defaults(fn=cmd_publish_tiktok)
     sub.add_parser("report").set_defaults(fn=cmd_report)
+    a = sub.add_parser("auto"); a.add_argument("--no-jitter", action="store_true"); a.set_defaults(fn=cmd_auto)
+    sub.add_parser("test-instagram").set_defaults(fn=cmd_test_instagram)
     sub.add_parser("refresh-ig-token").set_defaults(fn=cmd_refresh_ig_token)
     v = sub.add_parser("preview"); v.add_argument("post"); v.add_argument("images"); v.add_argument("--out", default="preview")
     v.set_defaults(fn=cmd_preview)

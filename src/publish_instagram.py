@@ -8,7 +8,15 @@ import requests
 from common import CFG, env, log
 
 IG = CFG["instagram"]
-BASE = f"{IG['api_host']}/{IG['api_version']}"
+
+
+def _host() -> str:
+    """IGAA… = Instagram girişi (graph.instagram.com), EAA… = Facebook girişi (graph.facebook.com)."""
+    return "https://graph.facebook.com" if _token().startswith("EAA") else IG["api_host"]
+
+
+def _base() -> str:
+    return f"{_host()}/{IG['api_version']}"
 
 
 def _token() -> str:
@@ -21,7 +29,7 @@ def _user() -> str:
 
 def _post(path: str, **params) -> dict:
     params["access_token"] = _token()
-    r = requests.post(f"{BASE}/{path}", data=params, timeout=60)
+    r = requests.post(f"{_base()}/{path}", data=params, timeout=60)
     if not r.ok:
         raise RuntimeError(f"Instagram hata {r.status_code}: {r.text}")
     return r.json()
@@ -29,7 +37,7 @@ def _post(path: str, **params) -> dict:
 
 def _get(path: str, **params) -> dict:
     params["access_token"] = _token()
-    r = requests.get(f"{BASE}/{path}", params=params, timeout=60)
+    r = requests.get(f"{_base()}/{path}", params=params, timeout=60)
     if not r.ok:
         raise RuntimeError(f"Instagram hata {r.status_code}: {r.text}")
     return r.json()
@@ -82,7 +90,9 @@ def insights(media_id: str) -> dict:
 
 
 def refresh_token() -> str:
-    """Uzun ömürlü token'ı 60 gün daha uzatır. Yeni token'ı döner."""
+    """Uzun ömürlü token'ı 60 gün daha uzatır. Yeni token'ı döner (Facebook token'ında aynısını döner)."""
+    if _token().startswith("EAA"):
+        return _token()
     r = requests.get(f"{IG['api_host']}/refresh_access_token",
                      params={"grant_type": "ig_refresh_token", "access_token": _token()},
                      timeout=30)

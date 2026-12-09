@@ -19,7 +19,7 @@ slots:
   weekday: ["08:45", "12:40", "21:10"]
   weekend: ["10:30", "13:30", "21:30"]
 tiktok_delay_minutes: 30
-jitter_minutes: 7          # spam algısını azaltmak için ±rastgele kayma
+jitter_minutes: 3          # spam algısını azaltmak için ±rastgele kayma
 
 # İçerik sütunları ve haftalık ağırlıkları
 pillars:
