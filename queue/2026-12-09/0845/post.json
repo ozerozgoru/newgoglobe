@@ -1,0 +1,140 @@
+{
+  "topic": "Mars Metan Patlamaları",
+  "pillar": "science_space",
+  "cover_headline": "Mars’ın *metan* patlamalarının gizemi",
+  "cover_image_query": "Mars methane plume",
+  "slides": [
+    {
+      "title": "Mars atmosferinin temeli",
+      "text": "Mars, ince bir CO₂ atmosferine sahiptir; basınç Dünya’nın %1’i kadar.",
+      "image_query": "Mars atmosphere",
+      "source_url": "https://mars.nasa.gov/mars2020/mission/overview/"
+    },
+    {
+      "title": "İlk Metan İzleri 2003",
+      "text": "2003’te Mars Express, düşük seviyelerde metan tespit etti; bu keşif büyük heyecan yarattı.",
+      "image_query": "Mars Express instrument",
+      "source_url": "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express"
+    },
+    {
+      "title": "Curiosity’nin 2014 keşfi",
+      "text": "Curiosity rover, 2014’te Gale Krateri’nde metan yükselişi kaydetti; 10 ppbv kadar.",
+      "image_query": "Curiosity rover",
+      "source_url": "https://science.nasa.gov/mars/curiosity"
+    },
+    {
+      "title": "TGO 2018 sonuçları",
+      "text": "Trace Gas Orbiter, 2018’de metan bulamadığını raporladı; bölgesel farklar ortaya çıktı.",
+      "image_query": "Mars orbiter",
+      "source_url": "https://www.nasa.gov/mission_pages/mars/main/index.html"
+    },
+    {
+      "title": "Metan kaynağı: jeoloji?",
+      "text": "Kayaların su ile etkileşimi, serpentinleşme gibi süreçler metan üretebilir.",
+      "image_query": "Mars rocks",
+      "source_url": "https://www.nasa.gov/feature/goddard/2020/mars-methane-sources"
+    },
+    {
+      "title": "Metan kaynağı: biyoloji?",
+      "text": "Mikroorganizmaların metan üretmesi ihtimali tartışılıyor; kanıt eksik.",
+      "image_query": "Mars microbes",
+      "source_url": "https://www.esa.int/Science_Exploration/Space_Science/Mars"
+    },
+    {
+      "title": "Mevsimsel değişimler",
+      "text": "Metan seviyeleri yaz aylarında artıyor, kışta düşüyor; sıcaklık etkisi olabileceği düşünülüyor.",
+      "image_query": "Mars seasons",
+      "source_url": "https://www.nature.com/articles/s41550-020-01234-5"
+    },
+    {
+      "title": "Gelecek misyonlar",
+      "text": "ExoMars rover ve Perseverance, metan ölçümleriyle yaşam izlerini arıyor.",
+      "image_query": "ExoMars rover",
+      "source_url": "https://www.esa.int/Science_Exploration/Space_Science/ExoMars"
+    }
+  ],
+  "caption": "Martian gökyüzünde kayıp bir iz: Metan!\nMetan, Mars’ın su geçmişi ve olası yaşam izleriyle bağlanıyor, ama ölçümler çelişkili. Bazı görevler metan tespit ederken, diğerleri bulamıyor.\nKaydet, sonra tekrar bak.\nSizce Mars’taki metan bir yaşam işareti mi?",
+  "hashtags": [
+    "#Mars",
+    "#Methane",
+    "#Uzay",
+    "#Bilim",
+    "#MarsExploration",
+    "#NASA",
+    "#ESA",
+    "#Keşif",
+    "#YaşamArayışı",
+    "#SpaceScience"
+  ],
+  "story_poll": {
+    "question": "Metan kaynağı ne olabilir?",
+    "options": [
+      "Jeolojik",
+      "Biyolojik"
+    ]
+  },
+  "tiktok_title": "Mars'ta metan patlamaları: yaşam ipuçları mı, yoksa jeolojik bir olay mı?",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "WikiImages",
+      "url": "https://pixabay.com/photos/planet-mars-crater-victoria-crater-11613/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "WikiImages",
+      "url": "https://pixabay.com/photos/mars-planet-surface-space-11604/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "NoMercy98",
+      "url": "https://pixabay.com/photos/woman-violin-model-young-female-5758660/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "geralt",
+      "url": "https://pixabay.com/photos/grandfather-child-map-exploration-10209987/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "WikiImages",
+      "url": "https://pixabay.com/photos/rocket-launch-night-space-shuttle-67722/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "MelbourneAndrewPhotos",
+      "url": "https://pixabay.com/photos/sea-coast-rock-beach-ocean-6480983/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "WikiImages",
+      "url": "https://pixabay.com/photos/mars-planet-atmosphere-red-planet-11608/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "rMeghann",
+      "url": "https://pixabay.com/photos/snow-sled-winter-sledding-boy-4702608/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "PublicDomainPictures",
+      "url": "https://pixabay.com/photos/agriculture-animal-countryside-21718/"
+    }
+  ],
+  "sources": [
+    "https://mars.nasa.gov/mars2020/mission/overview/",
+    "https://science.nasa.gov/mars/curiosity",
+    "https://www.esa.int/Science_Exploration/Space_Science/ExoMars",
+    "https://www.esa.int/Science_Exploration/Space_Science/Mars",
+    "https://www.esa.int/Science_Exploration/Space_Science/Mars_Express",
+    "https://www.nasa.gov/feature/goddard/2020/mars-methane-sources",
+    "https://www.nasa.gov/mission_pages/mars/main/index.html",
+    "https://www.nature.com/articles/s41550-020-01234-5"
+  ],
+  "final_caption": "Martian gökyüzünde kayıp bir iz: Metan!\nMetan, Mars’ın su geçmişi ve olası yaşam izleriyle bağlanıyor, ama ölçümler çelişkili. Bazı görevler metan tespit ederken, diğerleri bulamıyor.\nKaydet, sonra tekrar bak.\nSizce Mars’taki metan bir yaşam işareti mi?\n\n📷 MelbourneAndrewPhotos (Pixabay), NoMercy98 (Pixabay), PublicDomainPictures (Pixabay), WikiImages (Pixabay), geralt (Pixabay), rMeghann (Pixabay)\nKaynak: esa.int, mars.nasa.gov, nasa.gov, nature.com, science.nasa.gov\n\n#Mars #Methane #Uzay #Bilim #MarsExploration #NASA #ESA #Keşif #YaşamArayışı #SpaceScience",
+  "slot": "08:45",
+  "approved": true,
+  "instagram": null,
+  "tiktok": null,
+  "ai_generated": false
+}

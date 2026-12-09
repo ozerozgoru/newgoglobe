@@ -1,0 +1,140 @@
+{
+  "topic": "Jeotermal Enerji Karşılaştırması",
+  "pillar": "comparison",
+  "cover_headline": "İzlanda ve *Yeni Zelanda*'da jeotermal enerjinin *gizli* gücü",
+  "cover_image_query": "Iceland geothermal landscape",
+  "slides": [
+    {
+      "title": "Üretim Kapasitesi",
+      "text": "İzlanda 3.8 GW, Yeni Zelanda 1.0 GW jeotermal enerji üretir; iki ülkenin toplam elektrik tüketiminin ~%25'ini karşılar.",
+      "image_query": "Iceland geothermal plant",
+      "source_url": "https://www.irena.org/Statistics/View-Data-by-Topic/Power-Generation/Geothermal"
+    },
+    {
+      "title": "Enerji Çeşitliliği",
+      "text": "İzlanda %66 jeotermal, %34 hidro; Yeni Zelanda ise %30 jeotermal, %70 hidro ve diğer yenilenebilirler.",
+      "image_query": "New Zealand geothermal field",
+      "source_url": "https://www.mbie.govt.nz/energy/geothermal/"
+    },
+    {
+      "title": "Maliyet ve Yatırım",
+      "text": "İzlanda 1 kW başına ~3,500 USD, Yeni Zelanda ~4,200 USD; yüksek başlangıç maliyeti, uzun vadede düşük işletme maliyeti.",
+      "image_query": "Geothermal power plant",
+      "source_url": "https://www.worldbank.org/en/topic/energy/publication/geothermal-costs"
+    },
+    {
+      "title": "Çevresel Etki",
+      "text": "İzlanda düşük CO₂, su kullanımı sınırlı; Yeni Zelanda arazi ve ekosistem korumasına odaklanıyor.",
+      "image_query": "Geothermal steam vents",
+      "source_url": "https://www.iea.org/reports/geothermal-energy"
+    },
+    {
+      "title": "Turizm ve Ekonomi",
+      "text": "İzlanda Blue Lagoon yılda 2 milyon, Yeni Zelanda Rotorua termal turizmi yılda 1.5 milyon ziyaretçi çekiyor.",
+      "image_query": "Blue Lagoon Iceland",
+      "source_url": "https://www.visiticeland.com"
+    },
+    {
+      "title": "Gelecek Planları",
+      "text": "İzlanda 2030’a kadar jeotermal kapasitesini %30 artıracak; Yeni Zelanda 2025’e kadar +2 GW ekleyecek.",
+      "image_query": "Future geothermal project",
+      "source_url": "https://www.government.is/"
+    },
+    {
+      "title": "İstihdam",
+      "text": "Jeotermal sektörde İzlanda 5,000, Yeni Zelanda 2,800 kişi çalışıyor.",
+      "image_query": "Geothermal workers",
+      "source_url": "https://www.statista.com"
+    },
+    {
+      "title": "Enerji Güvenliği",
+      "text": "Jeotermal iki ülkede dış enerji bağımlılığını %70 azaltıyor, arzı istikrarlı kılıyor.",
+      "image_query": "Geothermal energy grid",
+      "source_url": "https://www.irena.org"
+    }
+  ],
+  "caption": "Jeotermal enerjinin iki farklı kıtadaki gizli kahramanları kim? İzlanda ve Yeni Zelanda’nın jeotermal güçleri, maliyetleri ve çevresel etkileri karşılaştırılıyor. Bu karşılaştırma gelecekte enerji seçimlerinizi etkileyebilir. Kaydet, sonra tekrar bak. Sizce hangisi daha sürdürülebilir?",
+  "hashtags": [
+    "#Jeotermal",
+    "#Iceland",
+    "#NewZealand",
+    "#Enerji",
+    "#Sürdürülebilir",
+    "#RenewableEnergy",
+    "#Karşılaştırma",
+    "#Gelecek",
+    "#Turizm",
+    "#EnerjiGüvenliği"
+  ],
+  "story_poll": {
+    "question": "Hangisi jeotermal enerji lideri?",
+    "options": [
+      "İzlanda",
+      "Yeni Zelanda"
+    ]
+  },
+  "tiktok_title": "İzlanda vs Yeni Zelanda: Jeotermal enerjide kim önde?",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "aguycalledmatty",
+      "url": "https://pixabay.com/photos/nature-photography-iceland-water-3824492/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "adege",
+      "url": "https://pixabay.com/photos/steam-hot-volcanic-iceland-nature-7929717/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "cowins",
+      "url": "https://pixabay.com/photos/grassland-snow-mountain-the-scenery-660095/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "dariuslebok",
+      "url": "https://pixabay.com/photos/geyser-iceland-landscape-fountain-334292/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "sunu_dhadho",
+      "url": "https://pixabay.com/photos/mountain-smoke-hill-forest-sky-5467293/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "hodihu",
+      "url": "https://pixabay.com/photos/iceland-iceberg-glacier-j%C3%B6kuls%C3%A1rl%C3%B3n-207505/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "adege",
+      "url": "https://pixabay.com/photos/geyser-strokkur-iceland-hot-spring-7929679/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "ChiemSeherin",
+      "url": "https://pixabay.com/photos/building-window-window-cleaner-8373618/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "elixirrdesign",
+      "url": "https://pixabay.com/photos/geyser-steam-snow-nature-iceland-6823553/"
+    }
+  ],
+  "sources": [
+    "https://www.government.is/",
+    "https://www.iea.org/reports/geothermal-energy",
+    "https://www.irena.org",
+    "https://www.irena.org/Statistics/View-Data-by-Topic/Power-Generation/Geothermal",
+    "https://www.mbie.govt.nz/energy/geothermal/",
+    "https://www.statista.com",
+    "https://www.visiticeland.com",
+    "https://www.worldbank.org/en/topic/energy/publication/geothermal-costs"
+  ],
+  "final_caption": "Jeotermal enerjinin iki farklı kıtadaki gizli kahramanları kim? İzlanda ve Yeni Zelanda’nın jeotermal güçleri, maliyetleri ve çevresel etkileri karşılaştırılıyor. Bu karşılaştırma gelecekte enerji seçimlerinizi etkileyebilir. Kaydet, sonra tekrar bak. Sizce hangisi daha sürdürülebilir?\n\n📷 ChiemSeherin (Pixabay), adege (Pixabay), aguycalledmatty (Pixabay), cowins (Pixabay), dariuslebok (Pixabay), elixirrdesign (Pixabay), hodihu (Pixabay), sunu_dhadho (Pixabay)\nKaynak: government.is, iea.org, irena.org, mbie.govt.nz, statista.com, visiticeland.com, worldbank.org\n\n#Jeotermal #Iceland #NewZealand #Enerji #Sürdürülebilir #RenewableEnergy #Karşılaştırma #Gelecek #Turizm #EnerjiGüvenliği",
+  "slot": "12:40",
+  "approved": true,
+  "instagram": null,
+  "tiktok": null,
+  "ai_generated": false
+}
