@@ -1,0 +1,147 @@
+{
+  "topic": "Kordylewski bulutları",
+  "pillar": "science_space",
+  "cover_headline": "Ay'ın *gizli* toz bulutları: Kordylewski bulutları",
+  "cover_image_query": "Earth Moon Lagrange point",
+  "slides": [
+    {
+      "title": "Kordylewski bulutları nedir?",
+      "text": "Kordylewski bulutları, Dünya ve Ay arasındaki L4 ve L5 Lagrange noktalarında birikmiş devasa toz bulutlarıdır.",
+      "image_query": "Lagrange dust",
+      "source_url": "https://en.wikipedia.org/wiki/Kordylewski_clouds"
+    },
+    {
+      "title": "L4 ve L5 noktaları nerede?",
+      "text": "Bu noktalar, iki gökcisminin yerçekimi dengesiyle uzayda sabit kalır; Dünya ve Ay arasındaki mesafeye benzer bir konumdadır.",
+      "image_query": "Lagrange point diagram",
+      "source_url": "https://en.wikipedia.org/wiki/Kordylewski_clouds"
+    },
+    {
+      "title": "Keşif: Kazimierz Kordylewski (1961)",
+      "text": "Polonya astronomu Kazimierz Kordylewski, 1961'de bu toz kümelerini ilk kez tespit etti.",
+      "image_query": "telescope observation",
+      "source_url": "https://en.wikipedia.org/wiki/Kordylewski_clouds"
+    },
+    {
+      "title": "Toz bulutlarının yapısı ve boyutu",
+      "text": "Bulutlar ince toz parçacıklarından oluşur ve kilometre ölçeğinde yayılmıştır; kütleleri çok azdır.",
+      "image_query": "dust cloud illustration",
+      "source_url": "https://en.wikipedia.org/wiki/Kordylewski_clouds"
+    },
+    {
+      "title": "Neden gözlemlemek zor?",
+      "text": "İncelikleri nedeniyle ışığı çok az yansıtır; bu da onları gökyüzünde neredeyse görünmez kılar.",
+      "image_query": "faint sky photo",
+      "source_url": "https://en.wikipedia.org/wiki/Kordylewski_clouds"
+    },
+    {
+      "title": "2018'de yeni kanıtlar",
+      "text": "2018'de Japon astronomlar, modern kamera ve uzun pozlama ile bulutların varlığını yeniden kanıtladı.",
+      "image_query": "Japanese telescope",
+      "source_url": "https://en.wikipedia.org/wiki/Kordylewski_clouds"
+    },
+    {
+      "title": "Bilimsel önemi",
+      "text": "Bu tozlar, gezegenler arası ortamı ve Lagrange noktalarının dinamiklerini incelemek için bir laboratuvar sunar.",
+      "image_query": "research lab illustration",
+      "source_url": "https://en.wikipedia.org/wiki/Kordylewski_clouds"
+    },
+    {
+      "title": "Gözlem için ipuçları",
+      "text": "En iyi gözlem zamanı, Ay'ın yeni ay evresinde ve L4/L5'ye yönelen gece gökyüzüdür; geniş alan fotoğrafı gerekir.",
+      "image_query": "night sky guide",
+      "source_url": "https://en.wikipedia.org/wiki/Kordylewski_clouds"
+    }
+  ],
+  "caption": "Gökyüzünde neredeyse görünmez bir sır var. Dünya‑Ay sisteminin L4 ve L5 noktalarında toz bulutları birikmiş. Bu bulutlar, 1961'de keşfedilip 2018'de yeniden kanıtlandı. Kaydet, sonra tekrar bak. Sizce bu gizli tozlar uzay araştırmalarına nasıl yön verebilir?",
+  "hashtags": [
+    "#Kordylewski",
+    "#Uzay",
+    "#Astronomi",
+    "#LagrangeNoktaları",
+    "#TozBulutları",
+    "#SpaceScience",
+    "#HiddenDust",
+    "#MoonEarth",
+    "#ScienceDiscovery",
+    "#AstronomyLovers"
+  ],
+  "story_poll": {
+    "question": "Kordylewski bulutlarını gözlemlemek mümkün mü?",
+    "options": [
+      "Evet, denemek isterim",
+      "Hayır, çok zor"
+    ]
+  },
+  "tiktok_title": "Ay ve Dünya arasındaki gizli toz bulutları: Kordylewski bulutları",
+  "review_notes": [
+    "Slide 2: removed specific distance value to avoid uncertain numeric claim."
+  ],
+  "reject": false,
+  "credits": [
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA13227"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA25253"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "NASA/GSFC",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Orbite_en_Halo_L2.jpg"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "GSFC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001889"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA03652"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "HQ",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/201011030003HQ"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "MSFC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/0500971"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "KSC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/KSC-01pp1551"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA06337"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kordylewski_clouds"
+  ],
+  "final_caption": "Gökyüzünde neredeyse görünmez bir sır var. Dünya‑Ay sisteminin L4 ve L5 noktalarında toz bulutları birikmiş. Bu bulutlar, 1961'de keşfedilip 2018'de yeniden kanıtlandı. Kaydet, sonra tekrar bak. Sizce bu gizli tozlar uzay araştırmalarına nasıl yön verebilir?\n\n📷 GSFC (NASA, Public domain), HQ (NASA, Public domain), JPL (NASA, Public domain), KSC (NASA, Public domain), MSFC (NASA, Public domain), NASA/GSFC (Wikimedia Commons, Public domain)\nKaynak: en.wikipedia.org\n\n#Kordylewski #Uzay #Astronomi #LagrangeNoktaları #TozBulutları #SpaceScience #HiddenDust #MoonEarth #ScienceDiscovery #AstronomyLovers",
+  "slot": "12:40",
+  "approved": false,
+  "instagram": null,
+  "tiktok": null,
+  "ai_generated": false,
+  "issue": 2
+}

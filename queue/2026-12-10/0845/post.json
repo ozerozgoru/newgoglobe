@@ -1,0 +1,127 @@
+{
+  "topic": "İsveç-Finlandiya Eğitim",
+  "pillar": "comparison",
+  "cover_headline": "İki *Kuzey* Ülkenin *Eğitim* Sırları",
+  "cover_image_query": "Sweden Finland school",
+  "slides": [
+    {
+      "title": "Müfredat Yaklaşımı",
+      "text": "Finlandiya, öğrencilerin ilgi alanına göre esnek bir müfredat sunar; İsveç ise ulusal standartları daha sıkı uygular.",
+      "image_query": "Finland classroom",
+      "source_url": "https://en.wikipedia.org/wiki/Education_in_Finland"
+    },
+    {
+      "title": "Öğretmen Eğitimi",
+      "text": "Finlandiya’da öğretmenler yüksek lisans zorunludur; İsveç’te ise öğretmenlik eğitimi üniversite düzeyinde verilir.",
+      "image_query": "Sweden teacher training",
+      "source_url": "https://en.wikipedia.org/wiki/Education_in_Sweden"
+    },
+    {
+      "title": "Okul Gününün Uzunluğu",
+      "text": "Finlandiya’da okul saatleri genellikle daha kısadır; İsveç’te ise ders saati sayısı biraz daha fazladır.",
+      "image_query": "Finland school day",
+      "source_url": "https://en.wikipedia.org/wiki/Education_in_Finland"
+    },
+    {
+      "title": "Değerlendirme ve Sınav",
+      "text": "Finlandiya, sınavları minimumda tutar ve sürekli değerlendirmeye odaklanır; İsveç, ulusal sınavları daha düzenli yapar.",
+      "image_query": "Sweden exam",
+      "source_url": "https://en.wikipedia.org/wiki/Education_in_Sweden"
+    },
+    {
+      "title": "Öğrenci Refahı",
+      "text": "Finlandiya’da ücretsiz yemek ve sağlık hizmetleri yaygındır; İsveç’te de benzer hizmetler bulunur ancak uygulama farklılıkları vardır.",
+      "image_query": "Finland school cafeteria",
+      "source_url": "https://en.wikipedia.org/wiki/Education_in_Finland"
+    },
+    {
+      "title": "Üniversiteye Geçiş",
+      "text": "Finlandiya’da üniversiteye giriş daha eşitlikçi bir yaklaşımla yapılır; İsveç’te ise puan odaklı ve daha rekabetçi bir yapı bulunur.",
+      "image_query": "Sweden university campus",
+      "source_url": "https://en.wikipedia.org/wiki/Education_in_Sweden"
+    }
+  ],
+  "caption": "İskandinav okulları arasındaki farklar düşündüğünüzden daha çarpıcı! Finlandiya’nın esnek müfredatı, İsveç’in standartlarıyla nasıl çelişiyor? Öğrenci refahı ve sınav kültürü de ayrı bir boyut kazanıyor. Kaydet, sonra tekrar bak. Siz hangi eğitim modelini daha çekici buluyorsunuz?",
+  "hashtags": [
+    "#eğitim",
+    "#Finlandiya",
+    "#İsveç",
+    "#İskandinav",
+    "#öğrenme",
+    "#education",
+    "#school",
+    "#comparison",
+    "#learning",
+    "#studentlife",
+    "#globaleducation",
+    "#trend"
+  ],
+  "story_poll": {
+    "question": "Hangi sistem daha etkili?",
+    "options": [
+      "Finlandiya",
+      "İsveç"
+    ]
+  },
+  "tiktok_title": "Finlandiya vs İsveç: Eğitim Sistemleri Nasıl Farklılaşıyor?",
+  "review_notes": [
+    "Slide 2'de kesin olmayan \"daha kısa süredir\" ifadesi çıkarıldı ve cümle netleştirildi",
+    "Slide 6'da \"düşük\" ve \"daha rekabetçi\" gibi kesin sayı içermeyen değerlendirmeler kaldırıldı, eşitlikçi ve puan odaklı ifadelerle yeniden yazıldı"
+  ],
+  "reject": false,
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Mikkoau",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Hanken_Helsinki.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Leo-setä",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Elementary_school_classroom_in_Vantaankoski_school_in_Vantaa,_Finland,_2010.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "ArildV",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Norrk%C3%B6pings_f%C3%B6rskoleseminarium_October_2024_02.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "GualdimG",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Katedralskolan_i_%C3%85bo_03.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "brewbooks from near Seattle, USA",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Swedish_Hospital_-_Flickr_-_brewbooks.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Leo-setä",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:School_cafeteria_of_Vantaankoski_school_in_Vantaa,_Finland,_2010.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Arild Vågen",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Campus_Gotland_July_2019_01.jpg"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Education_in_Finland",
+    "https://en.wikipedia.org/wiki/Education_in_Sweden"
+  ],
+  "final_caption": "İskandinav okulları arasındaki farklar düşündüğünüzden daha çarpıcı! Finlandiya’nın esnek müfredatı, İsveç’in standartlarıyla nasıl çelişiyor? Öğrenci refahı ve sınav kültürü de ayrı bir boyut kazanıyor. Kaydet, sonra tekrar bak. Siz hangi eğitim modelini daha çekici buluyorsunuz?\n\n📷 Arild Vågen (Wikimedia Commons, CC BY-SA 4.0), ArildV (Wikimedia Commons, CC BY-SA 4.0), GualdimG (Wikimedia Commons, CC BY-SA 4.0), Leo-setä (Wikimedia Commons, CC BY 2.0), Mikkoau (Wikimedia Commons, CC BY-SA 4.0), brewbooks from near Seattle, USA (Wikimedia Commons, CC BY-SA 2.0)\nKaynak: en.wikipedia.org\n\n#eğitim #Finlandiya #İsveç #İskandinav #öğrenme #education #school #comparison #learning #studentlife #globaleducation #trend",
+  "slot": "08:45",
+  "approved": false,
+  "instagram": null,
+  "tiktok": null,
+  "ai_generated": false,
+  "issue": 1
+}

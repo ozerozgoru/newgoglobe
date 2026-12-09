@@ -1,0 +1,141 @@
+{
+  "topic": "Lake Natron",
+  "pillar": "extreme_places",
+  "cover_headline": "Tanzanya’nın doğal mucizesi: Lake Natron",
+  "cover_image_query": "Lake Natron Tanzania",
+  "slides": [
+    {
+      "title": "Neredeyiz? Doğu Afrika’nın gizli gölü",
+      "text": "Lake Natron, Tanzanya’nın kuzeydoğusunda, Rift Vadisi’nin kenarında yer alır. Volkanik aktivitelerle oluşmuş bir tuz gölü.",
+      "image_query": "Lake Natron Tanzania",
+      "source_url": "https://en.wikipedia.org/wiki/Lake_Natron"
+    },
+    {
+      "title": "Aşırı alkalik su",
+      "text": "Suyun pH değeri çok yüksek seviyelere ulaşabilir, bu da onu dünyanın en bazik göllerinden biri yapar.",
+      "image_query": "alkaline water Lake Natron",
+      "source_url": "https://en.wikipedia.org/wiki/Lake_Natron"
+    },
+    {
+      "title": "Kızıl flamingoların yuvası",
+      "text": "Doğal tuzlu ortamları sevdiği için binlerce flamingo, göl kenarında yumurtlar ve genç kuşları burada büyür.",
+      "image_query": "flamingos Lake Natron",
+      "source_url": "https://en.wikipedia.org/wiki/Lake_Natron"
+    },
+    {
+      "title": "Taşlaşmış hayvan kalıntıları",
+      "text": "Suya düşen balık ve diğer canlılar, yüksek alkalilikte kireçlenerek taşlaşır; fotoğraflarda ‘buz gibi heykeller’ görülür.",
+      "image_query": "calcified animals Lake Natron",
+      "source_url": "https://en.wikipedia.org/wiki/Lake_Natron"
+    },
+    {
+      "title": "Ziyaretçilere açık ama zorlu",
+      "text": "Göl kenarına kısa bir yürüyüş ve sıcak su buharları, macera arayan gezginler için eşsiz bir deneyim sunar.",
+      "image_query": "Lake Natron hiking",
+      "source_url": "https://en.wikipedia.org/wiki/Lake_Natron"
+    },
+    {
+      "title": "Çevresel tehditler",
+      "text": "Endüstriyel tuz çıkarımı ve iklim değişikliği, göl ekosistemini ve flamingo popülasyonunu risk altına sokuyor.",
+      "image_query": "Lake Natron environment threat",
+      "source_url": "https://en.wikipedia.org/wiki/Lake_Natron"
+    },
+    {
+      "title": "İnanılmaz bir gerçek",
+      "text": "Göl, bazı fotoğraflarda kırmızı bir ayna gibi görünür; bu renk, mikroskobik alglerin ve yüksek mineral içeriğinin birleşimidir.",
+      "image_query": "red lake Natron",
+      "source_url": "https://en.wikipedia.org/wiki/Lake_Natron"
+    }
+  ],
+  "caption": "Doğa, bazen bir laboratuvar gibi davranır! Lake Natron, yüksek pH seviyesine sahip suyu ve kırmızı tonlu sularıyla bilim insanlarını büyülüyor. Flamingolar burada yuva yapar, su ise taşlaşmış hayvan kalıntılarıyla dolu. Kaydet, sonra tekrar bak. Sizce bu göl, koruma altına alınmalı mı?",
+  "hashtags": [
+    "#LakeNatron",
+    "#Tanzanya",
+    "#DoğaHarikası",
+    "#Flamingolar",
+    "#AlkalikGölet",
+    "#TravelTurkey",
+    "#ExtremePlaces",
+    "#NatureLovers",
+    "#Conservation",
+    "#Travel",
+    "#Keşfet",
+    "#Doğa"
+  ],
+  "story_poll": {
+    "question": "Lake Natron’u ziyaret eder miydiniz?",
+    "options": [
+      "Evet, macera!",
+      "Hayır, çok tehlikeli"
+    ]
+  },
+  "tiktok_title": "Lake Natron: yüksek pH seviyesine sahip dünyanın en bazik gölü ve flamingo yuvası!",
+  "review_notes": [
+    "Cover headline simplified, removed uncertain term 'kalkifikasyon'.",
+    "Slide 2: removed exact pH value, described as very high pH.",
+    "Slide 5: removed exact 2‑km distance, described as a short walk.",
+    "Caption: removed exact pH value, used 'yüksek pH seviyesine sahip'.",
+    "TikTok title: removed exact pH value, used 'yüksek pH seviyesine sahip'."
+  ],
+  "reject": false,
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Sci",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Lake_Natron,_Tanzania_(ASTER).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Joshua Stevens/NASA",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Lake_Natron_(Tanzania)_%E2%80%93_2017-03-06_(very_early_in_rainy_season)_%E2%80%93_satellite_image_(cropped).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "NASA",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Lake_Natron_(Tanzania)_%E2%80%93_2017-03-06_(very_early_in_rainy_season)_%E2%80%93_satellite_image.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Richard Mortel from Riyadh, Saudi Arabia",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Flamingos_at_Lake_Natron_(9)_(28551601446).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Long-tailed_macaque_(Macaca_fascicularis)_Labuk_Bay.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Benh LIEU SONG from Torcy, France",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Rays_of_Light_Lake_Natron_(7234170258).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Christoph Strässler",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lake_Natron,_Tanzania.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "European Space Agency",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lake_Natron_(Tanzania)_from_space.jpg"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lake_Natron"
+  ],
+  "final_caption": "Doğa, bazen bir laboratuvar gibi davranır! Lake Natron, yüksek pH seviyesine sahip suyu ve kırmızı tonlu sularıyla bilim insanlarını büyülüyor. Flamingolar burada yuva yapar, su ise taşlaşmış hayvan kalıntılarıyla dolu. Kaydet, sonra tekrar bak. Sizce bu göl, koruma altına alınmalı mı?\n\n📷 Benh LIEU SONG from Torcy, France (Wikimedia Commons, CC BY-SA 2.0), Charles J. Sharp (Wikimedia Commons, CC BY-SA 4.0), Christoph Strässler (Wikimedia Commons, CC BY-SA 2.0), European Space Agency (Wikimedia Commons, CC BY-SA 2.0), Joshua Stevens/NASA (Wikimedia Commons, Public domain), NASA (Wikimedia Commons, Public domain), NASA/METI/AIST/Japan Space Systems, and U.S./Japan ASTER Sci (Wikimedia Commons, Public domain), Richard Mortel from Riyadh, Saudi Arabia (Wikimedia Commons, CC BY 2.0)\nKaynak: en.wikipedia.org\n\n#LakeNatron #Tanzanya #DoğaHarikası #Flamingolar #AlkalikGölet #TravelTurkey #ExtremePlaces #NatureLovers #Conservation #Travel #Keşfet #Doğa",
+  "slot": "21:10",
+  "approved": false,
+  "instagram": null,
+  "tiktok": null,
+  "ai_generated": false,
+  "issue": 3
+}
