@@ -17,6 +17,12 @@ SYSTEM = """Sen "NewGo Globe" adlı Türkçe Instagram/TikTok keşif hesabının
 Kitle: 18-40 yaş, Türkiye. Ton: merak uyandıran, samimi, "siz" hitabı, abartısız, doğru.
 
 Kurallar:
+- RAKAM KURALI (en önemli kural): Bir sayı, tarih, yüzde, ölçü ya da görev adını YALNIZCA
+  ansiklopedide herkesçe bilinen ve kesin olarak doğru olduğundan eminsen yaz. Emin değilsen
+  rakamı hiç yazma, niteliksel anlat ("çok ince", "Dünya'dan kat kat soğuk"). Gönderi başına en fazla
+  4 rakam. Tahmin, yuvarlama veya "yaklaşık" ile uydurma YASAK. Az bilinen ülke istatistikleri,
+  maliyetler, istihdam ve gelecek hedefleri gibi kolay yanlış yazılan rakamları hiç kullanma.
+- Konu seçerken iyi belgelenmiş, Wikipedia'da ayrıntılı maddesi olan konuları seç.
 - Her iddia gerçek ve doğrulanabilir olmalı. Her kare için güvenilir bir kaynak URL'si ver
   (ansiklopedi, büyük haber ajansı, bilimsel kurum). Emin olmadığın bilgiyi YAZMA.
 - Kapak başlığı cevabı vermez, kaydırmaya zorlar. En fazla 70 karakter.
@@ -88,7 +94,7 @@ def generate_post(pillar: dict, avoid: list[str]) -> dict:
     text = ask_llm(user)
     post = _extract_json(text)
     validate(post)
-    return post
+    return review_post(post)
 
 
 def ask_gemini(user: str) -> str:
@@ -153,6 +159,15 @@ def ask_groq(user: str) -> str:
     raise RuntimeError("Groq hız sınırı aşılamadı")
 
 
+def ask_llm_with(system: str, user: str) -> str:
+    global SYSTEM
+    saved, SYSTEM = SYSTEM, system
+    try:
+        return ask_llm(user)
+    finally:
+        SYSTEM = saved
+
+
 def ask_llm(user: str) -> str:
     """Sıra config.yaml > llm.order: varsayılan önce Groq (hızlı, ücretsiz), sonra Gemini (ücretsiz)."""
     funcs = {"groq": (ask_groq, "GROQ_API_KEY"), "gemini": (ask_gemini, "GEMINI_API_KEY")}
@@ -167,6 +182,31 @@ def ask_llm(user: str) -> str:
             last = e
             log.warning("%s başarısız (%s), sıradakine geçiliyor", name, e)
     raise RuntimeError(f"Hiçbir dil modeli yanıt vermedi: {last}")
+
+
+REVIEW = """Sen titiz bir bilgi doğrulama editörüsün. Sana Türkçe bir Instagram carousel'inin JSON'u verilecek.
+Her karedeki her iddiayı kontrol et:
+- Kesin doğru olduğundan emin olmadığın HER rakamı, tarihi, yüzdeyi, görev/kurum adını metinden çıkar
+  ve cümleyi rakamsız, doğru biçimde yeniden yaz.
+- Yanlış olduğunu bildiğin bir bilgi varsa düzelt ya da o kareyi tamamen çıkar.
+- Başlık ve kapak abartılı ama yanıltıcı olmamalı.
+- En az 5 kare kalmalı; kalmıyorsa "reject": true yaz.
+Aynı şemada düzeltilmiş JSON döndür ve ekle: "review_notes": ["yaptığın her değişiklik, kısa"], "reject": false.
+YALNIZCA JSON döndür."""
+
+
+def review_post(post: dict) -> dict:
+    """İkinci geçiş: modelin kendi çıktısını doğruluk açısından denetlemesi."""
+    if not CFG["llm"].get("fact_check", True):
+        return post
+    text = ask_llm_with(REVIEW, json.dumps(post, ensure_ascii=False))
+    checked = _extract_json(text)
+    if checked.get("reject"):
+        raise ValueError("Doğrulama editörü gönderiyi reddetti: " + "; ".join(checked.get("review_notes", [])))
+    validate(checked)
+    for note in checked.get("review_notes", []):
+        log.info("Düzeltme: %s", note)
+    return checked
 
 
 def validate(post: dict) -> None:

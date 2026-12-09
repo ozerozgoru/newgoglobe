@@ -34,10 +34,12 @@ llm:
   # Ücretsiz: Google AI Studio (Gemini) anahtarı. Yedek olarak GROQ_API_KEY varsa Groq kullanılır.
   gemini_models: ["gemini-flash-lite-latest", "gemini-flash-latest"]   # sırayla denenir
   groq_model: "openai/gpt-oss-120b"
+  fact_check: true          # ikinci geçiş: model kendi metnindeki şüpheli rakamları ayıklar
   use_web_search: false     # ücretsiz kotada Google arama yok (429); ücretli anahtarla true yapılabilir
 
 images:
-  provider: "pixabay"        # pixabay | pexels | ai (ai için images.py içindeki fonksiyonu doldur)
+  # Sırayla denenir. Uzay/bilim konularında NASA otomatik olarak öne alınır.
+  order: ["wikimedia", "nasa", "pixabay"]
   min_width: 1080
 
 render:
@@ -46,12 +48,12 @@ render:
   slides_min: 5
   slides_max: 8
 
-# true ise sabah üretilen gönderiler "approved": true yapılmadan yayınlanmaz
-# (GitHub mobil uygulamasından queue/<tarih>/<slot>/post.json dosyasını düzenleyerek onaylarsın)
-require_approval: false
+# Onay modu: sabah üretilen her gönderi için GitHub'da "Onay: ..." başlıklı bir issue açılır.
+# GitHub mobil uygulamasında issue'ya 👍 bırakırsan paylaşılır, 👎 bırakırsan paylaşılmaz.
+require_approval: true    # her gönderi için GitHub issue açılır; 👍 = paylaş, 👎 = paylaşma
 
 instagram:
-  enabled: false   # önizleme onaylanınca true yapılacak
+  enabled: true
   api_host: "https://graph.instagram.com"
   api_version: "v24.0"
   post_story: true           # gönderinin kapağını hikaye olarak da paylaş

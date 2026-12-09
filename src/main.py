@@ -38,8 +38,12 @@ def render_post(post: dict, folder: Path, image_source) -> list[Path]:
     paths.append(render.render_cover(img, post["cover_headline"], folder / "00_cover.jpg"))
     total = len(post["slides"])
     for i, s in enumerate(post["slides"], start=1):
-        simg, credit = image_source(s["image_query"])
-        credits.append(credit)
+        try:
+            simg, credit = image_source(s["image_query"])
+            credits.append(credit)
+        except LookupError as e:
+            log.warning("%s — kapak görseli tekrar kullanılıyor", e)
+            simg = img
         paths.append(render.render_slide(simg, s["title"], s["text"], i, total, folder / f"{i:02d}.jpg"))
     paths.append(render.render_cta(img, folder / "99_cta.jpg"))
     render.render_story(paths[0], folder / "story.jpg")
@@ -49,7 +53,8 @@ def render_post(post: dict, folder: Path, image_source) -> list[Path]:
 
 def build_caption(post: dict) -> str:
     sources = sorted({s["source_url"] for s in post["slides"]})
-    photo = sorted({f"{c['photographer']} ({c['provider']})" for c in post.get("credits", []) if c})
+    photo = sorted({f"{c['photographer']} ({c['provider']}, {c.get('license', '')})".replace(", )", ")")
+                    for c in post.get("credits", []) if c})
     parts = [post["caption"].strip(), ""]
     if photo:
         parts.append("📷 " + ", ".join(photo))
@@ -75,11 +80,16 @@ def cmd_generate(args) -> None:
     used: set[str] = set()
     for slot, post in zip(slots, posts):
         folder = d / slot.replace(":", "")
-        render_post(post, folder, lambda q: find_image(q, used))
+        render_post(post, folder, lambda q, pl=post.get("pillar"): find_image(q, used, pl))
         post["final_caption"] = build_caption(post)
         post.update({"slot": slot, "approved": not CFG["require_approval"],
-                     "instagram": None, "tiktok": None, "ai_generated": CFG["images"]["provider"] == "ai"})
+                     "instagram": None, "tiktok": None, "ai_generated": CFG["images"].get("provider") == "ai"})
         write_json(folder / "post.json", post)
+        if CFG["require_approval"]:
+            import approval
+
+            post["issue"] = approval.open_issue(folder, post)
+            write_json(folder / "post.json", post)
         remember(post, today.strftime("%Y-%m-%d"))
         log.info("%s slotu hazır: %s", slot, post["cover_headline"])
 
@@ -136,9 +146,16 @@ def cmd_publish_instagram(args) -> None:
                          "permalink": ig.permalink(media_id), "image_urls": urls}
     write_json(folder / "post.json", meta)
     if CFG["instagram"].get("post_story"):
-        story_url = upload(folder / "story.jpg", f"{folder.parent.name}/{folder.name}/story.jpg")
-        meta["instagram"]["story_id"] = ig.publish_story(story_url)
-        write_json(folder / "post.json", meta)
+        try:
+            story_url = upload(folder / "story.jpg", f"{folder.parent.name}/{folder.name}/story.jpg")
+            meta["instagram"]["story_id"] = ig.publish_story(story_url)
+            write_json(folder / "post.json", meta)
+        except Exception as e:  # noqa: BLE001
+            log.warning("Hikaye paylaşılamadı: %s", e)
+    if meta.get("issue"):
+        import approval
+
+        approval.close_issue(meta["issue"], f"✅ Paylaşıldı: {meta['instagram'].get('permalink', '')}", "paylasildi")
 
 
 def next_due(now_dt=None) -> Path | None:
@@ -151,7 +168,7 @@ def next_due(now_dt=None) -> Path | None:
             continue
         folder = d / slot.replace(":", "")
         meta = read_json(folder / "post.json")
-        if meta and not meta.get("instagram") and meta.get("approved"):
+        if meta and not meta.get("instagram") and meta.get("approved") and not meta.get("rejected"):
             return folder
     return None
 
@@ -164,6 +181,10 @@ def cmd_auto(args) -> None:
     if not (d.exists() and any(d.glob("*/post.json"))):
         log.info("Bugünün kuyruğu yok, üretiliyor")
         cmd_generate(types.SimpleNamespace(force=False))
+    import approval
+
+    approval.sync(day_dir(now()))
+    approval.expire_old(day_dir(now()), QUEUE)
     if not CFG["instagram"]["enabled"] or not os.environ.get("IG_ACCESS_TOKEN"):
         log.info("Instagram bağlı değil, yayın atlandı")
         return
