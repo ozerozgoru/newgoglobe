@@ -134,7 +134,24 @@
   "final_caption": "Martian gökyüzünde kayıp bir iz: Metan!\nMetan, Mars’ın su geçmişi ve olası yaşam izleriyle bağlanıyor, ama ölçümler çelişkili. Bazı görevler metan tespit ederken, diğerleri bulamıyor.\nKaydet, sonra tekrar bak.\nSizce Mars’taki metan bir yaşam işareti mi?\n\n📷 MelbourneAndrewPhotos (Pixabay), NoMercy98 (Pixabay), PublicDomainPictures (Pixabay), WikiImages (Pixabay), geralt (Pixabay), rMeghann (Pixabay)\nKaynak: esa.int, mars.nasa.gov, nasa.gov, nature.com, science.nasa.gov\n\n#Mars #Methane #Uzay #Bilim #MarsExploration #NASA #ESA #Keşif #YaşamArayışı #SpaceScience",
   "slot": "08:45",
   "approved": true,
-  "instagram": null,
+  "instagram": {
+    "media_id": "17898263499685374",
+    "published_at": "2026-12-09T22:22:17.732276+03:00",
+    "permalink": "https://www.instagram.com/p/DgvUbp2AcML/",
+    "image_urls": [
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-09/0845/00_cover.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-09/0845/01.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-09/0845/02.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-09/0845/03.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-09/0845/04.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-09/0845/05.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-09/0845/06.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-09/0845/07.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-09/0845/08.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-09/0845/99_cta.jpg"
+    ],
+    "story_id": "18109269227374340"
+  },
   "tiktok": null,
   "ai_generated": false
 }
