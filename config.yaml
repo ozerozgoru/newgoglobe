@@ -1,0 +1,73 @@
+# NewGo Globe — otomasyon ayarları
+brand:
+  name: "NewGo Globe"
+  handle: "@newgoglobe"
+  logo_text: "NG"
+  accent: "#FFC83D"       # sarı vurgu
+  background: "#0B0B0F"
+  text: "#FFFFFF"
+
+language: "tr"
+timezone: "Europe/Istanbul"
+
+# Her gün kaç gönderi üretilecek (slot sayısıyla aynı olmalı)
+posts_per_day: 3
+
+# Paylaşım slotları (Türkiye saati). GitHub Actions cron'ları .github/workflows/publish.yml içinde
+# bu saatlerin UTC karşılığıdır (TR = UTC+3). Saat değiştirirsen ikisini birlikte güncelle.
+slots:
+  weekday: ["08:45", "12:40", "21:10"]
+  weekend: ["10:30", "13:30", "21:30"]
+tiktok_delay_minutes: 30
+jitter_minutes: 3          # spam algısını azaltmak için ±rastgele kayma
+
+# İçerik sütunları ve haftalık ağırlıkları
+pillars:
+  - {id: extreme_places, name: "Uç yerler", weight: 5}
+  - {id: comparison, name: "Karşılaştırma", weight: 4}
+  - {id: listicle, name: "Sayılı liste", weight: 5}
+  - {id: science_space, name: "Bilim ve uzay", weight: 4}
+  - {id: good_news, name: "İyi haber", weight: 3}
+
+llm:
+  order: ["groq", "gemini"]   # önce Groq (hızlı), olmazsa Gemini
+  # Ücretsiz: Google AI Studio (Gemini) anahtarı. Yedek olarak GROQ_API_KEY varsa Groq kullanılır.
+  gemini_models: ["gemini-flash-lite-latest", "gemini-flash-latest"]   # sırayla denenir
+  groq_model: "openai/gpt-oss-120b"
+  use_web_search: false     # ücretsiz kotada Google arama yok (429); ücretli anahtarla true yapılabilir
+
+images:
+  provider: "pixabay"        # pixabay | pexels | ai (ai için images.py içindeki fonksiyonu doldur)
+  min_width: 1080
+
+render:
+  width: 1080
+  height: 1350               # 4:5 dikey
+  slides_min: 5
+  slides_max: 8
+
+# true ise sabah üretilen gönderiler "approved": true yapılmadan yayınlanmaz
+# (GitHub mobil uygulamasından queue/<tarih>/<slot>/post.json dosyasını düzenleyerek onaylarsın)
+require_approval: false
+
+instagram:
+  enabled: true
+  api_host: "https://graph.instagram.com"
+  api_version: "v24.0"
+  post_story: true           # gönderinin kapağını hikaye olarak da paylaş
+
+tiktok:
+  # Ücretsiz kurulumda kapalı: TikTok foto API'si doğrulanmış alan adı ister.
+  # Şimdilik TikTok'a görselleri telefondan elle at (queue klasöründen indir).
+  enabled: false
+  # DIRECT_POST: denetimden geçmiş uygulama gerekir (yoksa gönderiler gizli kalır)
+  # MEDIA_UPLOAD: taslak olarak TikTok gelen kutuna düşer, tek dokunuşla yayınlarsın
+  post_mode: "MEDIA_UPLOAD"
+  privacy_level: "PUBLIC_TO_EVERYONE"
+  auto_add_music: true
+
+storage:
+  provider: "jsdelivr"       # ücretsiz; depo herkese açık olmalı. Alternatif: s3 (Cloudflare R2)
+  github_repo: "ozerozgoru/newgoglobe"
+  public_base_url: "https://cdn.newgoglobe.com"
+  bucket: "newgoglobe"
