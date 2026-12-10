@@ -119,8 +119,23 @@
   ],
   "final_caption": "İskandinav okulları arasındaki farklar düşündüğünüzden daha çarpıcı! Finlandiya’nın esnek müfredatı, İsveç’in standartlarıyla nasıl çelişiyor? Öğrenci refahı ve sınav kültürü de ayrı bir boyut kazanıyor. Kaydet, sonra tekrar bak. Siz hangi eğitim modelini daha çekici buluyorsunuz?\n\n📷 Arild Vågen (Wikimedia Commons, CC BY-SA 4.0), ArildV (Wikimedia Commons, CC BY-SA 4.0), GualdimG (Wikimedia Commons, CC BY-SA 4.0), Leo-setä (Wikimedia Commons, CC BY 2.0), Mikkoau (Wikimedia Commons, CC BY-SA 4.0), brewbooks from near Seattle, USA (Wikimedia Commons, CC BY-SA 2.0)\nKaynak: en.wikipedia.org\n\n#eğitim #Finlandiya #İsveç #İskandinav #öğrenme #education #school #comparison #learning #studentlife #globaleducation #trend",
   "slot": "08:45",
-  "approved": false,
-  "instagram": null,
+  "approved": true,
+  "instagram": {
+    "media_id": "18652821370047714",
+    "published_at": "2026-12-10T11:23:53.372358+03:00",
+    "permalink": "https://www.instagram.com/p/Dgwt4TljGUw/",
+    "image_urls": [
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-10/0845/00_cover.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-10/0845/01.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-10/0845/02.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-10/0845/03.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-10/0845/04.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-10/0845/05.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-10/0845/06.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-10/0845/99_cta.jpg"
+    ],
+    "story_id": "18114042326189811"
+  },
   "tiktok": null,
   "ai_generated": false,
   "issue": 1
