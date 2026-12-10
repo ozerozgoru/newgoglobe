@@ -22,12 +22,12 @@ tiktok_delay_minutes: 30
 jitter_minutes: 3          # spam algısını azaltmak için ±rastgele kayma
 
 # İçerik sütunları ve haftalık ağırlıkları
-pillars:
+pillars:   # onnewgo tarzı dağılım: karşılaştırma ve sayılı liste ağırlıklı
+  - {id: comparison, name: "Karşılaştırma", weight: 6}
+  - {id: listicle, name: "Sayılı liste", weight: 6}
   - {id: extreme_places, name: "Uç yerler", weight: 5}
-  - {id: comparison, name: "Karşılaştırma", weight: 4}
-  - {id: listicle, name: "Sayılı liste", weight: 5}
-  - {id: science_space, name: "Bilim ve uzay", weight: 4}
-  - {id: good_news, name: "İyi haber", weight: 3}
+  - {id: science_space, name: "Bilim ve uzay", weight: 3}
+  - {id: good_news, name: "İyi haber", weight: 2}
 
 llm:
   order: ["groq", "gemini"]   # önce Groq (hızlı), olmazsa Gemini
@@ -50,7 +50,7 @@ render:
 
 # Onay modu: sabah üretilen her gönderi için GitHub'da "Onay: ..." başlıklı bir issue açılır.
 # GitHub mobil uygulamasında issue'ya 👍 bırakırsan paylaşılır, 👎 bırakırsan paylaşılmaz.
-require_approval: true    # her gönderi için GitHub issue açılır; 👍 = paylaş, 👎 = paylaşma
+require_approval: false   # tam otomatik. true yaparsan her gönderi için 👍/👎 onay kaydı açılır
 
 instagram:
   enabled: true

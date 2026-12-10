@@ -17,7 +17,7 @@ UA = {"User-Agent": "NewGoGlobeBot/1.0 (https://github.com/ozerozgoru/newgoglobe
 MIN_W = CFG["images"]["min_width"]
 # Harita, şema, logo vb. carousel için uygun olmayan dosyaları ele
 BAD_TITLE = re.compile(r"map|diagram|chart|logo|flag|graph|plot|svg|icon|seal|coat of arms|"
-                       r"locator|scheme|schematic|table|text|signature|stamp", re.I)
+                       r"locator|scheme|schematic|table|text|signature|stamp|patch|insignia|emblem|badge|poster|cover|screenshot|infographic", re.I)
 OK_LICENSE = re.compile(r"public domain|pd|cc0|cc by|cc-by", re.I)
 
 

@@ -25,7 +25,16 @@ Kurallar:
 - Konu seçerken iyi belgelenmiş, Wikipedia'da ayrıntılı maddesi olan konuları seç.
 - Her iddia gerçek ve doğrulanabilir olmalı. Her kare için güvenilir bir kaynak URL'si ver
   (ansiklopedi, büyük haber ajansı, bilimsel kurum). Emin olmadığın bilgiyi YAZMA.
-- Kapak başlığı cevabı vermez, kaydırmaya zorlar. En fazla 70 karakter.
+- KAPAK BAŞLIĞI FORMÜLÜ (en önemli büyüme kuralı): Başlık cevabı vermez, kaydırmaya zorlar.
+  En fazla 65 karakter, sade günlük Türkçe. Sütuna göre şu kalıplardan birini kullan (kelimeleri kendin seç):
+    * comparison  -> "[A] ve [B] arasındaki fark şaşırtıyor" / "[A]'da normal, [B]'de yasak: …"
+    * extreme_places -> "Dünyanın en [sıfat] [yer]inde insanlar nasıl yaşıyor?" / "[Yer]: [şaşırtıcı özellik] olan yer"
+    * listicle    -> "Para verseniz bile [eylem] istemeyeceğiniz [N] yer" / "Bakış açınızı değiştirecek [N] [şey]"
+    * science_space -> "Bilim insanları [şey]i açıklayamıyor" / "[Gökcismi]nde [şaşırtıcı olgu] var"
+    * good_news   -> "Bu hafta dünyada yaşanan [N] güzel gelişme" / "Gözünüzden kaçmış olabilecek güzel bir haber"
+  Sahte aciliyet ("Az önce", "Son dakika") ve yanıltıcı abartı YASAK; başlıkta söz verilen şey karelerde gerçekten olmalı.
+  Başka hesapların başlıklarını kelimesi kelimesine kullanma.
+- Sayılı listede kare sayısı başlıktaki sayıya eşit olsun.
   Vurgulanacak 1-3 kelimeyi *yıldız* içine al (ör: "Dünyanın *en soğuk* köyünde hayat").
 - Başka hesapların başlıklarını kopyalama; özgün yaz.
 - Kare metinleri kısa: başlık en fazla 45 karakter, açıklama en fazla 160 karakter.

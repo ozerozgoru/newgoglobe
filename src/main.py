@@ -275,6 +275,18 @@ def cmd_report(args) -> None:
         if scores[worst] < 0.6 * scores[best]:
             lines += ["", f"**Öneri:** {worst} slotu en iyi slotun %60'ının altında. "
                           "config.yaml ve publish.yml içinde bu slotu 1 saat kaydırmayı dene."]
+    # Sabitleme önerisi: kaydetme oranı en yüksek 3 gönderi (Instagram API sabitlemeye izin vermez)
+    perms = {}
+    for meta_path in QUEUE.glob("*/*/post.json"):
+        m = read_json(meta_path)
+        if m.get("instagram"):
+            perms[m["instagram"]["media_id"]] = m["instagram"].get("permalink", "")
+    ranked = sorted(rows.items(), key=lambda kv: (kv[1].get("saved", 0) + kv[1].get("shares", 0)) /
+                    max(kv[1].get("reach", 1), 1), reverse=True)[:3]
+    if ranked:
+        lines += ["", "## Profilde sabitlenecek 3 gönderi", "Kaydetme + paylaşım oranı en yüksek olanlar. "
+                  "Instagram'da gönderiyi aç → ⋯ → Profilinde sabitle.", ""]
+        lines += [f"{i}. {r['topic']} — {perms.get(mid, '')}" for i, (mid, r) in enumerate(ranked, 1)]
     (DATA / "report.md").write_text("\n".join(lines), encoding="utf-8")
     log.info("Rapor yazıldı: data/report.md")
 
