@@ -143,5 +143,6 @@
   "instagram": null,
   "tiktok": null,
   "ai_generated": false,
-  "issue": 2
+  "issue": 2,
+  "expired": true
 }

@@ -1,0 +1,111 @@
+{
+  "topic": "Darvaza Çukuru",
+  "pillar": "extreme_places",
+  "cover_headline": "Darvaza Çukuru: *Alevli* çölün *korkunç* manzarası",
+  "cover_image_query": "Darvaza Turkmenistan",
+  "slides": [
+    {
+      "title": "1971'de başlayan alev",
+      "text": "Sovyet sondajı sırasında çöküp çıkan metan, bir çakmakla tutuşturuldu ve o günden beri yanıyor.",
+      "image_query": "Darvaza crater night",
+      "source_url": "https://en.wikipedia.org/wiki/Darvaza_Gas_Crater"
+    },
+    {
+      "title": "Gece turizmi magneti",
+      "text": "Karanlık çöl içinde yükselen kızıl ışık, macera tutkunları ve fotoğrafçılar için eşsiz bir çekim noktası.",
+      "image_query": "Darvaza tourists",
+      "source_url": "https://en.wikipedia.org/wiki/Darvaza_Gas_Crater"
+    },
+    {
+      "title": "Çevreye etkisi",
+      "text": "Sürekli yanma, önemli miktarda CO₂ salıyor ve bölgedeki hava kalitesini etkiliyor.",
+      "image_query": "Darvaza smoke",
+      "source_url": "https://en.wikipedia.org/wiki/Darvaza_Gas_Crater"
+    },
+    {
+      "title": "Yerel efsaneler ve yaşam",
+      "text": "Köylüler çukuru 'Cehennemin Kapısı' olarak adlandırıyor, bazıları ise kutsal bir yer olarak görüyor.",
+      "image_query": "Darvaza locals",
+      "source_url": "https://en.wikipedia.org/wiki/Darvaza_Gas_Crater"
+    },
+    {
+      "title": "Sönmesi için planlar",
+      "text": "Uzmanlar, gazı yakmadan söndürmenin zor olduğunu, maliyet ve güvenlik sorunları nedeniyle ertelediğini belirtiyor.",
+      "image_query": "Darvaza extinguish plan",
+      "source_url": "https://en.wikipedia.org/wiki/Darvaza_Gas_Crater"
+    }
+  ],
+  "caption": "Gece gökyüzünü aydınlatan dev ateş hâlâ yanıyor. 1971'de bir kazadan çıkan bu alev, çölün kalbinde yanan bir ışık gibi. Çevresindeki köylerle nasıl bir etkileşim içinde? Kaydet, sonra tekrar bak. Bu ateşi gerçekten söndürebilir miyiz?",
+  "hashtags": [
+    "#Darvaza",
+    "#DoorToHell",
+    "#Turkmenistan",
+    "#ExtremePlaces",
+    "#Ateş",
+    "#Gezi",
+    "#Travel",
+    "#Nature",
+    "#Adventure",
+    "#Explore",
+    "#Science"
+  ],
+  "story_poll": {
+    "question": "Bu ateşi söndürmek gerekir mi?",
+    "options": [
+      "Evet, çevre için",
+      "Hayır, turizm için"
+    ]
+  },
+  "tiktok_title": "Darvaza Çukuru: 1971'den beri yanıp süren çöl alevi!",
+  "review_notes": [
+    "Slide 3'te CO₂ miktarı rakamsız hâle getirildi."
+  ],
+  "reject": false,
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Tormod Sandtorv (original picture)\nHellbus (derived work)",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Darvasa_gas_crater_panorama_crop.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "JPSS imagery: CSU/CIRA &amp; NOAA/NESDIS",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Fires_Reduce_in_the_Darvaza_Gas_Crater_(CIRA_2025-05-11_-_firetemp_doortohell_nolabels0).png"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Habana_Inside",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/girl-model-woman-beauty-adventure-9254216/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Riverbum",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/red-baron-squadron-smoke-air-show-9569430/"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Angshuman Chatterjee",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Palvan_Gate_Of_Khiva_(230164765).jpeg"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "maxmann",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/smoke-fire-burn-flame-3296198/"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Darvaza_Gas_Crater"
+  ],
+  "final_caption": "Gece gökyüzünü aydınlatan dev ateş hâlâ yanıyor. 1971'de bir kazadan çıkan bu alev, çölün kalbinde yanan bir ışık gibi. Çevresindeki köylerle nasıl bir etkileşim içinde? Kaydet, sonra tekrar bak. Bu ateşi gerçekten söndürebilir miyiz?\n\n📷 Angshuman Chatterjee (Wikimedia Commons, CC BY-SA 3.0), Habana_Inside (Pixabay, Pixabay License), JPSS imagery: CSU/CIRA &amp; NOAA/NESDIS (Wikimedia Commons, Public domain), Riverbum (Pixabay, Pixabay License), Tormod Sandtorv (original picture)\nHellbus (derived work) (Wikimedia Commons, CC BY-SA 2.0), maxmann (Pixabay, Pixabay License)\nKaynak: en.wikipedia.org\n\n#Darvaza #DoorToHell #Turkmenistan #ExtremePlaces #Ateş #Gezi #Travel #Nature #Adventure #Explore #Science",
+  "slot": "12:40",
+  "approved": true,
+  "instagram": null,
+  "tiktok": null,
+  "ai_generated": false
+}

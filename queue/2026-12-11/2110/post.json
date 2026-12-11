@@ -1,0 +1,140 @@
+{
+  "topic": "Kuzey Işıkları: Norveç vs Kanada",
+  "pillar": "comparison",
+  "cover_headline": "Norveç ve Kanada arasındaki fark şaşırtıyor",
+  "cover_image_query": "Norway aurora landscape",
+  "slides": [
+    {
+      "title": "Coğrafi konum ve gökyüzü netliği",
+      "text": "Norveç'in kuzey kıyısı, deniz etkisiyle bulutları çabuk dağıtır; Kanada'nın iç kesimleri geniş ufuklar sunar.",
+      "image_query": "Norway aurora coast",
+      "source_url": "https://en.wikipedia.org/wiki/Aurora"
+    },
+    {
+      "title": "Erişilebilirlik ve ulaşım kolaylığı",
+      "text": "Norveç'te Tromsø gibi şehirler doğrudan uçuşla ulaşılır; Kanada'nın kuzey bölgeleri genellikle uzun yolculuklar gerektirir.",
+      "image_query": "Tromso Norway airport",
+      "source_url": "https://en.wikipedia.org/wiki/Troms%C3%B8"
+    },
+    {
+      "title": "Turist altyapısı ve konaklama",
+      "text": "Norveç, kış turizmi odaklı oteller ve cam kupeller sunar; Kanada, dağ kabinleri ve kamp alanlarıyla doğa tutkunlarını çeker.",
+      "image_query": "Norway winter hotel",
+      "source_url": "https://en.wikipedia.org/wiki/Tourism_in_Norway"
+    },
+    {
+      "title": "En iyi izleme zamanları",
+      "text": "Karanlık geceler ve aktif güneş fırtınaları her iki ülkede de kış aylarında yoğunlaşır; ancak kuzey ışıkları izlemek için en uygun koşullar genellikle Norveç'in kıyı bölgelerinde görülür.",
+      "image_query": "aurora night sky",
+      "source_url": "https://en.wikipedia.org/wiki/Aurora"
+    },
+    {
+      "title": "Yerel kültür ve kutlamalar",
+      "text": "Norveç'te kuzey ışıkları festivalleri ve Sami kültürü öne çıkar; Kanada'da yerli halkların efsaneleri ve fotoğraf yarışmaları popüler.",
+      "image_query": "Sami culture festival",
+      "source_url": "https://en.wikipedia.org/wiki/S%C3%A1mi_people"
+    },
+    {
+      "title": "Işık kirliliği ve gökyüzü koruması",
+      "text": "Norveç'in korunan karanlık bölgeleri, ışık kirliliğini minimize eder; Kanada'da geniş milli parklar aynı avantajı sağlar.",
+      "image_query": "dark sky park Norway",
+      "source_url": "https://en.wikipedia.org/wiki/Light_pollution"
+    },
+    {
+      "title": "Maliyet ve bütçe dostu seçenekler",
+      "text": "Norveç genellikle yüksek yaşam maliyetiyle bilinir, ancak toplu turlar uygun fiyatlıdır; Kanada, geniş alanlarıyla daha ekonomik kamp imkanı verir.",
+      "image_query": "camping Canada wilderness",
+      "source_url": "https://en.wikipedia.org/wiki/Canada"
+    }
+  ],
+  "caption": "Kuzey ışıkları iki ülkede farklı bir deneyim sunuyor.\nNorveç'in sahil kasabaları ve Kanada'nın vahşi doğası, gökyüzü gösterisini nasıl etkiliyor? Her iki destinasyonun avantajlarını keşfedin.\nKaydet, sonra tekrar bak. Hangi ülkeyi tercih edersiniz?",
+  "hashtags": [
+    "#KuzeyIşıkları",
+    "#AuroraBorealis",
+    "#NorwayTravel",
+    "#CanadaAdventure",
+    "#DoğaTutkunu",
+    "#KışKeşfi",
+    "#SeyahatRehberi",
+    "#TravelTurkey",
+    "#ExploreMore",
+    "#NatureLovers"
+  ],
+  "story_poll": {
+    "question": "Kuzey ışıklarını nerede izlemeyi tercih edersiniz?",
+    "options": [
+      "Norveç",
+      "Kanada"
+    ]
+  },
+  "tiktok_title": "Norveç ve Kanada'da kuzey ışıkları izleme farkı sizi şaşırtacak",
+  "review_notes": [
+    "Slide 4: corrected inaccurate claim about winter day length; removed specific comparison of day length.",
+    "Ensured no numeric data present; kept qualitative statements."
+  ],
+  "reject": false,
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Johannes Groll followhansi",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lofoten,_Norway_(Unsplash).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Commander U.S. Coast Guard Atlantic Area",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Healy_under_the_Aurora_Borealis_(51524404335).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Jeroen Komen from Utrecht, Netherlands",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Troms%C3%B8_airport,_Norway.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "martin_vmorris",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kvit%C3%A5vatn_Lodge,_Norway,_Winter_2013-14.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Stephan Sprinz",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Aurora_and_perseids.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Riddu  Riddu from Samuelsberg, Norge",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Riddu_Ri%C4%91%C4%91u_2019_Foto_%C3%98rjan_Marakatt_Bertelsen_(50140111558).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Lukas Beck",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Marwitz_Dreih%C3%BCgelweg_lub_2026-01-05_img03_snow.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to us",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Maroon_Bells%E2%80%93Snowmass_Wilderness_from_Burnt_Mountain.jpg"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Aurora",
+    "https://en.wikipedia.org/wiki/Canada",
+    "https://en.wikipedia.org/wiki/Light_pollution",
+    "https://en.wikipedia.org/wiki/S%C3%A1mi_people",
+    "https://en.wikipedia.org/wiki/Tourism_in_Norway",
+    "https://en.wikipedia.org/wiki/Troms%C3%B8"
+  ],
+  "final_caption": "Kuzey ışıkları iki ülkede farklı bir deneyim sunuyor.\nNorveç'in sahil kasabaları ve Kanada'nın vahşi doğası, gökyüzü gösterisini nasıl etkiliyor? Her iki destinasyonun avantajlarını keşfedin.\nKaydet, sonra tekrar bak. Hangi ülkeyi tercih edersiniz?\n\n📷 Commander U.S. Coast Guard Atlantic Area (Wikimedia Commons, CC BY 2.0), Jeroen Komen from Utrecht, Netherlands (Wikimedia Commons, CC BY-SA 2.0), Johannes Groll followhansi (Wikimedia Commons, CC0), Lukas Beck (Wikimedia Commons, CC BY 4.0), Riddu  Riddu from Samuelsberg, Norge (Wikimedia Commons, CC BY-SA 2.0), Stephan Sprinz (Wikimedia Commons, CC BY 4.0), This Photo was taken by Wolfgang Moroder.  \n\nFeel free to us (Wikimedia Commons, CC BY-SA 3.0), martin_vmorris (Wikimedia Commons, CC BY-SA 2.0)\nKaynak: en.wikipedia.org\n\n#KuzeyIşıkları #AuroraBorealis #NorwayTravel #CanadaAdventure #DoğaTutkunu #KışKeşfi #SeyahatRehberi #TravelTurkey #ExploreMore #NatureLovers",
+  "slot": "21:10",
+  "approved": true,
+  "instagram": null,
+  "tiktok": null,
+  "ai_generated": false
+}

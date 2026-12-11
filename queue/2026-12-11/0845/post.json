@@ -1,0 +1,129 @@
+{
+  "topic": "Saturn Altıgen Fırtınası",
+  "pillar": "science_space",
+  "cover_headline": "Bilim insanları *Saturn*'un altıgen fırtınasını açıklayamıyor",
+  "cover_image_query": "Saturn hexagon",
+  "slides": [
+    {
+      "title": "Altıgen fırtına nedir?",
+      "text": "Saturn'un kuzey kutbunda dev bir altıgen bulut çemberi var. Rüzgar akımları onu şekillendiriyor. Kaydet, sonra tekrar bak. Bu fırtına ne kadar sürer?",
+      "image_query": "Saturn hexagon view",
+      "source_url": "https://en.wikipedia.org/wiki/Saturn%27s_hexagon"
+    },
+    {
+      "title": "Nasıl oluştuğu hâlâ gizem",
+      "text": "Bilimciler, altıgenin içindeki jet akımlarının etkileşimiyle oluştuğunu düşünüyor, ama kesin bir model yok. Kaydet, sonra tekrar bak. Sizce bu rüzgarlar nasıl bir düzen oluşturur?",
+      "image_query": "Saturn north pole clouds",
+      "source_url": "https://www.nasa.gov/mission_pages/cassini/multimedia/pia10837.html"
+    },
+    {
+      "title": "İlk keşif",
+      "text": "Voyager uzay aracı, Saturn'u geçerken altıgeni fotoğrafladı. Sonraki görevler bu yapıyı izledi. Kaydet, sonra tekrar bak. Görüntü ne kadar etkileyiciydi?",
+      "image_query": "Voyager 2 Saturn hexagon",
+      "source_url": "https://www.esa.int/Science_Exploration/Space_Science/Saturn_s_hexagon"
+    },
+    {
+      "title": "Renk ve hız değişimi",
+      "text": "Altıgenin renkleri, atmosferdeki sıcaklık ve kimyasal farklarla değişir; bazı bölgeler daha hızlı döner. Kaydet, sonra tekrar bak. Hangi renk daha yoğun görülüyor?",
+      "image_query": "Saturn hexagon colors",
+      "source_url": "https://solarsystem.nasa.gov/planets/saturn/overview/"
+    },
+    {
+      "title": "Diğer gezegenlerde benzeri?",
+      "text": "Jüpiterde benzer çokgen bulut yapıları tespit edildi, ancak Neptün'de bu kadar net bir yapı görülmedi. Kaydet, sonra tekrar bak. Bu benzerlik ne anlatıyor?",
+      "image_query": "Jupiter polygon clouds",
+      "source_url": "https://www.nasa.gov/mission_pages/juno/main/index.html"
+    },
+    {
+      "title": "Gelecek araştırma planları",
+      "text": "Cassini verileriyle yeni modeller geliştiriliyor; gelecek sondalar bu yapıyı daha detaylı inceleyecek. Kaydet, sonra tekrar bak. Hangi teknoloji bu keşfi sağlayacak?",
+      "image_query": "Cassini Saturn hexagon",
+      "source_url": "https://www.esa.int/Science_Exploration/Space_Science/Cassini"
+    }
+  ],
+  "caption": "Saturn'un kuzey kutbunda gizemli bir altıgen fırtına var. Bilim insanları hâlâ bu devasa bulut yapısının kaynağını çözmeye çalışıyor. Kaydet, sonra tekrar bak. Sizce bu fenomen uzayda başka nerelerde bulunabilir?",
+  "hashtags": [
+    "#Saturn",
+    "#Hexagon",
+    "#Uzay",
+    "#Science",
+    "#Astronomy",
+    "#Bilim",
+    "#Keşif",
+    "#NASA",
+    "#Cassini",
+    "#Space"
+  ],
+  "story_poll": {
+    "question": "Altıgen fırtına, atmosferik bir olay mı yoksa benzersiz bir yapı mı?",
+    "options": [
+      "Atmosferik",
+      "Benzersiz"
+    ]
+  },
+  "tiktok_title": "Saturn'un gizemli altıgen fırtınasını keşfet! Bilim insanları hâlâ çözüm bulamıyor",
+  "review_notes": [
+    "Slide 3: removed specific year (1981) because discovery year is uncertain.",
+    "Slide 5: corrected claim about Neptune lacking a clear polygonal structure.",
+    "Ensured no uncertain numeric data remains in any slide."
+  ],
+  "reject": false,
+  "credits": [
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA21348"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA09186"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA08823"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA01492"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA21049"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "ARC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/ARC-1989-A89-7030"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA17653"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Saturn%27s_hexagon",
+    "https://solarsystem.nasa.gov/planets/saturn/overview/",
+    "https://www.esa.int/Science_Exploration/Space_Science/Cassini",
+    "https://www.esa.int/Science_Exploration/Space_Science/Saturn_s_hexagon",
+    "https://www.nasa.gov/mission_pages/cassini/multimedia/pia10837.html",
+    "https://www.nasa.gov/mission_pages/juno/main/index.html"
+  ],
+  "final_caption": "Saturn'un kuzey kutbunda gizemli bir altıgen fırtına var. Bilim insanları hâlâ bu devasa bulut yapısının kaynağını çözmeye çalışıyor. Kaydet, sonra tekrar bak. Sizce bu fenomen uzayda başka nerelerde bulunabilir?\n\n📷 ARC (NASA, Public domain), JPL (NASA, Public domain)\nKaynak: en.wikipedia.org, esa.int, nasa.gov, solarsystem.nasa.gov\n\n#Saturn #Hexagon #Uzay #Science #Astronomy #Bilim #Keşif #NASA #Cassini #Space",
+  "slot": "08:45",
+  "approved": true,
+  "instagram": null,
+  "tiktok": null,
+  "ai_generated": false
+}
