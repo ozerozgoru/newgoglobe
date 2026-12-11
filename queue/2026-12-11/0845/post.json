@@ -123,7 +123,22 @@
   "final_caption": "Saturn'un kuzey kutbunda gizemli bir altıgen fırtına var. Bilim insanları hâlâ bu devasa bulut yapısının kaynağını çözmeye çalışıyor. Kaydet, sonra tekrar bak. Sizce bu fenomen uzayda başka nerelerde bulunabilir?\n\n📷 ARC (NASA, Public domain), JPL (NASA, Public domain)\nKaynak: en.wikipedia.org, esa.int, nasa.gov, solarsystem.nasa.gov\n\n#Saturn #Hexagon #Uzay #Science #Astronomy #Bilim #Keşif #NASA #Cassini #Space",
   "slot": "08:45",
   "approved": true,
-  "instagram": null,
+  "instagram": {
+    "media_id": "18032361542697041",
+    "published_at": "2026-12-11T22:50:04.852311+03:00",
+    "permalink": "https://www.instagram.com/p/Dg0hLxso35q/",
+    "image_urls": [
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-11/0845/00_cover.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-11/0845/01.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-11/0845/02.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-11/0845/03.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-11/0845/04.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-11/0845/05.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-11/0845/06.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-11/0845/99_cta.jpg"
+    ],
+    "story_id": "18137251165706947"
+  },
   "tiktok": null,
   "ai_generated": false
 }
