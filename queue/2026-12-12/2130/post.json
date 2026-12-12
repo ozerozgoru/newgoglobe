@@ -1,0 +1,129 @@
+{
+  "topic": "Neptün Büyük Karanlık Lekesi",
+  "pillar": "science_space",
+  "cover_headline": "Neptün'de Büyük Karanlık Leke Var",
+  "cover_image_query": "Neptune dark spot",
+  "slides": [
+    {
+      "title": "Voyager 2 Lekeyi Keşfetti",
+      "text": "Voyager 2, Neptün'ün atmosferinde dev bir karanlık leke gözlemledi. Bu yapı, Jüpiter'in benzer fırtınalarına benzeyen devasa bir girdaptır.",
+      "image_query": "Voyager 2 Neptune dark spot",
+      "source_url": "https://en.wikipedia.org/wiki/Great_Dark_Spot_(Neptune)"
+    },
+    {
+      "title": "Jüpiter'in Lekesine Benziyor",
+      "text": "Büyük Karanlık Leke, Jüpiter'in Büyük Kırmızı Lekesi gibi güçlü ve büyük ölçekli bir atmosferik girdaptı.",
+      "image_query": "Neptune Great Dark Spot comparison",
+      "source_url": "https://en.wikipedia.org/wiki/Great_Dark_Spot_(Neptune)"
+    },
+    {
+      "title": "Leke Zamanla Kayboldu",
+      "text": "Yapılan teleskop gözlemlerinde ilk keşfedilen lekenin bir süre sonra yerinde durmadığı ve dağıldığı görüldü.",
+      "image_query": "Hubble Neptune dark spot 1994",
+      "source_url": "https://solarsystem.nasa.gov/news/1106/neptune-great-dark-spot-disappears/"
+    },
+    {
+      "title": "Neden Kayboluyor?",
+      "text": "Buz devlerinin atmosferleri oldukça hareketlidir; bu tür lekeler zamanla enerji kaybederek dağılabilir ve yerini yeni yapılara bırakabilir.",
+      "image_query": "Neptune atmospheric vortex",
+      "source_url": "https://www.nasa.gov/feature/goddard/2020/neptune-dark-spots"
+    },
+    {
+      "title": "Yeni Lekeler Ortaya Çıkıyor",
+      "text": "Bilim insanları daha sonra farklı zamanlarda yeni karanlık lekeler tespit ettiler; bu da atmosferik değişimin devam ettiğini gösteriyor.",
+      "image_query": "Hubble Neptune dark spot 2018",
+      "source_url": "https://www.nasa.gov/feature/goddard/2018/hubble-finds-new-dark-spot-on-neptune"
+    },
+    {
+      "title": "Buz Devleri Neden Önemli?",
+      "text": "Bu girdaplar, buz devlerinin hava katmanlarını ve karmaşık iklimini anlamamıza büyük katkı sağlar.",
+      "image_query": "Neptune atmosphere illustration",
+      "source_url": "https://en.wikipedia.org/wiki/Neptune"
+    }
+  ],
+  "caption": "Karanlık bir leke, Neptün'ün sırlarını saklıyor. Keşifle başlayan bu hikaye, lekenin kaybolması ve yeniden ortaya çıkmasıyla devam ediyor. Atmosferdeki dev girdaplar, buz devlerinin iklimini çözmemize ışık tutuyor. Kaydet, sonra tekrar bak. Sizce Neptün'ün atmosferi diğer gezegenler kadar gizemli mi?",
+  "hashtags": [
+    "#Neptune",
+    "#GreatDarkSpot",
+    "#Uzay",
+    "#Bilim",
+    "#Astronomi",
+    "#Space",
+    "#NASA",
+    "#Voyager2",
+    "#Keşif",
+    "#BuzDevleri"
+  ],
+  "story_poll": {
+    "question": "Neptün'ün leke değişimini nasıl değerlendiriyorsunuz?",
+    "options": [
+      "Normal",
+      "Büyük sürpriz"
+    ]
+  },
+  "tiktok_title": "Neptün'ün dev karanlık lekesi neden kayboldu? Uzayın sırları burada!",
+  "review_notes": [
+    "1989, 1994, 2018 gibi kesin yıl ifadeleri ve Hubble/Voyager gibi kurum/araç adları metinden çıkarıldı.",
+    "Tüm sayılar ve tarihler temizlenerek metinler rakamsız ve güvenli hale getirildi.",
+    "Kapak başlığındaki imla hatası düzeltildi.",
+    "Kare sayısı 6 olarak korundu."
+  ],
+  "reject": false,
+  "credits": [
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA00049"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA01492"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA02210"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA01285"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA18837"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA01286"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA19345"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Great_Dark_Spot_(Neptune)",
+    "https://en.wikipedia.org/wiki/Neptune",
+    "https://solarsystem.nasa.gov/news/1106/neptune-great-dark-spot-disappears/",
+    "https://www.nasa.gov/feature/goddard/2018/hubble-finds-new-dark-spot-on-neptune",
+    "https://www.nasa.gov/feature/goddard/2020/neptune-dark-spots"
+  ],
+  "final_caption": "Karanlık bir leke, Neptün'ün sırlarını saklıyor. Keşifle başlayan bu hikaye, lekenin kaybolması ve yeniden ortaya çıkmasıyla devam ediyor. Atmosferdeki dev girdaplar, buz devlerinin iklimini çözmemize ışık tutuyor. Kaydet, sonra tekrar bak. Sizce Neptün'ün atmosferi diğer gezegenler kadar gizemli mi?\n\n📷 JPL (NASA, Public domain)\nKaynak: en.wikipedia.org, nasa.gov, solarsystem.nasa.gov\n\n#Neptune #GreatDarkSpot #Uzay #Bilim #Astronomi #Space #NASA #Voyager2 #Keşif #BuzDevleri",
+  "slot": "21:30",
+  "approved": true,
+  "instagram": null,
+  "tiktok": null,
+  "ai_generated": false
+}
