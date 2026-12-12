@@ -123,8 +123,12 @@
   "final_caption": "Karanlık bir leke, Neptün'ün sırlarını saklıyor. Keşifle başlayan bu hikaye, lekenin kaybolması ve yeniden ortaya çıkmasıyla devam ediyor. Atmosferdeki dev girdaplar, buz devlerinin iklimini çözmemize ışık tutuyor. Kaydet, sonra tekrar bak. Sizce Neptün'ün atmosferi diğer gezegenler kadar gizemli mi?\n\n📷 JPL (NASA, Public domain)\nKaynak: en.wikipedia.org, nasa.gov, solarsystem.nasa.gov\n\n#Neptune #GreatDarkSpot #Uzay #Bilim #Astronomi #Space #NASA #Voyager2 #Keşif #BuzDevleri",
   "slot": "21:30",
   "approved": true,
-  "instagram": null,
+  "instagram": {
+    "media_id": "18099574862678675",
+    "published_at": "2026-12-12T23:21:52.417664+03:00",
+    "note": "önceki denemede yayınlanmış"
+  },
   "tiktok": null,
   "ai_generated": false,
-  "attempts": 1
+  "attempts": 2
 }
