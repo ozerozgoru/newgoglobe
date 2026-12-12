@@ -121,7 +121,22 @@
   "final_caption": "Socotra’nın *ejderha kanı* ağaçları, dünya üzerindeki en benzersiz yaşam formlarından biri. 6 şaşırtıcı gerçeği keşfetmek için kaydırın! 🌿✨\n\n📷 Ala Askool (Wikimedia Commons, CC BY-SA 4.0), Alex38 (Wikimedia Commons, CC BY 4.0), AnjaGh (Pixabay, Pixabay License), Boris Khvostichenko(User:Boriskhv) (Wikimedia Commons, CC BY-SA 4.0), Rod Waddington (Wikimedia Commons, CC BY-SA 4.0), Valerian Guillot (Wikimedia Commons, CC BY 2.0)\nKaynak: en.wikipedia.org, nationalgeographic.com, whc.unesco.org\n\n#Socotra #DragonsBloodTree #Nature #Travel #EcoTourism #UNESCO #Biodiversity #YabanHayatı #Discover",
   "slot": "10:30",
   "approved": true,
-  "instagram": null,
+  "instagram": {
+    "media_id": "18121475189014329",
+    "published_at": "2026-12-12T11:19:34.682586+03:00",
+    "permalink": "https://www.instagram.com/p/Dg12-BKjnnT/",
+    "image_urls": [
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-12/1030/00_cover.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-12/1030/01.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-12/1030/02.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-12/1030/03.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-12/1030/04.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-12/1030/05.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-12/1030/06.jpg",
+      "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@main/queue/2026-12-12/1030/99_cta.jpg"
+    ],
+    "story_id": "17918717274280165"
+  },
   "tiktok": null,
   "ai_generated": false
 }
