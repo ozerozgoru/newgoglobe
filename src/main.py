@@ -140,6 +140,19 @@ def cmd_publish_instagram(args) -> None:
         delay = random.randint(0, CFG["jitter_minutes"] * 2)
         log.info("%d dk bekleniyor (doğal görünüm)", delay)
         time.sleep(delay * 60)
+    meta["attempts"] = meta.get("attempts", 0) + 1
+    write_json(folder / "post.json", meta)
+    if meta["attempts"] > 3:
+        log.warning("%s 3 kez denendi; tekrar paylaşım riskine karşı atlanıyor.", folder)
+        meta["rejected"] = True
+        write_json(folder / "post.json", meta)
+        return
+    found = ig.find_published(meta["final_caption"])
+    if found:
+        log.warning("%s zaten yayınlanmış (%s); tekrar paylaşılmıyor.", folder, found)
+        meta["instagram"] = {"media_id": found, "published_at": now().isoformat(), "note": "önceki denemede yayınlanmış"}
+        write_json(folder / "post.json", meta)
+        return
     urls = upload_all(folder)
     media_id = ig.publish_carousel(urls, meta["final_caption"], meta.get("ai_generated", False))
     meta["instagram"] = {"media_id": media_id, "published_at": now().isoformat(),
