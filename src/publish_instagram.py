@@ -80,6 +80,17 @@ def publish_story(image_url: str) -> str:
     return media_id
 
 
+def find_published(caption: str, limit: int = 10) -> str | None:
+    """Son paylaşımlarda aynı açıklamaya sahip gönderi varsa id'sini döner (tekrar paylaşımı önler).
+    Instagram bazen media_publish'te hata döndürüp gönderiyi yine de yayınlıyor."""
+    key = " ".join(caption.split())[:120]
+    items = _get(f"{_user()}/media", fields="id,caption,timestamp", limit=limit).get("data", [])
+    for m in items:
+        if " ".join((m.get("caption") or "").split())[:120] == key:
+            return m["id"]
+    return None
+
+
 def permalink(media_id: str) -> str:
     return _get(media_id, fields="permalink").get("permalink", "")
 
