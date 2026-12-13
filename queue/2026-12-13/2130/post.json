@@ -133,8 +133,12 @@
   "final_caption": "Karanlık dipsler hâlâ uzayın en büyük gizemlerinden biri. Tabby Yıldızı, ışığını neden aniden azaltıyor? Bilim insanları toz, komet ve hatta uzaylı sinyallerini araştırdı, ama kesin bir cevap bulamadı. Kaydet, sonra tekrar bak. Sizce gerçek sebep ne olabilir?\n\n📷 GSFC (NASA, Public domain), JPL (NASA, Public domain), Pablo Carlos Budassi (Wikimedia Commons, CC BY-SA 4.0), brewbooks from near Seattle, USA (Wikimedia Commons, CC BY-SA 4.0)\nKaynak: en.wikipedia.org, nasa.gov, nature.com, seti.org\n\n#TabbyStar #Astronomy #SpaceMystery #Kepler #Science #Uzay #Gizem #Astronomi #NASA #ScienceExplained",
   "slot": "21:30",
   "approved": true,
-  "instagram": null,
+  "instagram": {
+    "media_id": "18124649515766040",
+    "published_at": "2026-12-13T23:20:29.402215+03:00",
+    "note": "önceki denemede yayınlanmış"
+  },
   "tiktok": null,
   "ai_generated": false,
-  "attempts": 1
+  "attempts": 2
 }
