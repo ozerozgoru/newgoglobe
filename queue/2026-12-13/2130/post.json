@@ -1,0 +1,139 @@
+{
+  "topic": "Tabby Yıldızı",
+  "pillar": "science_space",
+  "cover_headline": "*Karanlık* dips: Tabby Yıldızı neden açıklayamıyor?",
+  "cover_image_query": "Tabby star telescope",
+  "slides": [
+    {
+      "title": "Tabby Yıldızı kim?",
+      "text": "KIC 8462852, Kepler teleskobuyla keşfedilen ve ışığını düzensiz şekilde azaltan bir yıldız.",
+      "image_query": "Tabby star illustration",
+      "source_url": "https://en.wikipedia.org/wiki/Tabby%27s_Star"
+    },
+    {
+      "title": "Düşüşler neden şaşırtıyor?",
+      "text": "Yıldızın parlaklığı büyük ölçüde azalıyor, bu da tipik yıldızlarda görülmez.",
+      "image_query": "Kepler light curve",
+      "source_url": "https://www.nasa.gov/mission_pages/kepler/overview"
+    },
+    {
+      "title": "İlk tahmin: Uzayda toz mu?",
+      "text": "Araştırmacılar, dev bir toz bulutunun ışığı engellediğini düşündü, ancak tozun rengi beklenenden farklıydı.",
+      "image_query": "interstellar dust",
+      "source_url": "https://en.wikipedia.org/wiki/Tabby%27s_Star#Hypotheses"
+    },
+    {
+      "title": "Kometa sürüsü teorisi",
+      "text": "Çok sayıda komet parçacığının yıldız etrafında döndüğü fikri, dalgalı ışık düşüşlerini açıklayabilirdi.",
+      "image_query": "comet swarm",
+      "source_url": "https://en.wikipedia.org/wiki/Tabby%27s_Star#Hypotheses"
+    },
+    {
+      "title": "SETI sinyalleri araştırıldı",
+      "text": "Bilim insanları, uzaylı uygarlık izleri aramak için radyo dalgalarını taradı, ama anlamlı bir sinyal bulunmadı.",
+      "image_query": "SETI telescope",
+      "source_url": "https://seti.org/tabby-star"
+    },
+    {
+      "title": "En son bulgu: İnterstellar toz",
+      "text": "Yeni gözlemler, yıldız etrafındaki ince toz bulutunun ışığı geçici olarak engellediğini gösterdi, hâlâ tam açıklama yok.",
+      "image_query": "interstellar dust cloud",
+      "source_url": "https://www.nature.com/articles/s41550-020-01213-0"
+    },
+    {
+      "title": "Gelecek planları",
+      "text": "James Webb Uzay Teleskobu, yıldızın atmosferini ve çevresini daha net inceleyerek gizemi çözmeyi hedefliyor.",
+      "image_query": "James Webb telescope",
+      "source_url": "https://www.nasa.gov/feature/jwst-observes-tabby-star"
+    }
+  ],
+  "caption": "Karanlık dipsler hâlâ uzayın en büyük gizemlerinden biri. Tabby Yıldızı, ışığını neden aniden azaltıyor? Bilim insanları toz, komet ve hatta uzaylı sinyallerini araştırdı, ama kesin bir cevap bulamadı. Kaydet, sonra tekrar bak. Sizce gerçek sebep ne olabilir?",
+  "hashtags": [
+    "#TabbyStar",
+    "#Astronomy",
+    "#SpaceMystery",
+    "#Kepler",
+    "#Science",
+    "#Uzay",
+    "#Gizem",
+    "#Astronomi",
+    "#NASA",
+    "#ScienceExplained"
+  ],
+  "story_poll": {
+    "question": "Bu dimming fenomeninin en olası nedeni sizce nedir?",
+    "options": [
+      "Toz bulutu",
+      "Kometa sürüsü"
+    ]
+  },
+  "tiktok_title": "Tabby Yıldızı’nın *karanlık* dipsleri neden hâlâ çözülmedi?",
+  "review_notes": [
+    "Slide 4'teki 'Milyonlarca' ifadesi sayı içerdiği için kaldırıldı ve cümle rakamsız olarak yeniden yazıldı."
+  ],
+  "reject": false,
+  "credits": [
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA22081"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Pablo Carlos Budassi",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Disruptedplanet.jpg"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA17000"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA03184"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA20053"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "brewbooks from near Seattle, USA",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Allen_Telescope_Array_-_brewbooks.jpg"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA04211"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "GSFC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/by-the-dozen-nasas-james-webb-space-telescope-mirrors_23938941370_o"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tabby%27s_Star",
+    "https://en.wikipedia.org/wiki/Tabby%27s_Star#Hypotheses",
+    "https://seti.org/tabby-star",
+    "https://www.nasa.gov/feature/jwst-observes-tabby-star",
+    "https://www.nasa.gov/mission_pages/kepler/overview",
+    "https://www.nature.com/articles/s41550-020-01213-0"
+  ],
+  "final_caption": "Karanlık dipsler hâlâ uzayın en büyük gizemlerinden biri. Tabby Yıldızı, ışığını neden aniden azaltıyor? Bilim insanları toz, komet ve hatta uzaylı sinyallerini araştırdı, ama kesin bir cevap bulamadı. Kaydet, sonra tekrar bak. Sizce gerçek sebep ne olabilir?\n\n📷 GSFC (NASA, Public domain), JPL (NASA, Public domain), Pablo Carlos Budassi (Wikimedia Commons, CC BY-SA 4.0), brewbooks from near Seattle, USA (Wikimedia Commons, CC BY-SA 4.0)\nKaynak: en.wikipedia.org, nasa.gov, nature.com, seti.org\n\n#TabbyStar #Astronomy #SpaceMystery #Kepler #Science #Uzay #Gizem #Astronomi #NASA #ScienceExplained",
+  "slot": "21:30",
+  "approved": true,
+  "instagram": null,
+  "tiktok": null,
+  "ai_generated": false
+}

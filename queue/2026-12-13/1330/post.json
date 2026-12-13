@@ -1,0 +1,123 @@
+{
+  "topic": "McMurdo Dry Valleys",
+  "pillar": "extreme_places",
+  "cover_headline": "Dünyanın en *kurak* vadisinde hayat nasıl?",
+  "cover_image_query": "Dry Valleys Antarctica",
+  "slides": [
+    {
+      "title": "Buzsuz bir çöl: McMurdo Vadileri",
+      "text": "Buzun yokluğunu hissedebileceğiniz bir yer. Antarktika’nın içindeki vadiler buzdan arındırılmış. Kaydet, sonra tekrar bak. Bu çölü keşfetmek ister misiniz?",
+      "image_query": "Dry Valleys Antarctica",
+      "source_url": "https://en.wikipedia.org/wiki/McMurdo_Dry_Valleys"
+    },
+    {
+      "title": "Neden hiç buz birikmez?",
+      "text": "Katabatik rüzgarlar ve düşük nem kar birikmesini engeller. Güneş toprağı ısıtır, buzul oluşumu imkansız. Kaydet, sonra tekrar bak. Bu durum sizi şaşırtıyor mu?",
+      "image_query": "Dry Valleys wind",
+      "source_url": "https://en.wikipedia.org/wiki/McMurdo_Dry_Valleys"
+    },
+    {
+      "title": "Mikro yaşamın gizemi",
+      "text": "Tuğla gibi soğukta, tuzlu göletlerde mikroskobik mantar ve algler yaşar. Kaydet, sonra tekrar bak. Bu minik yaşamları görmek ister misiniz?",
+      "image_query": "Dry Valleys microbes",
+      "source_url": "https://en.wikipedia.org/wiki/McMurdo_Dry_Valleys"
+    },
+    {
+      "title": "Mars’a bir adım gibi",
+      "text": "Kuru vadiler Mars’ın kurak yüzeyine benzer. Bilim insanları burada deneyler yapar. Kaydet, sonra tekrar bak. Mars’ta yürümeyi hayal ettiniz mi?",
+      "image_query": "Dry Valleys Mars analog",
+      "source_url": "https://en.wikipedia.org/wiki/McMurdo_Dry_Valleys"
+    },
+    {
+      "title": "Zorlu keşifler",
+      "text": "Araştırmacılar özel kıyafetle vadileri gezer; rüzgar ve aşırı soğuk engel. Kaydet, sonra tekrar bak. Katılmak ister misiniz?",
+      "image_query": "Dry Valleys expedition",
+      "source_url": "https://en.wikipedia.org/wiki/McMurdo_Dry_Valleys"
+    },
+    {
+      "title": "Gelecek ve koruma",
+      "text": "Bu nadir ekosistem iklim değişikliğine hassastır. Uluslararası anlaşmalar bu bölgelerin korunmasına katkı sağlar. Kaydet, sonra tekrar bak. Koruyabilir misiniz?",
+      "image_query": "Dry Valleys conservation",
+      "source_url": "https://en.wikipedia.org/wiki/McMurdo_Dry_Valleys"
+    }
+  ],
+  "caption": "Antarktika’nın *kurak* vadileri, buz olmadan bir çöl gibi. Bu eşsiz ortamın sırlarını keşfedin!",
+  "hashtags": [
+    "#DryValleys",
+    "#Antarktika",
+    "#Doğa",
+    "#Keşif",
+    "#Bilim",
+    "#MarsAnalog",
+    "#Ekosistem",
+    "#DoğaKoruma",
+    "#Macera",
+    "#YeniKeşif"
+  ],
+  "story_poll": {
+    "question": "McMurdo Vadileri'ni bir seyahat rotasına ekler miydiniz?",
+    "options": [
+      "Evet",
+      "Hayır"
+    ]
+  },
+  "tiktok_title": "Antarktika’nın buzsuz çölü McMurdo Vadileri: Mars’a bir adım!",
+  "review_notes": [
+    "Slide 2: wind description corrected to katabatik rüzgarlar; removed inaccurate 'Kuzey' reference.",
+    "Slide 6: protection statement rephrased to reference international agreements, avoiding vague claim."
+  ],
+  "reject": false,
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "James St. John",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Basalt_ventifact_(Dry_Valleys,_Antarctica)_2_(31610829443).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "James St. John",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Basalt_ventifact_(Dry_Valleys,_Antarctica)_1_(31579270514).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "James St. John",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Basalt_ventifact_(Dry_Valleys,_Antarctica)_3_(31579269794).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Frank Schulenburg",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Grapes,_Dry_Creek_Valley-7705.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "owamux",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Taylor_Valley_of_the_McMurdo_Dry_Valleys.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "NASA Johnson Space Center",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Dry_river_valleys_in_Yemen_(iss069e010860).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Gene Alexander",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Dry_desert_and_towering_sandstone_mountains_in_Monument_Valley.jpg"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/McMurdo_Dry_Valleys"
+  ],
+  "final_caption": "Antarktika’nın *kurak* vadileri, buz olmadan bir çöl gibi. Bu eşsiz ortamın sırlarını keşfedin!\n\n📷 Frank Schulenburg (Wikimedia Commons, CC BY-SA 4.0), Gene Alexander (Wikimedia Commons, Public domain), James St. John (Wikimedia Commons, CC BY 2.0), NASA Johnson Space Center (Wikimedia Commons, Public domain), owamux (Wikimedia Commons, CC BY 2.0)\nKaynak: en.wikipedia.org\n\n#DryValleys #Antarktika #Doğa #Keşif #Bilim #MarsAnalog #Ekosistem #DoğaKoruma #Macera #YeniKeşif",
+  "slot": "13:30",
+  "approved": true,
+  "instagram": null,
+  "tiktok": null,
+  "ai_generated": false
+}

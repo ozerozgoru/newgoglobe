@@ -1,0 +1,126 @@
+{
+  "topic": "Bhutan vs Costa Rica karbon hedefleri",
+  "pillar": "comparison",
+  "cover_headline": "Bhutan ve Costa Rica arasındaki *karbon* farkı şaşırtıyor",
+  "cover_image_query": "Bhutan mountains",
+  "slides": [
+    {
+      "title": "Orman koruma politikaları",
+      "text": "Bhutan, ormanlarını anayasal bir hak olarak korur; Costa Rica ise kapsamlı orman koruma programlarıyla yüksek orman kaplamasına sahiptir.",
+      "image_query": "Bhutan forest",
+      "source_url": "https://en.wikipedia.org/wiki/Bhutan"
+    },
+    {
+      "title": "Yenilenebilir enerji kaynakları",
+      "text": "Bhutan enerjisinin büyük bir kısmını hidroelektrik kaynaklardan elde eder; Costa Rica ise hidroelektrik ve jeotermal gibi yenilenebilir kaynakları yoğun şekilde kullanır ve fosil yakıtlara çok az bağımlıdır.",
+      "image_query": "Costa Rica hydroelectric dam",
+      "source_url": "https://en.wikipedia.org/wiki/Costa_Rica"
+    },
+    {
+      "title": "Karbon nötr hedefleri",
+      "text": "Bhutan, karbon emisyonunu dengelemek için ormanlarını korumayı ve artırmayı taahhüt eder; Costa Rica ise uzun vadeli karbon nötr hedefi doğrultusunda politikalar geliştirmektedir.",
+      "image_query": "Costa Rica wind turbines",
+      "source_url": "https://en.wikipedia.org/wiki/Costa_Rica"
+    },
+    {
+      "title": "Ekoturizm ve ekonomi",
+      "text": "Bhutan, yüksek turizm vergisiyle ziyaretçi akışını sınırlar; Costa Rica ise ekoturizle yerel ekonomiyi canlandırır.",
+      "image_query": "Costa Rica ecotourism",
+      "source_url": "https://en.wikipedia.org/wiki/Costa_Rica"
+    },
+    {
+      "title": "Kültürel yaklaşımlar",
+      "text": "Bhutan’da ‘Mutluluk’ kavramı politikaları yönlendirir; Costa Rica’da doğa sevgisi toplumsal değerlerde ön plandadır.",
+      "image_query": "Bhutan cultural festival",
+      "source_url": "https://en.wikipedia.org/wiki/Bhutan"
+    },
+    {
+      "title": "Uluslararası taahhütler",
+      "text": "Bhutan, Birleşmiş Milletler iklim çerçevesine aktif katılır; Costa Rica da iklim eylem planlarını AB ve UN ile koordine eder.",
+      "image_query": "UN climate summit",
+      "source_url": "https://en.wikipedia.org/wiki/United_Nations"
+    }
+  ],
+  "caption": "İki küçük ülke, dünya çapında büyük bir fark yaratıyor! Orman korumadan yenilenebilir enerjiye, politikaları birbirinden farklı ama ortak bir hedefe odaklı. Karbon nötr yolculukları sizi şaşırtabilir.\nKaydet, sonra tekrar bak. Hangi ülkenin yaklaşımı daha ilham verici?",
+  "hashtags": [
+    "#karbon",
+    "#sürdürülebilir",
+    "#Bhutan",
+    "#CostaRica",
+    "#çevre",
+    "#climateaction",
+    "#greenenergy",
+    "#eko",
+    "#nature",
+    "#sustainability"
+  ],
+  "story_poll": {
+    "question": "Hangi ülkenin iklim politikası daha etkili?",
+    "options": [
+      "Bhutan",
+      "Costa Rica"
+    ]
+  },
+  "tiktok_title": "Bhutan ve Costa Rica’nın karbon yolculuğu sizi şaşırtacak!",
+  "review_notes": [
+    "Slide 1: removed inaccurate claim of \"dünyanın en yüksek orman kaplamasına sahip\" and rephrased to \"yüksek orman kaplamasına sahiptir\"",
+    "Slide 2: clarified Bhutan's energy as mainly hydroelectric, removed implication of geothermal; specified Costa Rica's mix of hydroelectric and geothermal",
+    "Slide 3: changed wording to reflect Costa Rica's long‑term carbon‑neutral goal instead of a zero‑emission target"
+  ],
+  "reject": false,
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Original:  Nina R from Africa\n\nDerivative work:  Unpetitprol",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Paro_Taktsang,_Bhutan_(edited).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Bernard Gagnon",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Taktsang_Heritage_Forest,_Bhutan.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:062_Lesson%27s_motmot_in_San_Jos%C3%A9_Province_Photo_by_Giles_Laurent.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "dconvertini",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Wind_turbines_-_Guanacaste_-_Costa_Rica.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "belemita@gmail.com",
+      "license": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Arenal_volcano_from_the_northeast_-_Costa_Rica_-_panoramio.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Richapandkar",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mesmerizing_colors_and_grace_while_witnessing_this_Traditional_Buddhist_Mask_Dance_at_the_Black-necked_Crane_Festival,_Gangte_Monastery,_Phobjikha_Valley,_Bhutan.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "UN Trade and Development (UNCTAD)",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Rebeca_Grynspan_meets_UN_Secretary-General_Ant%C3%B3nio_Guterres_at_the_Bel%C3%A9m_Climate_Summit_(COP30)_(54906392197).jpg"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bhutan",
+    "https://en.wikipedia.org/wiki/Costa_Rica",
+    "https://en.wikipedia.org/wiki/United_Nations"
+  ],
+  "final_caption": "İki küçük ülke, dünya çapında büyük bir fark yaratıyor! Orman korumadan yenilenebilir enerjiye, politikaları birbirinden farklı ama ortak bir hedefe odaklı. Karbon nötr yolculukları sizi şaşırtabilir.\nKaydet, sonra tekrar bak. Hangi ülkenin yaklaşımı daha ilham verici?\n\n📷 Bernard Gagnon (Wikimedia Commons, CC BY-SA 4.0), Giles Laurent (Wikimedia Commons, CC BY-SA 4.0), Original:  Nina R from Africa\n\nDerivative work:  Unpetitprol (Wikimedia Commons, CC BY 2.0), Richapandkar (Wikimedia Commons, CC BY-SA 4.0), UN Trade and Development (UNCTAD) (Wikimedia Commons, CC BY-SA 4.0), belemita@gmail.com (Wikimedia Commons, CC BY 3.0), dconvertini (Wikimedia Commons, CC BY-SA 2.0)\nKaynak: en.wikipedia.org\n\n#karbon #sürdürülebilir #Bhutan #CostaRica #çevre #climateaction #greenenergy #eko #nature #sustainability",
+  "slot": "10:30",
+  "approved": true,
+  "instagram": null,
+  "tiktok": null,
+  "ai_generated": false
+}
