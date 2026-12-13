@@ -117,8 +117,12 @@
   "final_caption": "Antarktika’nın *kurak* vadileri, buz olmadan bir çöl gibi. Bu eşsiz ortamın sırlarını keşfedin!\n\n📷 Frank Schulenburg (Wikimedia Commons, CC BY-SA 4.0), Gene Alexander (Wikimedia Commons, Public domain), James St. John (Wikimedia Commons, CC BY 2.0), NASA Johnson Space Center (Wikimedia Commons, Public domain), owamux (Wikimedia Commons, CC BY 2.0)\nKaynak: en.wikipedia.org\n\n#DryValleys #Antarktika #Doğa #Keşif #Bilim #MarsAnalog #Ekosistem #DoğaKoruma #Macera #YeniKeşif",
   "slot": "13:30",
   "approved": true,
-  "instagram": null,
+  "instagram": {
+    "media_id": "17948542479088802",
+    "published_at": "2026-12-13T15:21:27.452199+03:00",
+    "note": "önceki denemede yayınlanmış"
+  },
   "tiktok": null,
   "ai_generated": false,
-  "attempts": 1
+  "attempts": 2
 }
