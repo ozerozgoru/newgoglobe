@@ -1,4 +1,4 @@
-"""Instagram API (Instagram Login) ile carousel + hikaye yayınlama, token yenileme ve istatistik."""
+"""Instagram API (Instagram Login) ile carousel, Reels, hikaye (foto/video) yayınlama, token yenileme ve istatistik."""
 from __future__ import annotations
 
 import time
@@ -72,11 +72,41 @@ def publish_carousel(image_urls: list[str], caption: str, ai_generated: bool = F
     return media_id
 
 
+def publish_image(image_url: str, caption: str, ai_generated: bool = False) -> str:
+    params = {"image_url": image_url, "caption": caption}
+    if ai_generated:
+        params["is_ai_generated"] = "true"
+    cid = _post(f"{_user()}/media", **params)["id"]
+    _wait(cid)
+    media_id = _post(f"{_user()}/media_publish", creation_id=cid)["id"]
+    log.info("Instagram tek görsel yayınlandı: %s", media_id)
+    return media_id
+
+
 def publish_story(image_url: str) -> str:
     cid = _post(f"{_user()}/media", media_type="STORIES", image_url=image_url)["id"]
     _wait(cid)
     media_id = _post(f"{_user()}/media_publish", creation_id=cid)["id"]
     log.info("Instagram hikaye yayınlandı: %s", media_id)
+    return media_id
+
+
+def publish_reel(video_url: str, caption: str, cover_url: str | None = None) -> str:
+    params = {"media_type": "REELS", "video_url": video_url, "caption": caption, "share_to_feed": "true"}
+    if cover_url:
+        params["cover_url"] = cover_url
+    cid = _post(f"{_user()}/media", **params)["id"]
+    _wait(cid, timeout=900)  # video işlenmesi birkaç dakika sürebilir
+    media_id = _post(f"{_user()}/media_publish", creation_id=cid)["id"]
+    log.info("Instagram Reels yayınlandı: %s", media_id)
+    return media_id
+
+
+def publish_story_video(video_url: str) -> str:
+    cid = _post(f"{_user()}/media", media_type="STORIES", video_url=video_url)["id"]
+    _wait(cid, timeout=900)
+    media_id = _post(f"{_user()}/media_publish", creation_id=cid)["id"]
+    log.info("Instagram video hikaye yayınlandı: %s", media_id)
     return media_id
 
 
@@ -96,7 +126,10 @@ def permalink(media_id: str) -> str:
 
 
 def insights(media_id: str) -> dict:
-    data = _get(f"{media_id}/insights", metric="reach,saved,shares,likes,comments")
+    try:
+        data = _get(f"{media_id}/insights", metric="reach,saved,shares,likes,comments,views")
+    except RuntimeError:
+        data = _get(f"{media_id}/insights", metric="reach,saved,shares,likes,comments")
     return {m["name"]: m["values"][0]["value"] for m in data.get("data", [])}
 
 

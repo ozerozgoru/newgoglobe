@@ -1,75 +1,79 @@
-# NewGo Globe — otomasyon ayarları
+# NewGo Globe — Instagram otomasyon ayarları
 brand:
   name: "NewGo Globe"
   handle: "@newgoglobe"
   logo_text: "NG"
-  accent: "#FFC83D"       # sarı vurgu
+  slogan: ""
   background: "#0B0B0F"
+  accent: "#FFC83D"       # sarı vurgu (çizgiler)
+  beige: "#FFC83D"        # rozet, buton ve vurgu kelimeleri
   text: "#FFFFFF"
+  dark: "#0B0B0F"
+  cta_pill: "Takip et: @newgoglobe"
+  caption_footer: "Her gün dünyadan yeni bir merak: @newgoglobe"
+  photo_label: "Fotoğraf:"
 
 language: "tr"
 timezone: "Europe/Istanbul"
 
-# Her gün kaç gönderi üretilecek (slot sayısıyla aynı olmalı)
-posts_per_day: 3
+# Her gün: 1 kaydırmalı + 1 Reels (konular content_plan.yaml havuzundan) + 3 etkileşimli hikâye.
+# Tetikleme her saat :17'de; saatler buna göre :15'e ayarlı.
+daily_formats: ["carousel", "reel"]
+post_times:
+  carousel: "12:15"
+  reel: "20:15"
+  image: "12:15"
+story_times:
+  - {time: "09:15", type: bilgi}        # "Biliyor muydunuz?" kısa bilgi
+  - {time: "16:15", type: etkilesim}    # A/B ya da tahmin sorusu
+  - {time: "21:15", type: tanitim}      # akşamki Reels'i öne çıkarma
+stories_from: reel
+jitter_minutes: 3
 
-# Paylaşım slotları (Türkiye saati). GitHub Actions cron'ları .github/workflows/publish.yml içinde
-# bu saatlerin UTC karşılığıdır (TR = UTC+3). Saat değiştirirsen ikisini birlikte güncelle.
-slots:
-  weekday: ["08:45", "12:40", "21:10"]
-  weekend: ["10:30", "13:30", "21:30"]
-tiktok_delay_minutes: 30
-jitter_minutes: 3          # spam algısını azaltmak için ±rastgele kayma
-
-# İçerik sütunları ve haftalık ağırlıkları
-pillars:   # onnewgo tarzı dağılım: karşılaştırma ve sayılı liste ağırlıklı
-  - {id: comparison, name: "Karşılaştırma", weight: 6}
-  - {id: listicle, name: "Sayılı liste", weight: 6}
-  - {id: extreme_places, name: "Uç yerler", weight: 5}
-  - {id: science_space, name: "Bilim ve uzay", weight: 3}
-  - {id: good_news, name: "İyi haber", weight: 2}
+learning:
+  enabled: true
+  min_posts_per_category: 3
+  max_boost: 1.6
+  min_factor: 0.6
 
 llm:
-  order: ["groq", "gemini"]   # önce Groq (hızlı), olmazsa Gemini
-  # Ücretsiz: Google AI Studio (Gemini) anahtarı. Yedek olarak GROQ_API_KEY varsa Groq kullanılır.
-  gemini_models: ["gemini-flash-lite-latest", "gemini-flash-latest"]   # sırayla denenir
+  order: ["groq", "gemini"]
+  gemini_models: ["gemini-flash-lite-latest", "gemini-flash-latest"]
   groq_model: "openai/gpt-oss-120b"
-  fact_check: true          # ikinci geçiş: model kendi metnindeki şüpheli rakamları ayıklar
-  use_web_search: false     # ücretsiz kotada Google arama yok (429); ücretli anahtarla true yapılabilir
+  fact_check: true
+  use_web_search: false
 
 images:
-  # Sırayla denenir. Uzay/bilim konularında NASA otomatik olarak öne alınır.
+  # Gerçek yer/nesne fotoğrafları; uzay konularında NASA otomatik öne alınır.
   order: ["wikimedia", "nasa", "pixabay"]
   min_width: 1080
+  ai_order: []
+  ai_style: ""
 
 render:
   width: 1080
-  height: 1350               # 4:5 dikey
-  slides_min: 5
-  slides_max: 8
+  height: 1350
+  slides_min: 4       # kapak + 4-6 bilgi sayfası + kapanış = 6-8 sayfa
+  slides_max: 6
+hashtags_max: 5
+brand_hashtag: "#newgoglobe"
 
-# Onay modu: sabah üretilen her gönderi için GitHub'da "Onay: ..." başlıklı bir issue açılır.
-# GitHub mobil uygulamasında issue'ya 👍 bırakırsan paylaşılır, 👎 bırakırsan paylaşılmaz.
-require_approval: false   # tam otomatik. true yaparsan her gönderi için 👍/👎 onay kaydı açılır
+reel:
+  scenes_min: 4
+  scenes_max: 6
+  seconds_per_scene: 3.4
+  fade_seconds: 0.5
+  music_volume: 0.35
+
+require_approval: false
 
 instagram:
   enabled: true
   api_host: "https://graph.instagram.com"
   api_version: "v24.0"
-  post_story: true           # gönderinin kapağını hikaye olarak da paylaş
-
-tiktok:
-  # Ücretsiz kurulumda kapalı: TikTok foto API'si doğrulanmış alan adı ister.
-  # Şimdilik TikTok'a görselleri telefondan elle at (queue klasöründen indir).
-  enabled: false
-  # DIRECT_POST: denetimden geçmiş uygulama gerekir (yoksa gönderiler gizli kalır)
-  # MEDIA_UPLOAD: taslak olarak TikTok gelen kutuna düşer, tek dokunuşla yayınlarsın
-  post_mode: "MEDIA_UPLOAD"
-  privacy_level: "PUBLIC_TO_EVERYONE"
-  auto_add_music: true
 
 storage:
-  provider: "jsdelivr"       # ücretsiz; depo herkese açık olmalı. Alternatif: s3 (Cloudflare R2)
+  provider: "jsdelivr"
   github_repo: "ozerozgoru/newgoglobe"
-  public_base_url: "https://cdn.newgoglobe.com"
-  bucket: "newgoglobe"
+  public_base_url: ""
+  bucket: ""

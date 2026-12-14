@@ -25,6 +25,14 @@ def load_config() -> dict:
 
 
 CFG = load_config()
+
+
+def load_plan() -> dict:
+    with open(ROOT / "content_plan.yaml", encoding="utf-8") as f:
+        return yaml.safe_load(f)
+
+
+PLAN = load_plan()
 TZ = ZoneInfo(CFG["timezone"])
 
 
@@ -37,11 +45,6 @@ def env(name: str, required: bool = True) -> str | None:
     if required and not val:
         raise RuntimeError(f"Ortam değişkeni eksik: {name} (GitHub Secrets'a ekle)")
     return val
-
-
-def slots_for(day: datetime) -> list[str]:
-    key = "weekend" if day.weekday() >= 5 else "weekday"
-    return CFG["slots"][key]
 
 
 def read_json(path: Path, default=None):

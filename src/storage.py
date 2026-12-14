@@ -5,6 +5,7 @@ jsDelivr CDN üzerinden https://cdn.jsdelivr.net/gh/<kullanıcı>/<depo>@main/<y
 İstersen config.yaml'da storage.provider: s3 yapıp Cloudflare R2 kullanabilirsin."""
 from __future__ import annotations
 
+import os
 from pathlib import Path
 
 from common import CFG, ROOT, env
@@ -31,6 +32,9 @@ def client():
 def upload(path: Path, key: str) -> str:
     if S.get("provider", "jsdelivr") == "jsdelivr":
         rel = Path(path).resolve().relative_to(ROOT).as_posix()
-        return f"https://cdn.jsdelivr.net/gh/{S['github_repo']}@main/{rel}"
-    client().upload_file(str(path), S["bucket"], key, ExtraArgs={"ContentType": "image/jpeg"})
+        # Commit SHA'sı ile adresle: "@main" takma adı jsDelivr'da saatlerce eski commit'e takılı kalabilir.
+        ref = os.environ.get("GITHUB_SHA") or "main"
+        return f"https://cdn.jsdelivr.net/gh/{S['github_repo']}@{ref}/{rel}"
+    ctype = "video/mp4" if str(path).endswith(".mp4") else "image/jpeg"
+    client().upload_file(str(path), S["bucket"], key, ExtraArgs={"ContentType": ctype})
     return f"{S['public_base_url'].rstrip('/')}/{key}"

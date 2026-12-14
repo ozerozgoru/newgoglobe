@@ -3,14 +3,14 @@ name: NewGo Globe otomasyonu
 # Tüm saatler UTC. Türkiye = UTC+3.
 on:
   schedule:
-    # Her saat :17'de (TR 06:17–23:17) çalışır: kuyruk yoksa üretir, saati gelen gönderiyi yayınlar.
-    # GitHub zamanlayıcısı gecikse bile kaçan gönderi bir sonraki saatte paylaşılır.
-    - cron: "17 3-20 * * *"
-    - cron: "0 4 * * 1"          # Pazartesi 07:00 TR -> rapor + token yenileme
+    # Her saat :17'de (TR 06:17–00:17): bugünün içeriği yoksa üretir, saati gelen gönderi/Reels/hikâyeyi yayınlar.
+    # Asıl tetikleyici cron-job.org (her saat :17); GitHub zamanlayıcısı yedek.
+    - cron: "17 3-21 * * *"
+    - cron: "10 4 * * 1"          # Pazartesi 07:10 TR -> rapor + token yenileme
   workflow_dispatch:
     inputs:
       task:
-        description: "auto | generate | test-instagram | report"
+        description: "auto | generate | plan | test-instagram | report"
         required: true
         default: "auto"
 
@@ -25,7 +25,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 50
     env:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
@@ -39,7 +39,7 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
-      - run: sudo apt-get install -y -qq fonts-inter && pip install -r requirements.txt
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-inter ffmpeg && pip install -r requirements.txt
 
       - name: Görevi seç
         id: task
@@ -48,24 +48,46 @@ jobs:
           T="${{ github.event.inputs.task }}"
           if [ -z "$T" ]; then
             case "$S" in
-              "0 4 * * 1") T=weekly ;;
+              "10 4 * * 1") T=weekly ;;
               *) T=auto ;;
             esac
           fi
           echo "task=$T" >> "$GITHUB_OUTPUT"
+          git config user.name "newgoglobe-bot"
+          git config user.email "bot@users.noreply.github.com"
 
-      - name: Çalıştır
-        if: steps.task.outputs.task != 'weekly'
+      # Yeni üretilen video/görseller önce depoya gönderilir ki Instagram onları indirebilsin.
+      - name: Gerekirse üret ve kaydet
+        if: steps.task.outputs.task == 'auto' || steps.task.outputs.task == 'generate'
+        run: |
+          python src/main.py generate || echo "Üretim hatası, yayın adımı yine denenecek"
+          git add queue data || true
+          if ! git diff --cached --quiet; then
+            git commit -m "otomasyon: üretim $(date -u +%F' '%H:%M)"
+            git push || (git pull --rebase && git push)
+            echo "GITHUB_SHA=$(git rev-parse HEAD)" >> "$GITHUB_ENV"
+          fi
+
+      - name: Yayınla
+        if: steps.task.outputs.task == 'auto' || steps.task.outputs.task == 'test-instagram'
         run: python src/main.py ${{ steps.task.outputs.task }}
 
-      - name: Haftalık rapor
-        if: steps.task.outputs.task == 'weekly'
+      - name: Rapor
+        if: steps.task.outputs.task == 'weekly' || steps.task.outputs.task == 'report'
         run: python src/main.py report
+
+      - name: Yapay zekâ görsel testi
+        if: steps.task.outputs.task == 'test-ai'
+        run: python src/main.py test-ai
+
+      - name: Takvim
+        if: steps.task.outputs.task == 'plan' || steps.task.outputs.task == 'weekly'
+        run: python src/main.py plan
 
       - name: Instagram token yenile
         if: steps.task.outputs.task == 'weekly'
         env:
-          GH_TOKEN: ${{ secrets.GH_PAT }}   # repo secrets yazma yetkili kişisel erişim token'ı
+          GH_TOKEN: ${{ secrets.GH_PAT }}
         run: |
           [ -z "$GH_TOKEN" ] && { echo "GH_PAT yok, token yenileme atlandı"; exit 0; }
           NEW=$(python src/main.py refresh-ig-token)
@@ -74,8 +96,6 @@ jobs:
       - name: Kuyruğu kaydet
         if: always()
         run: |
-          git config user.name "newgoglobe-bot"
-          git config user.email "bot@users.noreply.github.com"
           git add queue data || true
           git diff --cached --quiet || git commit -m "otomasyon: ${{ steps.task.outputs.task }} $(date -u +%F' '%H:%M)"
           git push || (git pull --rebase && git push)
