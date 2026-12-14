@@ -123,5 +123,6 @@
   "approved": true,
   "instagram": null,
   "tiktok": null,
-  "ai_generated": false
+  "ai_generated": false,
+  "attempts": 1
 }
