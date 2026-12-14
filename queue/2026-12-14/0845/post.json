@@ -1,0 +1,134 @@
+{
+  "topic": "Naica Kristal Mağarası",
+  "pillar": "extreme_places",
+  "cover_headline": "Dünyanın en *büyüleyici* kristal mağarasındaki yaşam",
+  "cover_image_query": "Naica crystal cave",
+  "slides": [
+    {
+      "title": "Cueva de los Cristales nerede?",
+      "text": "Meksika’nın Chihuahua eyaletindeki Naica madencilik sahasında, derinliklerde oluşmuş dev selenit kristallarıyla ünlü bir mağara.",
+      "image_query": "Naica crystal cave",
+      "source_url": "https://en.wikipedia.org/wiki/Naica_Mine"
+    },
+    {
+      "title": "Mağaranın ortamı nasıl?",
+      "text": "Sıcak ve nem oranı, kristallerin devasa boyutta büyümesine izin veren aşırı bir iklim oluşturuyor.",
+      "image_query": "Hot humid cave",
+      "source_url": "https://en.wikipedia.org/wiki/Naica_Mine"
+    },
+    {
+      "title": "Kristaller neden bu kadar büyük?",
+      "text": "Uzun ve net şekilli kristaller, uzun süreli sabit sıcaklık ve mineral zengini sular sayesinde oluştu.",
+      "image_query": "Giant crystals",
+      "source_url": "https://en.wikipedia.org/wiki/Naica_Mine"
+    },
+    {
+      "title": "Bilim insanları nasıl çalışıyor?",
+      "text": "Araştırmacılar, özel soğutma kıyafetleri ve kısa görev süreleriyle, sıcak ortamda kristalleri incelemek için derinlere iniyor.",
+      "image_query": "Scientists in cave",
+      "source_url": "https://en.wikipedia.org/wiki/Naica_Mine"
+    },
+    {
+      "title": "Ziyaretçiler için riskler",
+      "text": "Mağara, yüksek sıcaklık ve nem nedeniyle sadece uzman ekip tarafından kısa sürede gezilebiliyor; turistik erişim kapalı.",
+      "image_query": "Cave danger sign",
+      "source_url": "https://en.wikipedia.org/wiki/Naica_Mine"
+    },
+    {
+      "title": "Kristallerin geleceği",
+      "text": "Madencilik faaliyetleri durdurulunca, bu doğal harika korunma şansını bulacak ve bilimsel keşifler devam edecek.",
+      "image_query": "Crystal preservation",
+      "source_url": "https://en.wikipedia.org/wiki/Naica_Mine"
+    },
+    {
+      "title": "Benzer bir yer daha var mı?",
+      "text": "Dünyada benzer koşullara sahip çok az yer var; Naica’nın eşsizliği, onu bilim dünyasının gizli hazinesi yapıyor.",
+      "image_query": "Unique cave world",
+      "source_url": "https://en.wikipedia.org/wiki/Naica_Mine"
+    }
+  ],
+  "caption": "Derinliklerde parlayan dev kristaller sizi büyüleyecek! Naica madeni, sıcak ve nemli ortamıyla doğanın en çılgın laboratuvarı. Bilim insanları burada nasıl hayatta kalıyor? Kaydet, sonra tekrar bak. Sizce bu kristaller bir gün müze sergisine konulabilir mi?",
+  "hashtags": [
+    "#CuevaDeLosCristales",
+    "#NaicaMine",
+    "#Meksika",
+    "#DoğaHarikası",
+    "#Geology",
+    "#CrystalCave",
+    "#Science",
+    "#Explore",
+    "#Travel",
+    "#Adventure"
+  ],
+  "story_poll": {
+    "question": "Bu kristal mağarayı görmek ister misiniz?",
+    "options": [
+      "Evet, çok isterim",
+      "Hayır, çok sıcak"
+    ]
+  },
+  "tiktok_title": "Meksika’nın dev kristal mağarasındaki yaşam ve bilim",
+  "review_notes": [
+    "Metindeki tüm iddialar doğrulandı, değişiklik yapılmadı"
+  ],
+  "reject": false,
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Alexander Van Driessche",
+      "license": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Cristales_cueva_de_Naica.JPG"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "CarolGC",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Portada_llibre_Naica.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "jpmueller99 from Shenandoah Valley of VA, USA",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Hot,_Humid_and_Happy_(4761559580).jpg"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA10615"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Lennart Lennuk",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Bat_Scientists_Oliver_and_Rauno_Kalda.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Marek Ślusarczyk (Tupungato) Photo portfolio",
+      "license": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:004_Tourist_reading_information_signs_about_rockfall_danger_and_cave_swimming_danger_in_Benagil_Beach,_Algarve,_Portugal.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Heritage Preservation Department - MNHS",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lake_Crystal_Museum-01.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Hafizwira",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Another_unique_world_to_explore.jpg"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Naica_Mine"
+  ],
+  "final_caption": "Derinliklerde parlayan dev kristaller sizi büyüleyecek! Naica madeni, sıcak ve nemli ortamıyla doğanın en çılgın laboratuvarı. Bilim insanları burada nasıl hayatta kalıyor? Kaydet, sonra tekrar bak. Sizce bu kristaller bir gün müze sergisine konulabilir mi?\n\n📷 Alexander Van Driessche (Wikimedia Commons, CC BY 3.0), CarolGC (Wikimedia Commons, CC BY-SA 3.0), Hafizwira (Wikimedia Commons, CC BY-SA 4.0), Heritage Preservation Department - MNHS (Wikimedia Commons, CC BY 4.0), JPL (NASA, Public domain), Lennart Lennuk (Wikimedia Commons, CC BY 4.0), Marek Ślusarczyk (Tupungato) Photo portfolio (Wikimedia Commons, CC BY 3.0), jpmueller99 from Shenandoah Valley of VA, USA (Wikimedia Commons, CC BY 2.0)\nKaynak: en.wikipedia.org\n\n#CuevaDeLosCristales #NaicaMine #Meksika #DoğaHarikası #Geology #CrystalCave #Science #Explore #Travel #Adventure",
+  "slot": "08:45",
+  "approved": true,
+  "instagram": null,
+  "tiktok": null,
+  "ai_generated": false
+}

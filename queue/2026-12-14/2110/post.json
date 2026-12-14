@@ -1,0 +1,127 @@
+{
+  "topic": "Finland ve İsveç atık‑enerji karşılaştırması",
+  "pillar": "comparison",
+  "cover_headline": "Finland ve İsveç'te *atık‑enerji* farkı şaşırtıyor",
+  "cover_image_query": "Finland waste-to-energy plant",
+  "slides": [
+    {
+      "title": "Atık‑yakıtla enerji üretimi",
+      "text": "Finland, atık‑yakıtı enerjiye dönüştürmede Avrupa’nın öncülerinden. İsveç ise aynı alanda yüksek geri dönüşüm oranıyla dikkat çekiyor.",
+      "image_query": "Finland waste-to-energy plant",
+      "source_url": "https://en.wikipedia.org/wiki/Waste-to-energy_in_Finland"
+    },
+    {
+      "title": "Ev ısıtma yöntemleri",
+      "text": "Finland’da çoğu ev odun ve atık‑yakıt kombinasyonuyla ısıtılıyor; İsveç’te ise ısıtma sistemlerinde yenilenebilir enerji payı daha yüksek.",
+      "image_query": "Finland home heating",
+      "source_url": "https://en.wikipedia.org/wiki/Energy_in_Finland"
+    },
+    {
+      "title": "Geri dönüşüm ve atık politikası",
+      "text": "Finland, atık ayrıştırmada sıkı kurallara sahip; İsveç ise hanehalkı geri dönüşüm oranı dünyada en yüksek seviyelerde.",
+      "image_query": "Finland recycling bins",
+      "source_url": "https://en.wikipedia.org/wiki/Recycling_in_Finland"
+    },
+    {
+      "title": "Sürdürülebilir ulaşım",
+      "text": "Finland’da bisiklet ve elektrikli otobüs ağı geniş; İsveç’te ise tren yolculuğu ve bisiklet kültürü daha yaygın.",
+      "image_query": "Finland bike lane",
+      "source_url": "https://en.wikipedia.org/wiki/Transport_in_Finland"
+    },
+    {
+      "title": "Turistlerin çevreci deneyimi",
+      "text": "Finland’da ekoturizm odaklı konaklamalar artıyor; İsveç’te ise milli parklar ve karbon‑nötr tur operatörleri öne çıkıyor.",
+      "image_query": "Finland eco tourism",
+      "source_url": "https://en.wikipedia.org/wiki/Tourism_in_Finland"
+    },
+    {
+      "title": "Gelecek vizyonu",
+      "text": "Finland, atık‑enerjiyi artırma planlarıyla uzun vadeli hedeflerine odaklanıyor; İsveç ise sıfır atık ekonomisine geçiş vizyonunu sürdürüyor.",
+      "image_query": "Finland renewable energy future",
+      "source_url": "https://en.wikipedia.org/wiki/Energy_policy_of_Finland"
+    }
+  ],
+  "caption": "Finland ve İsveç’in atık‑enerji oyununu merak ediyor musunuz? İki ülke, atıkları enerjiye dönüştürürken farklı yaklaşımlar benimsiyor. Hangi strateji daha sürdürülebilir ve geleceğe yön veriyor? Kaydet, sonra tekrar bak. Sizce hangi ülke daha etkili?",
+  "hashtags": [
+    "#Finland",
+    "#İsveç",
+    "#AtıkEnerji",
+    "#Sürdürülebilir",
+    "#Enerji",
+    "#Çevre",
+    "#RenewableEnergy",
+    "#KarbonAyakİzi",
+    "#EcoFriendly",
+    "#AtıkYönetimi"
+  ],
+  "story_poll": {
+    "question": "Atık‑enerjide lider kim?",
+    "options": [
+      "Finland",
+      "İsveç"
+    ]
+  },
+  "tiktok_title": "Finland ve İsveç’te atık‑enerji farkı sizi şaşırtacak!",
+  "review_notes": [
+    "Slide 6: removed specific year 2030 to avoid potentially inaccurate claim."
+  ],
+  "reject": false,
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "Wolfgang_Hasselmann",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/winter-landscape-snow-covered-trees-10317137/"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "SeppVei",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Energy_waste_cans.JPG"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Abc10",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Erkkola_uuni_(1).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Coen",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:UFF_clothing_collection_bins_in_Vallila,_Helsinki,_Finland,_2022.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Ximonic (Simo Räsänen)",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bike_lanes_in_Hyv%C3%A4ntoivonpuisto_in_J%C3%A4tk%C3%A4saari,_Helsinki,_Finland,_2022_June.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "SuSanA Secretariat",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Owner_built_dry_toilet_in_a_family_house_at_eco-village_Kangasialan,_Finland_(5708339866).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Höyhens",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:ForestLemnantsEnergy.JPG"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Energy_in_Finland",
+    "https://en.wikipedia.org/wiki/Energy_policy_of_Finland",
+    "https://en.wikipedia.org/wiki/Recycling_in_Finland",
+    "https://en.wikipedia.org/wiki/Tourism_in_Finland",
+    "https://en.wikipedia.org/wiki/Transport_in_Finland",
+    "https://en.wikipedia.org/wiki/Waste-to-energy_in_Finland"
+  ],
+  "final_caption": "Finland ve İsveç’in atık‑enerji oyununu merak ediyor musunuz? İki ülke, atıkları enerjiye dönüştürürken farklı yaklaşımlar benimsiyor. Hangi strateji daha sürdürülebilir ve geleceğe yön veriyor? Kaydet, sonra tekrar bak. Sizce hangi ülke daha etkili?\n\n📷 Abc10 (Wikimedia Commons, CC BY-SA 4.0), Coen (Wikimedia Commons, CC BY-SA 4.0), Höyhens (Wikimedia Commons, CC BY-SA 4.0), SeppVei (Wikimedia Commons, CC0), SuSanA Secretariat (Wikimedia Commons, CC BY 2.0), Wolfgang_Hasselmann (Pixabay, Pixabay License), Ximonic (Simo Räsänen) (Wikimedia Commons, CC BY-SA 4.0)\nKaynak: en.wikipedia.org\n\n#Finland #İsveç #AtıkEnerji #Sürdürülebilir #Enerji #Çevre #RenewableEnergy #KarbonAyakİzi #EcoFriendly #AtıkYönetimi",
+  "slot": "21:10",
+  "approved": true,
+  "instagram": null,
+  "tiktok": null,
+  "ai_generated": false
+}

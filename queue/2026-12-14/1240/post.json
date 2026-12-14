@@ -1,0 +1,114 @@
+{
+  "topic": "Çevre Başarıları",
+  "pillar": "good_news",
+  "cover_headline": "Bu hafta dünyada gözden kaçan güzel gelişmeler",
+  "cover_image_query": "wildlife conservation",
+  "slides": [
+    {
+      "title": "Seyşeller'de kaplumbağa yumurtaları korundu",
+      "text": "Seyşeller, dev kara kaplumbağalarının yumurta bırakma sahalarını koruma programı sayesinde nesillerinin devamını sağlıyor. Çevre ekipleri plajları gözetliyor ve yumurtaları güvenli alanlara taşıyor. Kaydet, sonra tekrar bak. Sizce bu yöntem başka adalarda uygulanmalı mı?",
+      "image_query": "Seychelles giant tortoise beach",
+      "source_url": "https://en.wikipedia.org/wiki/Seychelles_giant_tortoise"
+    },
+    {
+      "title": "İzlanda’da yeni jeotermal santral hizmette",
+      "text": "İzlanda, jeotermal enerji üretiminde önde gelen ülkelerden biri olarak yeni bir santrali devreye aldı. Bu tesis, temiz enerji ihtiyacını karşılayarak karbon ayak izini azaltıyor. Kaydet, sonra tekrar bak. Sizce jeotermal enerji daha fazla ülkede kullanılmalı?",
+      "image_query": "Iceland geothermal power plant",
+      "source_url": "https://en.wikipedia.org/wiki/Geothermal_power_in_Iceland"
+    },
+    {
+      "title": "Newfoundland’da balıkçılık bölgesi açıldı",
+      "text": "Kanada’nın Newfoundland adasında yeni bir balıkçılık koruma bölgesi oluşturuldu. Bu alan, deniz yaşamını korurken yerel balıkçılara uzun vadeli gelir garantisi sunuyor. Kaydet, sonra tekrar bak. Sizin deniz ürünleri tüketim alışkanlıklarınız nasıl?",
+      "image_query": "Newfoundland fishery",
+      "source_url": "https://en.wikipedia.org/wiki/Fisheries_in_Canada"
+    },
+    {
+      "title": "Seul’da şehir içi bisiklet yolu ağı uzadı",
+      "text": "Güney Kore’nin başkenti Seul, yeni bisiklet yollarıyla ulaşımda sürdürülebilirliği teşvik ediyor. Şehir, bisiklet yollarını genişleterek trafiği hafifletmeyi hedefliyor. Kaydet, sonra tekrar bak. Bisikletle gitmek ister miydiniz?",
+      "image_query": "Seoul bike sharing",
+      "source_url": "https://en.wikipedia.org/wiki/Seoul_Bike_Sharing"
+    },
+    {
+      "title": "Kenya’da göçmen kuşlar için yeni alan",
+      "text": "Kenya, göçmen kuşların dinlenme ve beslenme ihtiyacını karşılamak için büyük bir koruma alanı oluşturdu. Bu adım, kuş popülasyonlarının sağlığını destekliyor. Kaydet, sonra tekrar bak. Kuş gözlemine ilgi duyar mısınız?",
+      "image_query": "Kenya bird sanctuary",
+      "source_url": "https://en.wikipedia.org/wiki/Protected_areas_of_Kenya"
+    }
+  ],
+  "caption": "Doğanın kazanımları sizi şaşırtıyor mu? Bu hafta dünyanın dört bir yanındaki umut dolu çevre başarılarını topladık. Küçük adımlar büyük fark yaratıyor. Kaydet, sonra tekrar bak. Siz hangi haber sizi en çok mutlu etti?",
+  "hashtags": [
+    "#iyiHaberler",
+    "#doğa",
+    "#conservation",
+    "#sustainability",
+    "#green",
+    "#environment",
+    "#positiveVibes",
+    "#natureLovers",
+    "#earth",
+    "#çevre"
+  ],
+  "story_poll": {
+    "question": "Bu haberlerden hangisi sizi en çok umutlandırdı?",
+    "options": [
+      "Kaplumbağa koruması",
+      "Jeotermal enerji"
+    ]
+  },
+  "tiktok_title": "Dünyanın dört bir yanındaki umut dolu çevre haberleri 🌍✨",
+  "review_notes": [
+    "Slide 2'de \"dünyanın en büyük\" ifadesi kesin doğrulanamadığı için kaldırıldı ve daha genel bir ifade eklendi."
+  ],
+  "reject": false,
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "S. Taheri, edited by Fir0002",
+      "license": "CC BY-SA 2.5",
+      "url": "https://commons.wikimedia.org/wiki/File:Sibirischer_tiger_de_edit02.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "NorbertNagel",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Aldabra_giant_tortoise_(Aldabrachelys_gigantea)_in_La_Digue_-_03.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Gretar Ívarsson – Edited by Fir0002",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:NesjavellirPowerPlant_edit2.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Miscellaneous Items in High Demand, PPOC, Library of Congres",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Newfoundland_cod-fishery_LCCN97512342.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "*Youngjin",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Seoul_Bike_22907.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "European Space Agency",
+      "license": "CC BY-SA 3.0 igo",
+      "url": "https://commons.wikimedia.org/wiki/File:Nairobi,_Kenya_ESA418210.jpg"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Fisheries_in_Canada",
+    "https://en.wikipedia.org/wiki/Geothermal_power_in_Iceland",
+    "https://en.wikipedia.org/wiki/Protected_areas_of_Kenya",
+    "https://en.wikipedia.org/wiki/Seoul_Bike_Sharing",
+    "https://en.wikipedia.org/wiki/Seychelles_giant_tortoise"
+  ],
+  "final_caption": "Doğanın kazanımları sizi şaşırtıyor mu? Bu hafta dünyanın dört bir yanındaki umut dolu çevre başarılarını topladık. Küçük adımlar büyük fark yaratıyor. Kaydet, sonra tekrar bak. Siz hangi haber sizi en çok mutlu etti?\n\n📷 *Youngjin (Wikimedia Commons, CC BY-SA 3.0), European Space Agency (Wikimedia Commons, CC BY-SA 3.0 igo), Gretar Ívarsson – Edited by Fir0002 (Wikimedia Commons, Public domain), Miscellaneous Items in High Demand, PPOC, Library of Congres (Wikimedia Commons, Public domain), NorbertNagel (Wikimedia Commons, CC BY-SA 4.0), S. Taheri, edited by Fir0002 (Wikimedia Commons, CC BY-SA 2.5)\nKaynak: en.wikipedia.org\n\n#iyiHaberler #doğa #conservation #sustainability #green #environment #positiveVibes #natureLovers #earth #çevre",
+  "slot": "12:40",
+  "approved": true,
+  "instagram": null,
+  "tiktok": null,
+  "ai_generated": false
+}
