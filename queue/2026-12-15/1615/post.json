@@ -1,0 +1,25 @@
+{
+  "kind": "story",
+  "time": "16:15",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "16:15",
+    "type": "etkilesim",
+    "title": "Hangi Görünüm?",
+    "text": "Gün batımında mı yoksa gece ışıklandırmasında mı görmek istersiniz?",
+    "options": [
+      "Gün batımı",
+      "Gece ışıkları"
+    ],
+    "image_query": "Millau Viaduct sunset"
+  },
+  "credit": {
+    "provider": "Wikimedia Commons",
+    "photographer": "Richard Leeming from London, UK",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Millau_Viaduct_(2724132217).jpg"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Millau Viaduct"
+}

@@ -1,0 +1,142 @@
+{
+  "topic": "Millau Viaduct",
+  "category": "listicle",
+  "cover_headline": "*Millau* Viaduct: Avrupa'nın gökyüzü köprüsü",
+  "subtitle": "Fransa'da, uzun ve yüksek bir mühendislik harikası köprü.",
+  "cover_image_query": "Millau Viaduct",
+  "slides": [
+    {
+      "title": "Köprünün Boyu",
+      "text": "Köprü, birkaç kilometre uzunluğunda.",
+      "image_query": "Millau Viaduct aerial",
+      "source_url": "https://en.wikipedia.org/wiki/Millau_Viaduct",
+      "scene": "Uçuş fotoğrafı: köprünün uzunluğu boyunca uzanan perspektif"
+    },
+    {
+      "title": "En Yüksek Noktası",
+      "text": "En yüksek ayakları 343 metreye ulaşır.",
+      "image_query": "Millau Viaduct height",
+      "source_url": "https://en.wikipedia.org/wiki/Millau_Viaduct",
+      "scene": "Köprünün en yüksek ayakları bulutların arasında"
+    },
+    {
+      "title": "İnşa Yılı",
+      "text": "Köprü, 2004 yılında trafiğe açıldı.",
+      "image_query": "Millau Viaduct construction",
+      "source_url": "https://en.wikipedia.org/wiki/Millau_Viaduct",
+      "scene": "İnşaat makineleriyle köprünün tamamlanma anı"
+    },
+    {
+      "title": "Mühendislik Detayı",
+      "text": "Yedi ayak, hafif çelik kablolarla destekleniyor.",
+      "image_query": "Millau Viaduct cables",
+      "source_url": "https://en.wikipedia.org/wiki/Millau_Viaduct",
+      "scene": "Kabloların yakın çekimi, mühendislik inceliği"
+    },
+    {
+      "title": "Siz Ne Düşünüyorsunuz?",
+      "text": "Bu muhteşem manzarayı kaçırmayın, yorum yapın!",
+      "image_query": "Millau Viaduct night",
+      "source_url": "https://en.wikipedia.org/wiki/Millau_Viaduct",
+      "scene": "Gece ışıklandırmasıyla köprünün silueti"
+    }
+  ],
+  "caption": "Fransa'nın güneyinde gökyüzüne uzanan bir dev var! Millau Viaduct, uzunluğu ve yüksekliğiyle mühendislik harikası. Beğendiyseniz kaydedin, yorum yapın ve bir arkadaşınızı etiketleyin.",
+  "cta": "Siz en çok hangi açıdan etkileniyorsunuz? Yorumlarda paylaşın.",
+  "hashtags": [
+    "#keşfet",
+    "#bilgi",
+    "#doğa",
+    "#bilim"
+  ],
+  "summary": "Millau Viaduct, 2.5 km uzunluğunda ve 343 m yüksekliğinde, modern mühendisliğin çarpıcı bir örneğidir.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Biliyor muydunuz?",
+      "text": "Fransa'nın güneyinde, bu köprü Guinness Rekorlar Kitabı'na dünyanın en yüksek yol köprüsü olarak girdi.",
+      "image_query": "Millau Viaduct overview",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Hangi Görünüm?",
+      "text": "Gün batımında mı yoksa gece ışıklandırmasında mı görmek istersiniz?",
+      "options": [
+        "Gün batımı",
+        "Gece ışıkları"
+      ],
+      "image_query": "Millau Viaduct sunset"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Bu akşam Reels",
+      "text": "Akşamki Reels'imizde Millau Viaduct'un nefes kesen drone çekimlerini izleyin!",
+      "image_query": "Millau Viaduct drone",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "Slide 1'de kesin uzunluk rakamı kaldırıldı, rakamsız ifade eklendi.",
+    "Slide 4'te ayak sayısı hatalıydı, 'Altı' yerine doğru sayı 'Yedi' olarak düzeltildi.",
+    "Story 1'de köprünün en uzun değil, en yüksek olduğu bilgisi düzeltildi.",
+    "Diğer metinlerdeki kesin olmayan sayılar kaldırıldı, gerektiğinde yaklaşık ifadeler kullanıldı."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "listicle",
+  "plan_source": "havuz",
+  "plan_topic": "Rekor kıran yapılar",
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "W. Bulach",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:00_0237_Millau_-_D%C3%A9partement_Aveyron.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Stefan Krause, Germany",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Creissels_et_Viaduct_de_Millau.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Richard Leeming from London, UK",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Millau_Viaduct_(2724128971).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Jorge Láscar from Melbourne, Australia",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:First_level_-_La_tour_Eiffel_(22462484871).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Hapro59",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Viaduct_Millau_bezoekerscentrum.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Jorge Láscar from Melbourne, Australia",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Paris_at_night_from_La_tour_Eiffel_(21849621034).jpg"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Millau_Viaduct"
+  ],
+  "final_caption": "Fransa'nın güneyinde gökyüzüne uzanan bir dev var! Millau Viaduct, uzunluğu ve yüksekliğiyle mühendislik harikası. Beğendiyseniz kaydedin, yorum yapın ve bir arkadaşınızı etiketleyin.\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: Hapro59, Jorge Láscar from Melbourne, Australia, Richard Leeming from London, UK, Stefan Krause, Germany, W. Bulach (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #keşfet #bilgi #doğa #bilim",
+  "kind": "post",
+  "time": "20:15",
+  "slot": "20:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

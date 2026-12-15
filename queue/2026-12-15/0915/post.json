@@ -1,0 +1,22 @@
+{
+  "kind": "story",
+  "time": "09:15",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:15",
+    "type": "bilgi",
+    "title": "Biliyor muydunuz?",
+    "text": "Fransa'nın güneyinde, bu köprü Guinness Rekorlar Kitabı'na dünyanın en yüksek yol köprüsü olarak girdi.",
+    "image_query": "Millau Viaduct overview",
+    "options": []
+  },
+  "credit": {
+    "provider": "Wikimedia Commons",
+    "photographer": "Henk Monster",
+    "license": "CC BY 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Overview_of_the_Millau_viaduct_(The_famous_Millau_bridge_in_the_A75)_as_seen_from_Embarry,_with_Millau_in_the_Tarn_Valley_-_panoramio.jpg"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Millau Viaduct"
+}

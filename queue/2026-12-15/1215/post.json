@@ -1,0 +1,156 @@
+{
+  "topic": "Oymyakon ve Death Valley: En Soğuk ve En Sıcak Noktalar",
+  "category": "extreme_places",
+  "cover_headline": "*Soğuk* ve *Sıcak* dünyamızın iki ucunu keşfedin",
+  "subtitle": "Oymyakon ve Death Valley, sıcaklık rekorlarıyla büyülüyor",
+  "cover_image_query": "Oymyakon Russia snow",
+  "slides": [
+    {
+      "title": "Oymyakon – Dünya’nın En Soğuk Köyü",
+      "text": "Sibirya’da, Yakutistan bölgesinde yer alan Oymyakon, -71.2 °C'lik rekor sıcaklığıyla bilinir (1933).",
+      "image_query": "Oymyakon Russia village",
+      "source_url": "https://en.wikipedia.org/wiki/Oymyakon",
+      "scene": "image"
+    },
+    {
+      "title": "Soğuğa Direnen Yaşam",
+      "text": "Köylüler kalın evler, hayvan derileri ve ısı yalıtımlı giysilerle çok düşük sıcaklıklarda hayatta kalır.",
+      "image_query": "Oymyakon houses winter",
+      "source_url": "https://en.wikipedia.org/wiki/Oymyakon",
+      "scene": "image"
+    },
+    {
+      "title": "Death Valley – En Sıcak Çöl",
+      "text": "Kaliforniya’nın Death Valley'i, 56.7 °C ile kaydedilen en yüksek sıcaklığa sahiptir (1913).",
+      "image_query": "Death Valley desert",
+      "source_url": "https://en.wikipedia.org/wiki/Death_Valley",
+      "scene": "image"
+    },
+    {
+      "title": "Sıcaklığın Şekillendirdiği Manzara",
+      "text": "Yüksek sıcaklık, tuzlu göller, kum tepeleri ve renkli kaya oluşumları yaratır; Badwater Basin en alçak nokta.",
+      "image_query": "Badwater Basin salt flats",
+      "source_url": "https://en.wikipedia.org/wiki/Death_Valley",
+      "scene": "image"
+    },
+    {
+      "title": "İklim Değişikliği ve Aşırı Sıcaklık",
+      "text": "Araştırmalar, hem kutup soğukları hem de çöl sıcaklıklarının yükseldiğini, ekstrem olayların sıklaştığını gösteriyor.",
+      "image_query": "Climate change graph",
+      "source_url": "https://en.wikipedia.org/wiki/Climate_change",
+      "scene": "image"
+    },
+    {
+      "title": "Efsane mi Gerçek mi?",
+      "text": "Bazı hikâyeler Oymyakon’da suyun bile donduğunu söyler; ancak su yüzeyi genellikle akışta kalır.",
+      "image_query": "Oymyakon river ice",
+      "source_url": "https://en.wikipedia.org/wiki/Oymyakon",
+      "scene": "image"
+    }
+  ],
+  "caption": "Dünya’nın iki uç noktasında sıcaklıklar nereye kadar düşüp yükseliyor?\nOymyakon’da -71.2 °C, Death Valley’de ise 56.7 °C ölçülmüş. Bu aşırı koşullarda insanlar ve doğa nasıl ayakta kalıyor, keşfedin.\nKaydedin, yorum yapın ve bu eşsiz yerleri arkadaşlarınızla paylaşın.",
+  "cta": "Siz hangi uç noktayı daha ilginç buluyorsunuz? Yorumlarda belirtin.",
+  "hashtags": [
+    "#newgoglobe",
+    "#keşfet",
+    "#doğa",
+    "#bilgi"
+  ],
+  "summary": "Oymyakon ve Death Valley, Dünya’nın en soğuk ve en sıcak yerleri olarak ekstrem iklimlerin sırlarını ortaya koyuyor.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Biliyor muydunuz?",
+      "text": "Oymyakon’da sıcaklık çok düşük seviyelere düşebilir, bu da nefes almayı zorlaştırır.",
+      "image_query": "Oymyakon winter landscape",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Hangisi daha etkileyici?",
+      "text": "Sıcak çöl mü yoksa buzlu köy mü?",
+      "options": [
+        "Soğuk",
+        "Sıcak"
+      ],
+      "image_query": "Death Valley desert"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Bu akşamki Reels!",
+      "text": "En soğuk ve en sıcak noktaları bir arada görecek, şaşırmaya hazır olun.",
+      "image_query": "Earth temperature extremes",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "Slide 1: corrected year of Oymyakon record to 1933.",
+    "Slide 2: removed specific -50 °C temperature for uncertainty.",
+    "Story 1: removed specific -70 °C temperature for uncertainty."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "extreme_places",
+  "plan_source": "havuz",
+  "plan_topic": "En soğuk/sıcak yerler",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "Purgin_Alexandr",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/bridge-winter-frost-fog-morning-8420945/"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Ilya Varlamov",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Oymyakon_-_190228_DSC_5642.jpg"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "ahmetyuksek",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/snowy-cabin-winter-retreat-9477457/"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Dan Duriscoe, for the en:U.S. National P",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Deathvalleysky_nps_big.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Christian David",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Visitors_on_the_salt_flats_of_Badwater_Basin,_Death_Valley_National_Park,_California.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Markworthen",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Ngram_for_%22scientific_consensus_on_climate_change%22.png"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Ilya Varlamov",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Oymyakon_-_190228_DSC_5900.jpg"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Climate_change",
+    "https://en.wikipedia.org/wiki/Death_Valley",
+    "https://en.wikipedia.org/wiki/Oymyakon"
+  ],
+  "final_caption": "Dünya’nın iki uç noktasında sıcaklıklar nereye kadar düşüp yükseliyor?\nOymyakon’da -71.2 °C, Death Valley’de ise 56.7 °C ölçülmüş. Bu aşırı koşullarda insanlar ve doğa nasıl ayakta kalıyor, keşfedin.\nKaydedin, yorum yapın ve bu eşsiz yerleri arkadaşlarınızla paylaşın.\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: Pixabay, Christian David, Dan Duriscoe, for the en:U.S. National P, Ilya Varlamov, Markworthen (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #keşfet #doğa #bilgi",
+  "kind": "post",
+  "time": "12:15",
+  "slot": "12:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}
