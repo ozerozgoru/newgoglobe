@@ -12,6 +12,10 @@
   },
   "credit": null,
   "approved": true,
-  "instagram": null,
-  "topic": "Millau Viaduct"
+  "instagram": {
+    "media_id": "18205051237384244",
+    "published_at": "2026-12-15T21:18:26.926129+03:00"
+  },
+  "topic": "Millau Viaduct",
+  "attempts": 1
 }
