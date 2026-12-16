@@ -1,0 +1,22 @@
+{
+  "kind": "story",
+  "time": "09:15",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:15",
+    "type": "bilgi",
+    "title": "Buzul Sırları",
+    "text": "Antarktika buz tabakası erirken, suyu binlerce yıl içinde yavaşça okyanusa verir.",
+    "image_query": "glacier melt",
+    "options": []
+  },
+  "credit": {
+    "provider": "Wikimedia Commons",
+    "photographer": "Maryliflower",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Melt_cave_in_a_glacier,_Southern_Inylchek,_Khan_Tengri_Nature_Park,_Tien_Shan.jpg"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Antarktika ve Amazon Su Depolama"
+}

@@ -1,0 +1,130 @@
+{
+  "topic": "Antarktika ve Amazon Su Depolama",
+  "category": "comparison",
+  "cover_headline": "*Buzul* vs *Orman*: Su Depolama Savaşı",
+  "subtitle": "Antarktika buzulları ve Amazon yağmur ormanı, dünya suyunun nerede saklandığını gösteriyor.",
+  "cover_image_query": "Antarctica ice sheet",
+  "slides": [
+    {
+      "title": "Antarktika Buzulının Su Depolama Gücü",
+      "text": "Küresel tatlı suyun yaklaşık %90'ı Antarktika buzunda saklı.",
+      "image_query": "Antarctica ice sheet",
+      "source_url": "https://en.wikipedia.org/wiki/Antarctic_ice_sheet",
+      "scene": "Reels: Buzulları gösteren geniş drone çekimi, üstte metin belirir"
+    },
+    {
+      "title": "Amazon Yağmur Ormanı Ne Kadar Su Sağlıyor?",
+      "text": "Amazon, dünya nehir akışının önemli bir kısmını taşıyor.",
+      "image_query": "Amazon rainforest river",
+      "source_url": "https://en.wikipedia.org/wiki/Amazon_rainforest",
+      "scene": "Reels: Yoğun orman ve büyük nehir görüntüsü, metin kayar"
+    },
+    {
+      "title": "Buzul ve Orman: Su Döngüsündeki Rolü",
+      "text": "Buzul yavaş eriyerek suyu yıllara yayar, orman hızlı buharlaşma sağlar.",
+      "image_query": "glacier melt water",
+      "source_url": "https://en.wikipedia.org/wiki/Glacier_melt",
+      "scene": "Reels: Buzul eriyişi ve orman buharlaşması yan yana animasyon"
+    },
+    {
+      "title": "Siz Hangi Su Kaynağını Koruyorsunuz?",
+      "text": "Günlük yaşamınızda su tasarrufu yapmayı deneyin.",
+      "image_query": "water conservation",
+      "source_url": "https://en.wikipedia.org/wiki/Water_conservation",
+      "scene": "Reels: CTA metniyle birlikte su tasarrufu önerileri"
+    }
+  ],
+  "caption": "Dünya suyunun büyük bir kısmı buzda, Amazon ise önemli bir su kaynağıdır! Bu iki dev su kaynağının farklarını keşfedin. 🌍💧\nKısa bir yolculukta suyun nerede saklandığını öğrenin.\nKaydedin, yorum bırakın ve suyun değerini hatırlayın!",
+  "cta": "Siz hangi bölgeyi korumak isterdiniz? Yorumlara yazın.",
+  "hashtags": [
+    "#doğa",
+    "#bilgi",
+    "#keşfet",
+    "#newgoglobe"
+  ],
+  "summary": "Antarktika buzulları ve Amazon ormanı, Dünya’nın su dengesinin iki büyük kahramanı.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Buzul Sırları",
+      "text": "Antarktika buz tabakası erirken, suyu binlerce yıl içinde yavaşça okyanusa verir.",
+      "image_query": "glacier melt",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Sizin Tercihiniz?",
+      "text": "Hangisi daha kritik? Buzul mu, orman mı?",
+      "options": [
+        "Buzul",
+        "Orman"
+      ],
+      "image_query": "Earth water distribution"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Bu Akşamki Reels",
+      "text": "Antarktika ve Amazon'un su gücünü keşfedin, sürprizler sizi bekliyor!",
+      "image_query": "water cycle illustration",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "Caption percentages removed to avoid inaccurate claim.",
+    "Slide 2 percentage removed for accuracy."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "comparison",
+  "plan_source": "havuz",
+  "plan_topic": "İki doğa harikası",
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "NASA/Christy Hansen",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:A_view_of_Antarctica%E2%80%99s_ice_sheet_and_mountains.jpeg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "JPSS imagery: CSU/CIRA &amp; NOAA/NESDIS",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Ice_Breaking_Up_Near_Antarctica_(CIRA_2023-11-06).png"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Susan Valentim",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Noite_no_Teatro_Amazonas_(cropped).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Bernini123",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Grinnell_Glacier_melt_water.jpg"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JSC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/iss063e062018"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Amazon_rainforest",
+    "https://en.wikipedia.org/wiki/Antarctic_ice_sheet",
+    "https://en.wikipedia.org/wiki/Glacier_melt",
+    "https://en.wikipedia.org/wiki/Water_conservation"
+  ],
+  "final_caption": "Dünya suyunun büyük bir kısmı buzda, Amazon ise önemli bir su kaynağıdır! Bu iki dev su kaynağının farklarını keşfedin. 🌍💧\nKısa bir yolculukta suyun nerede saklandığını öğrenin.\nKaydedin, yorum bırakın ve suyun değerini hatırlayın!\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: NASA, Bernini123, JPSS imagery: CSU/CIRA &amp; NOAA/NESDIS, NASA/Christy Hansen, Susan Valentim (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #doğa #bilgi #keşfet",
+  "kind": "post",
+  "time": "20:15",
+  "slot": "20:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

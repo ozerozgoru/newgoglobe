@@ -127,5 +127,19 @@
     "category": "listicle",
     "format": "reel",
     "opening": "Fransa'nın güneyinde gökyüzüne uzanan bir dev var!"
+  },
+  {
+    "date": "2026-12-16",
+    "topic": "Socotra Ejderha Kanı Ağacı Ritüelleri",
+    "category": "listicle",
+    "format": "carousel",
+    "opening": "Socotra’nın gizemli ağacıyla tanışmaya hazır mısınız?"
+  },
+  {
+    "date": "2026-12-16",
+    "topic": "Antarktika ve Amazon Su Depolama",
+    "category": "comparison",
+    "format": "reel",
+    "opening": "Dünya suyunun büyük bir kısmı buzda, Amazon ise önemli bir su kaynağıdır!"
   }
 ]

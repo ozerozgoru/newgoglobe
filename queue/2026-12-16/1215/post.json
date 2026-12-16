@@ -1,0 +1,146 @@
+{
+  "topic": "Socotra Ejderha Kanı Ağacı Ritüelleri",
+  "category": "listicle",
+  "cover_headline": "Socotra’nın *Ejderha Kanı* Ağacıyla *Sıradışı* Ritüelleri",
+  "subtitle": "Adanın benziz ağacının kültürel ve spiritüel yönlerini keşfedin",
+  "cover_image_query": "Socotra dragon's blood tree",
+  "slides": [
+    {
+      "title": "Ağacın kimliği",
+      "text": "Socotra’da yalnızca bu adada yetişen, kırmızı reçineyi veren Dracaena cinnabari, gökyüzüne uzanan bir siluet oluşturur.",
+      "image_query": "Socotra dragon's blood tree silhouette",
+      "source_url": "https://en.wikipedia.org/wiki/Dragon%27s_blood_tree",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Reçinenin kökeni",
+      "text": "Ağacın kırmızı özütü, antik zamanlardan beri boya ve tıpta kullanılan bir hazine olarak değer görür.",
+      "image_query": "Dragon's blood resin jar",
+      "source_url": "https://en.wikipedia.org/wiki/Dragon%27s_blood",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Şifa ritüelleri",
+      "text": "Yerel halk, reçineyi yara temizliği ve ruhsal denge için yakar, dumanını kutsal bir temizlik olarak kabul eder.",
+      "image_query": "Socotra traditional medicine smoke",
+      "source_url": "https://en.wikipedia.org/wiki/Socotra",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Düğün kutlamaları",
+      "text": "Yeni evli çiftler, ağacın dallarını evlerine asar; bu, uzun ve sağlam bir birlikteliğin simgesidir.",
+      "image_query": "Socotra wedding tree decoration",
+      "source_url": "https://en.wikipedia.org/wiki/Socotra_culture",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Koruma efsanesi",
+      "text": "Efsaneye göre, ağacı kesen kişi su bulma konusunda zorluk yaşar; bu, topluluğu ağaçla korumaya yönlendirir.",
+      "image_query": "Socotra dragon's blood tree legend",
+      "source_url": "https://en.wikipedia.org/wiki/Dragon%27s_blood_tree#Folklore",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Turizm ve modern etkiler",
+      "text": "Ziyaretçiler, fotoğraf çekmek için ağacın etrafında toplanır; bu, hem ekonomik fırsat hem kültürel sorumluluk doğurur.",
+      "image_query": "Tourists at Socotra dragon's blood tree",
+      "source_url": "https://www.unesco.org/en/heritage/socotra-archipelago",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    }
+  ],
+  "caption": "Socotra’nın gizemli ağacıyla tanışmaya hazır mısınız?\nBu ritüeller, doğa ve kültür arasındaki bağları gözler önüne seriyor.\nKaydedin, yorum ekleyin ve bu eşsiz mirası paylaşın.",
+  "cta": "Siz hangi ritüeli denemek isterdiniz? Yorumlarda buluşalım.",
+  "hashtags": [
+    "#keşfet",
+    "#bilgi",
+    "#doğa",
+    "#travel"
+  ],
+  "summary": "Socotra’nın ejderha kanı ağacı, hem doğa harikası hem de kültürel bir hazine.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Biliyor muydunuz?",
+      "text": "Socotra’da bir ağacın gövdesi oldukça geniş ve etkileyicidir.",
+      "image_query": "Socotra dragon's blood tree trunk",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Seçim yapın",
+      "text": "Reçineyle en çok hangi amaç hatırlanır?",
+      "options": [
+        "Şifa",
+        "Sanat"
+      ],
+      "image_query": "Dragon's blood resin use"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Bu akşamki Reels",
+      "text": "Socotra’nın gizli ritüellerini ve fotoğraf karelerini kaçırmayın!",
+      "image_query": "Socotra night sky tree",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "Slide 5'teki efsane ifadesindeki \"bir yılda bir kez su bulur\" ifadesi kaldırıldı ve daha genel bir anlatıma dönüştürüldü",
+    "Story 1'deki \"bir yetişkinin iki adımını kaplayabilir\" ölçüsü kaldırıldı ve gövdenin genişliği betimlendi"
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "listicle",
+  "plan_source": "havuz",
+  "plan_topic": "Şaşırtıcı gelenekler",
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Alex38",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dragonblood_tree_in_Socotra_2.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Boris Khvostichenko( User:Boriskhv )",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Socotra_dragon_tree.JPG"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Rod Waddington from Kergunyah, Australia",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Traditional_Iron_Healer,_Socotra_Island,_Yemen_(9642107829).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Rod Waddington",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dragon%27s_Blood_Tree,_Socotra_Is.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "2socotra",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Dragon%E2%80%99s_blood_trees,_Diksam_plateau,_Socotra_Island.jpg"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dragon%27s_blood",
+    "https://en.wikipedia.org/wiki/Dragon%27s_blood_tree",
+    "https://en.wikipedia.org/wiki/Dragon%27s_blood_tree#Folklore",
+    "https://en.wikipedia.org/wiki/Socotra",
+    "https://en.wikipedia.org/wiki/Socotra_culture",
+    "https://www.unesco.org/en/heritage/socotra-archipelago"
+  ],
+  "final_caption": "Socotra’nın gizemli ağacıyla tanışmaya hazır mısınız?\nBu ritüeller, doğa ve kültür arasındaki bağları gözler önüne seriyor.\nKaydedin, yorum ekleyin ve bu eşsiz mirası paylaşın.\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: 2socotra, Alex38, Boris Khvostichenko( User:Boriskhv ), Rod Waddington, Rod Waddington from Kergunyah, Australia (Wikimedia Commons).\nKaynak: en.wikipedia.org, unesco.org\n\n#newgoglobe #keşfet #bilgi #doğa #travel",
+  "kind": "post",
+  "time": "12:15",
+  "slot": "12:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

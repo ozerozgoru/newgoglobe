@@ -1,0 +1,25 @@
+{
+  "kind": "story",
+  "time": "16:15",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "16:15",
+    "type": "etkilesim",
+    "title": "Sizin Tercihiniz?",
+    "text": "Hangisi daha kritik? Buzul mu, orman mı?",
+    "options": [
+      "Buzul",
+      "Orman"
+    ],
+    "image_query": "Earth water distribution"
+  },
+  "credit": {
+    "provider": "Wikimedia Commons",
+    "photographer": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Water_droplet_lying_on_a_damask.jpg"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Antarktika ve Amazon Su Depolama"
+}
