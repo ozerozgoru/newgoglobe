@@ -1,0 +1,25 @@
+{
+  "kind": "story",
+  "time": "16:15",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "16:15",
+    "type": "etkilesim",
+    "title": "Işık mı, Sessizlik mi?",
+    "text": "Derin denizde hangi özelliği daha ilginç buluyorsunuz?",
+    "options": [
+      "Biyolüminesans",
+      "Aydınlık yok"
+    ],
+    "image_query": "bioluminescent deep sea"
+  },
+  "credit": {
+    "provider": "Wikimedia Commons",
+    "photographer": "National Marine Sanctuaries",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:MBNMS_-_Juvenile_Vampire_Squid_(27667875204).jpg"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Mariana Çukuru'nda Derin Deniz Yaşamı"
+}

@@ -1,0 +1,155 @@
+{
+  "topic": "Mariana Çukuru'nda Derin Deniz Yaşamı",
+  "category": "science_space",
+  "cover_headline": "*Derin* Okyanusların *Sırları*",
+  "subtitle": "Mariana Çukuru’nun karanlık sularında yaşam nasıl var?",
+  "cover_image_query": "Mariana Trench",
+  "slides": [
+    {
+      "title": "En Derin Nokta Nerede?",
+      "text": "Mariana Çukuru, okyanusun en dip noktası olarak bilinir.",
+      "image_query": "Mariana Trench map",
+      "source_url": "https://en.wikipedia.org/wiki/Mariana_Trench",
+      "scene": "Reels: Dünya haritasında Mariana Çukuru’nun konumu vurgulanır."
+    },
+    {
+      "title": "Baskı ve Karakteristik",
+      "text": "Suyun derinliğinde basınç inanılmaz derecede yüksektir.",
+      "image_query": "deep sea pressure illustration",
+      "source_url": "https://en.wikipedia.org/wiki/Deep_sea",
+      "scene": "Reels: derin deniz basıncını gösteren animasyon."
+    },
+    {
+      "title": "Işıksız Dünya",
+      "text": "Bu derinlikte doğal ışık hiç ulaşmaz, karanlık hâkimdir.",
+      "image_query": "deep sea darkness",
+      "source_url": "https://en.wikipedia.org/wiki/Abyssal_zone",
+      "scene": "Reels: karanlık suyun içinde yüzen yaratıklar."
+    },
+    {
+      "title": "Biyolüminesans",
+      "text": "Bazı organizmalar kendi ışıklarını üretir.",
+      "image_query": "bioluminescent deep sea creatures",
+      "source_url": "https://en.wikipedia.org/wiki/Bioluminescence",
+      "scene": "Reels: ışık yayan deniz canlıları."
+    },
+    {
+      "title": "Yaşayan Devler",
+      "text": "Dev yumuşakçalar ve garip balıklar burada bulunur.",
+      "image_query": "giant squid deep sea",
+      "source_url": "https://en.wikipedia.org/wiki/Giant_squid",
+      "scene": "Reels: dev kalamar ve garip balık görüntüleri."
+    },
+    {
+      "title": "Keşif ve Gelecek",
+      "text": "Araştırmalar, yeni türler ve ilaç potansiyeli vaat ediyor.",
+      "image_query": "deep sea research submersible",
+      "source_url": "https://en.wikipedia.org/wiki/Ocean_exploration",
+      "scene": "Reels: su altı keşif aracı ve bilim insanları."
+    }
+  ],
+  "caption": "Okyanusun en karanlık köşesinde neler saklı? Mariana Çukuru’nun derinliklerinde ışık yayan yaratıklar ve dev yumuşakçalar yaşıyor. Bilim insanları, bu gizemi çözmek için yeni keşifler yapıyor. Kaydedin, yorumlayın ve arkadaşınızı etiketleyin!",
+  "cta": "Siz de derin denizlerin sırlarını merak ediyor musunuz? Yorumlara yazın.",
+  "hashtags": [
+    "#bilim",
+    "#doğa",
+    "#keşfet",
+    "#newgoglobe"
+  ],
+  "summary": "Mariana Çukuru’nun karanlık sularında yaşam, baskı ve biyolüminesans gibi sırları keşfedin.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Derinlik Bilgisi",
+      "text": "Mariana Çukuru, okyanusun en derin yeri ve henüz keşfedilmemiş birçok canlıya ev sahipliği yapıyor.",
+      "image_query": "Mariana Trench depth",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Işık mı, Sessizlik mi?",
+      "text": "Derin denizde hangi özelliği daha ilginç buluyorsunuz?",
+      "options": [
+        "Biyolüminesans",
+        "Aydınlık yok"
+      ],
+      "image_query": "bioluminescent deep sea"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Akşam Reels'imiz",
+      "text": "Mariana Çukuru’nun gizemli dünyasını kısa bir videoda izlemek için profilimize göz atın!",
+      "image_query": "deep sea creatures",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "science_space",
+  "plan_source": "havuz",
+  "plan_topic": "Okyanus derinlikleri",
+  "credits": [
+    {
+      "provider": "NASA",
+      "photographer": "JSC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/iss030e122047"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JSC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/iss014e11872"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA26491"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JSC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/iss016e019394"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "European Space Agency",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Beauty_from_chaos_NGC_34_Hubble.JPG"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JSC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/sts087-717-075"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "MSFC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/6900903"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Abyssal_zone",
+    "https://en.wikipedia.org/wiki/Bioluminescence",
+    "https://en.wikipedia.org/wiki/Deep_sea",
+    "https://en.wikipedia.org/wiki/Giant_squid",
+    "https://en.wikipedia.org/wiki/Mariana_Trench",
+    "https://en.wikipedia.org/wiki/Ocean_exploration"
+  ],
+  "final_caption": "Okyanusun en karanlık köşesinde neler saklı? Mariana Çukuru’nun derinliklerinde ışık yayan yaratıklar ve dev yumuşakçalar yaşıyor. Bilim insanları, bu gizemi çözmek için yeni keşifler yapıyor. Kaydedin, yorumlayın ve arkadaşınızı etiketleyin!\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: NASA, European Space Agency (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #bilim #doğa #keşfet",
+  "kind": "post",
+  "time": "20:15",
+  "slot": "20:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

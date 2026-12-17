@@ -141,5 +141,19 @@
     "category": "comparison",
     "format": "reel",
     "opening": "Dünya suyunun büyük bir kısmı buzda, Amazon ise önemli bir su kaynağıdır!"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "Patagonya ve Alpler Buzul Vadileri",
+    "category": "comparison",
+    "format": "carousel",
+    "opening": "Patagonya mı, Alpler mi?"
+  },
+  {
+    "date": "2026-12-17",
+    "topic": "Mariana Çukuru'nda Derin Deniz Yaşamı",
+    "category": "science_space",
+    "format": "reel",
+    "opening": "Okyanusun en karanlık köşesinde neler saklı?"
   }
 ]

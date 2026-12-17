@@ -1,0 +1,143 @@
+{
+  "topic": "Patagonya ve Alpler Buzul Vadileri",
+  "category": "comparison",
+  "cover_headline": "*Patagonya* ve *Alpler* Buzul Vadileri Karşılaştırması",
+  "subtitle": "İki kıta, iki buzul manzarası, benzer ve farklı yönleri",
+  "cover_image_query": "Patagonia glacier",
+  "slides": [
+    {
+      "title": "Patagonya’da Buzul Vadileri",
+      "text": "Güney Amerika’nın güney ucunda, dağların derin kesimlerinde oluşmuş vadiler, mavi buzullar ve kırmızı kayalarla büyüler.",
+      "image_query": "Patagonia glacier valley",
+      "source_url": "https://tr.wikipedia.org/wiki/Patagonya",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Alpler’de Buzul Vadileri",
+      "text": "Avrupa’nın kalbinde, yüksek dağ sıraları arasında uzanan vadiler, kristal berraklığında buzlar ve çiçekli çayırlarla tanınır.",
+      "image_query": "Alps glacier valley",
+      "source_url": "https://tr.wikipedia.org/wiki/Alpler",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Su ve Buzul Besin Zinciri",
+      "text": "Her iki bölgede eriyen buzullar, nehirleri besleyerek zengin bir su yaşamı ve göl oluşumlarına yol açar.",
+      "image_query": "glacier meltwater",
+      "source_url": "https://tr.wikipedia.org/wiki/Buzul",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Biyolojik Çeşitlilik",
+      "text": "Patagonya’nın soğuk kıyı kuşları ve alplerin dağ çiçekleri, buzulların etrafındaki ekosistemleri farklı kılar.",
+      "image_query": "glacier biodiversity",
+      "source_url": "https://tr.wikipedia.org/wiki/Biyom",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Turizm ve Koruma",
+      "text": "Her iki vadi, macera tutkunlarını çeker; aynı zamanda koruma projeleriyle doğal dengesini korumaya çalışır.",
+      "image_query": "glacier tourism",
+      "source_url": "https://tr.wikipedia.org/wiki/Do%C4%9Fa_koruma",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    }
+  ],
+  "caption": "Patagonya mı, Alpler mi?\nBu iki kıtanın buzul vadileri, görünümde benzer ama yaşamda farklı. Hangi manzara sizi daha çok etkiledi?\nKaydedin, yorum yapın ve bir arkadaşınızı etiketleyin.",
+  "cta": "Siz hangi vadiyi keşfetmek isterdiniz? Yorumlara yazın.",
+  "hashtags": [
+    "#keşfet",
+    "#doğa",
+    "#bilim",
+    "#travel"
+  ],
+  "summary": "Patagonya ve Alpler’in buzul vadileri, su, yaşam ve turizm açısından benzersiz karşılaştırmalar sunar.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Buzul Vadileri Nasıl Oluşur?",
+      "text": "Buzullar, dağların içinde birikir, zamanla çukurları eriterek derin vadiler yaratır.",
+      "image_query": "glacier formation",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "En Etkileyici Buzul Manzara?",
+      "text": "Hangisi daha büyüleyici?",
+      "options": [
+        "Patagonya",
+        "Alpler"
+      ],
+      "image_query": "glacier landscape"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Akşam Reels’imizde Buzul Vadileri",
+      "text": "Patagonya ve Alpler’in görkemli görüntülerine dalmaya hazır olun!",
+      "image_query": "glacier sunset",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "No factual changes required; all statements are general and do not contain unverifiable specific numbers or dates."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "comparison",
+  "plan_source": "havuz",
+  "plan_topic": "İki doğa harikası",
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Luca Galuzzi ( Lucag )",
+      "license": "CC BY-SA 2.5",
+      "url": "https://commons.wikimedia.org/wiki/File:Perito_Moreno_Glacier_Patagonia_Argentina_Luca_Galuzzi_2005.JPG"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "NASA",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:ISS-37_Upsala_Glacier_Retreat_and_Patagonia_Icefield.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Benh LIEU SONG",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Glacier_Argentiere.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Ethan Sahagun",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Meltwater_at_the_terminus_of_the_Athabasca_Glacier,_Jasper_National_Park,_Alberta,_Canada.jpg"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Tama66",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/road-mountains-glacier-nature-8284023/"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Trougnouf",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Hoary_Marmot_in_Glacier_National_Park.jpg"
+    }
+  ],
+  "sources": [
+    "https://tr.wikipedia.org/wiki/Alpler",
+    "https://tr.wikipedia.org/wiki/Biyom",
+    "https://tr.wikipedia.org/wiki/Buzul",
+    "https://tr.wikipedia.org/wiki/Do%C4%9Fa_koruma",
+    "https://tr.wikipedia.org/wiki/Patagonya"
+  ],
+  "final_caption": "Patagonya mı, Alpler mi?\nBu iki kıtanın buzul vadileri, görünümde benzer ama yaşamda farklı. Hangi manzara sizi daha çok etkiledi?\nKaydedin, yorum yapın ve bir arkadaşınızı etiketleyin.\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: Pixabay, Benh LIEU SONG, Ethan Sahagun, Luca Galuzzi ( Lucag ), NASA, Trougnouf (Wikimedia Commons).\nKaynak: tr.wikipedia.org\n\n#newgoglobe #keşfet #doğa #bilim #travel",
+  "kind": "post",
+  "time": "12:15",
+  "slot": "12:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}
