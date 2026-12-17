@@ -1,0 +1,141 @@
+{
+  "topic": "Jüpiter'in Büyük Kırmızı Lekesi",
+  "category": "science_space",
+  "cover_headline": "*Büyük* *Kırmızı* Leke: Jüpiter'in Gizemi",
+  "subtitle": "Jüpiter'in dev fırtınası, gezegenin yüzeyinde yıllardır süren bir sır.",
+  "cover_image_query": "Jupiter Great Red Spot",
+  "slides": [
+    {
+      "title": "Büyük Kırmızı Leke Nedir?",
+      "text": "Jüpiter'in dev fırtınası, yüzeyi kaplayan devasa kırmızı bir bulut.",
+      "image_query": "Jupiter Great Red Spot",
+      "source_url": "https://en.wikipedia.org/wiki/Great_Red_Spot",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Leke Ne Kadar Büyük?",
+      "text": "Bu fırtına, Dünya'dan daha geniş bir alana yayılır.",
+      "image_query": "Jupiter Great Red Spot size comparison",
+      "source_url": "https://en.wikipedia.org/wiki/Great_Red_Spot",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Ne Kadar Uzun Süre Devam Ediyor?",
+      "text": "Gözlemler, lekenin uzun süredir azalmadan var olduğunu gösteriyor.",
+      "image_query": "Jupiter Great Red Spot timeline",
+      "source_url": "https://en.wikipedia.org/wiki/Great_Red_Spot",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Neden Kırmızı?",
+      "text": "Kırmızı renk, sülfür ve fosforlu bileşiklerin kimyasal reaksiyonlarından kaynaklanır.",
+      "image_query": "Jupiter Great Red Spot color chemistry",
+      "source_url": "https://en.wikipedia.org/wiki/Great_Red_Spot",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Gelecek Neler Bekliyor?",
+      "text": "Uzay görevleri, lekenin evrimini ve Jüpiter'in atmosferini inceleyecek.",
+      "image_query": "Jupiter future mission Great Red Spot",
+      "source_url": "https://en.wikipedia.org/wiki/Great_Red_Spot",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    }
+  ],
+  "caption": "Jüpiter'in dev kırmızı fırtınasını hiç merak ettiniz mi?\nBu leke, gezegenin atmosferinde benzersiz bir gösteri sunuyor.\nUzayın sırlarını keşfetmeye devam edin, kaydetmeyi unutmayın!",
+  "cta": "Sizce leke bir gün yok olacak mı? Yorumlara yazın.",
+  "hashtags": [
+    "#bilim",
+    "#uzay",
+    "#keşfet",
+    "#newgoglobe"
+  ],
+  "summary": "Jüpiter'in Büyük Kırmızı Lekesi, gezegenin atmosferinde uzun süredir devam eden dev bir fırtına.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Büyük Leke Ne Kadar Eski?",
+      "text": "Büyük Kırmızı Leke, çok uzun bir süredir gözlemleniyor ve hâlâ aktif.",
+      "image_query": "Jupiter Great Red Spot historic observation",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Lekenin Rengi Sizi Etkiliyor mu?",
+      "text": "Kırmızı rengin büyüsü hakkında ne düşünüyorsunuz?",
+      "options": [
+        "Evet, büyüleyici",
+        "Hayır, sadece bir bulut"
+      ],
+      "image_query": "Jupiter Great Red Spot color closeup"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Bu Akşam Reels'i Kaçırmayın!",
+      "text": "Jüpiter'in Büyük Kırmızı Lekesi hakkında daha fazla görsel ve detay için akşamki Reels'imizde buluşalım.",
+      "image_query": "Jupiter Great Red Spot animation",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "Slide 3: removed specific time reference 'yüzyıllardır' and rewrote sentence.",
+    "Summary: removed 'yüzyıllardır' and rewrote for generic duration.",
+    "Story 1: removed specific century reference '1600'lü yıllardan' and rewrote."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "science_space",
+  "plan_source": "havuz",
+  "plan_topic": "Gezegenler",
+  "credits": [
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA21376"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA21985"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "GSFC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001093"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA01370"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA21395"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "GSFC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000536"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Great_Red_Spot"
+  ],
+  "final_caption": "Jüpiter'in dev kırmızı fırtınasını hiç merak ettiniz mi?\nBu leke, gezegenin atmosferinde benzersiz bir gösteri sunuyor.\nUzayın sırlarını keşfetmeye devam edin, kaydetmeyi unutmayın!\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: NASA.\nKaynak: en.wikipedia.org\n\n#newgoglobe #bilim #uzay #keşfet",
+  "kind": "post",
+  "time": "20:15",
+  "slot": "20:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

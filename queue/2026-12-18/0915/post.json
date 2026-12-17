@@ -1,0 +1,22 @@
+{
+  "kind": "story",
+  "time": "09:15",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:15",
+    "type": "bilgi",
+    "title": "Büyük Leke Ne Kadar Eski?",
+    "text": "Büyük Kırmızı Leke, çok uzun bir süredir gözlemleniyor ve hâlâ aktif.",
+    "image_query": "Jupiter Great Red Spot historic observation",
+    "options": []
+  },
+  "credit": {
+    "provider": "NASA",
+    "photographer": "GSFC",
+    "license": "Public domain",
+    "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001095"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Jüpiter'in Büyük Kırmızı Lekesi"
+}

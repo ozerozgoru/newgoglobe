@@ -1,0 +1,140 @@
+{
+  "topic": "Masdar – Songdo",
+  "category": "comparison",
+  "cover_headline": "*Masdar* ve *Songdo*: Sürdürülebilir Şehirler",
+  "subtitle": "İki kıtanın yeşil vizyonları nasıl farklılaşıyor?",
+  "cover_image_query": "Masdar City UAE",
+  "slides": [
+    {
+      "title": "Kuruluş ve vizyon",
+      "text": "Masdar City, Abu Dhabinin çölünde sıfır karbon hedefiyle ortaya çıktı; Songdo ise Güney Kore’nin kıyısında akıllı şehir fikriyle inşa edildi.",
+      "image_query": "Masdar City UAE",
+      "source_url": "https://en.wikipedia.org/wiki/Masdar_City",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Enerji üretimi",
+      "text": "Masdar, geniş güneş panelleri ve rüzgar çiftlikleriyle enerji sağlarken, Songdo yenilenebilir enerjiyle birlikte akıllı şebekeler kullanır.",
+      "image_query": "Songdo South Korea",
+      "source_url": "https://en.wikipedia.org/wiki/Songdo",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Ulaşım sistemleri",
+      "text": "Masdar’da elektrikli otobüsler ve yaya yolları öne çıkarken, Songdo’da otonom araçlar ve kapsamlı bisiklet ağı bulunur.",
+      "image_query": "smart city transport",
+      "source_url": "https://en.wikipedia.org/wiki/Masdar_City",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Su ve atık yönetimi",
+      "text": "Masdar, suyu geri dönüştüren sistemler ve atıkları enerjiye çeviren tesisler kurmuştur; Songdo ise kapalı çevrim su arıtma ve akıllı çöp toplama sistemleriyle öne çıkar.",
+      "image_query": "sustainable water recycling",
+      "source_url": "https://en.wikipedia.org/wiki/Songdo",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Karşılaşılan zorluklar",
+      "text": "Masdar, yüksek maliyet ve düşük yerleşim oranıyla mücadele eder; Songdo ise kültürel adaptasyon ve sürdürülebilirlik hedeflerine ulaşmada benzer sıkıntılar yaşar.",
+      "image_query": "urban challenges",
+      "source_url": "https://en.wikipedia.org/wiki/Masdar_City",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    }
+  ],
+  "caption": "Sıfır karbon hayali mi, yoksa akıllı şehir mi?\nMasdar City ve Songdo, sürdürülebilir kentsel yaşamın iki farklı yolunu temsil ediyor. Enerji, ulaşım ve su yönetimindeki yaklaşımlarıyla geleceğin şehirlerine ışık tutuyorlar.\nKaydedin, yorum yapın ve hangi şehrin sizi daha çok etkilediğini paylaşın!",
+  "cta": "Siz hangi şehrin modelini tercih edersiniz? Yorumlarda yazın.",
+  "hashtags": [
+    "#keşfet",
+    "#bilgi",
+    "#sürdürülebilir",
+    "#şehir"
+  ],
+  "summary": "Masdar ve Songdo, enerji ve ulaşımda farklı sürdürülebilir yaklaşımlar sunuyor; her ikisi de geleceğin şehir vizyonuna katkı sağlıyor.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Biliyor muydunuz?",
+      "text": "Masdar City, çöl ortamında tamamen yenilenebilir enerjiyle çalışmayı hedefliyor.",
+      "image_query": "Masdar solar panels",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Ulaşım tercihi",
+      "text": "Hangisi daha yenilikçi ulaşım sunuyor?",
+      "options": [
+        "Masdar",
+        "Songdo"
+      ],
+      "image_query": "smart city transport"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Bu akşamki Reels",
+      "text": "Masdar ve Songdo’nun sürdürülebilir çözümlerini keşfetmek için Reels’ı izleyin!",
+      "image_query": "sustainable city aerial",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "Metinde kesin sayı, tarih ya da yüzde bulunmadığı için değişiklik yapılmadı."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "comparison",
+  "plan_source": "havuz",
+  "plan_topic": "İki mimari yaklaşım",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "GizmoPhotography",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/buildings-road-dubai-uae-city-7414472/"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Renek78",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Masdar_City_in_March_2022_01.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Vincent van Zeijst",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:South_Korea,_Incheon,_Songdo,_the_Sharp_Central_Park_Towers.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Dietmar Rabich",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Berlin,_Flughafen_Tempelhof,_Smart_EQ_Forfour_--_2019_--_4342.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "SuSanA Secretariat",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sustainable_sanitation_(4812309150).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "TKMovingForward",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Urban_Jungle.jpg"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Masdar_City",
+    "https://en.wikipedia.org/wiki/Songdo"
+  ],
+  "final_caption": "Sıfır karbon hayali mi, yoksa akıllı şehir mi?\nMasdar City ve Songdo, sürdürülebilir kentsel yaşamın iki farklı yolunu temsil ediyor. Enerji, ulaşım ve su yönetimindeki yaklaşımlarıyla geleceğin şehirlerine ışık tutuyorlar.\nKaydedin, yorum yapın ve hangi şehrin sizi daha çok etkilediğini paylaşın!\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: Pixabay, Dietmar Rabich, Renek78, SuSanA Secretariat, TKMovingForward, Vincent van Zeijst (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #keşfet #bilgi #sürdürülebilir #şehir",
+  "kind": "post",
+  "time": "12:15",
+  "slot": "12:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

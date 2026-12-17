@@ -1,0 +1,25 @@
+{
+  "kind": "story",
+  "time": "16:15",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "16:15",
+    "type": "etkilesim",
+    "title": "Lekenin Rengi Sizi Etkiliyor mu?",
+    "text": "Kırmızı rengin büyüsü hakkında ne düşünüyorsunuz?",
+    "options": [
+      "Evet, büyüleyici",
+      "Hayır, sadece bir bulut"
+    ],
+    "image_query": "Jupiter Great Red Spot color closeup"
+  },
+  "credit": {
+    "provider": "NASA",
+    "photographer": "JPL",
+    "license": "Public domain",
+    "url": "https://images.nasa.gov/details/PIA21772"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Jüpiter'in Büyük Kırmızı Lekesi"
+}
