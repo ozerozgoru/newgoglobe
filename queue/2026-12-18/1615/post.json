@@ -20,6 +20,10 @@
     "url": "https://images.nasa.gov/details/PIA21772"
   },
   "approved": true,
-  "instagram": null,
-  "topic": "Jüpiter'in Büyük Kırmızı Lekesi"
+  "instagram": {
+    "media_id": "18086482172344404",
+    "published_at": "2026-12-18T16:18:01.215161+03:00"
+  },
+  "topic": "Jüpiter'in Büyük Kırmızı Lekesi",
+  "attempts": 1
 }
