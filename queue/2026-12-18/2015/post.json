@@ -136,6 +136,12 @@
   "time": "20:15",
   "slot": "20:15",
   "approved": true,
-  "instagram": null,
-  "ai_generated": false
+  "instagram": {
+    "media_id": "17915824893306169",
+    "published_at": "2026-12-18T20:21:37.590847+03:00",
+    "permalink": "https://www.instagram.com/reel/DhGRu0oN8b2/",
+    "video_url": "https://cdn.jsdelivr.net/gh/ozerozgoru/newgoglobe@9303c70922ff4a7692e90d3086c7f4ae64241a69/queue/2026-12-18/2015/reel.mp4"
+  },
+  "ai_generated": false,
+  "attempts": 1
 }
