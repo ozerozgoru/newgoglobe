@@ -135,7 +135,11 @@
   "time": "12:15",
   "slot": "12:15",
   "approved": true,
-  "instagram": null,
+  "instagram": {
+    "media_id": "18174360232478595",
+    "published_at": "2026-12-18T12:35:36.657755+03:00",
+    "note": "önceki denemede yayınlanmış"
+  },
   "ai_generated": false,
-  "attempts": 1
+  "attempts": 2
 }
