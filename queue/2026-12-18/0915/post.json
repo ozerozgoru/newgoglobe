@@ -17,6 +17,10 @@
     "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001095"
   },
   "approved": true,
-  "instagram": null,
-  "topic": "Jüpiter'in Büyük Kırmızı Lekesi"
+  "instagram": {
+    "media_id": "18074539031510122",
+    "published_at": "2026-12-18T09:17:46.470948+03:00"
+  },
+  "topic": "Jüpiter'in Büyük Kırmızı Lekesi",
+  "attempts": 1
 }
