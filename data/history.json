@@ -183,5 +183,19 @@
     "category": "listicle",
     "format": "reel",
     "opening": "Meksika’nın en renkli kutlamasını hiç gördünüz mü?"
+  },
+  {
+    "date": "2026-12-20",
+    "topic": "Monarch Kelebeği Koruma",
+    "category": "good_news",
+    "format": "carousel",
+    "opening": "Kışlama ormanları sayesinde binlerce Monarch kelebekleri yeniden göç ediyor!"
+  },
+  {
+    "date": "2026-12-20",
+    "topic": "Derinkuyu Yeraltı Şehri",
+    "category": "extreme_places",
+    "format": "reel",
+    "opening": "Derinkuyu’nun karanlık dehlizleri sizi bekliyor!"
   }
 ]

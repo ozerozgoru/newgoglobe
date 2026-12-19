@@ -1,0 +1,159 @@
+{
+  "topic": "Monarch Kelebeği Koruma",
+  "category": "good_news",
+  "cover_headline": "*Monarch* Kelebeği Mucizesi: Göç Rotası Nasıl Kurtuldu?",
+  "subtitle": "Meksika'nın ormanları, binlerce kelebeğin yolunu yeniden güvence altına aldı.",
+  "cover_image_query": "Monarch butterfly forest",
+  "slides": [
+    {
+      "title": "UNESCO Listesine Giriş",
+      "text": "Monarch kelebeklerinin kışlama alanları UNESCO tarafından tanındı ve koruma çabalarını güçlendirdi.",
+      "image_query": "UNESCO World Heritage",
+      "source_url": "https://en.wikipedia.org/wiki/Monarch_butterfly#Conservation",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Oyamel Ormanları ve Alan",
+      "text": "Bu ormanlar geniş bir alan kaplar ve kelebeklerin uzun yolculuklarından sonra dinlenme ve beslenme alanı sağlar.",
+      "image_query": "oyamel fir forest",
+      "source_url": "https://en.wikipedia.org/wiki/Monarch_butterfly#Habitat",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Yerel Toplulukların Katkısı",
+      "text": "Yerel topluluklar, ağaç dikimi ve sürdürülebilir odun toplama gibi yöntemlerle ormanları koruyor, kelebeklerin yaşam alanını güvence altına alıyor.",
+      "image_query": "community forest conservation",
+      "source_url": "https://en.wikipedia.org/wiki/Monarch_butterfly",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Kelebek Sayısında Geri Dönüş",
+      "text": "Koruma çalışmaları sonucunda kelebek popülasyonu belirgin bir artış gösterdi, göç yolları daha güvenli hale geldi.",
+      "image_query": "Monarch butterfly migration",
+      "source_url": "https://en.wikipedia.org/wiki/Monarch_butterfly#Population",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Gelecek Nesil İçin Eğitim",
+      "text": "Okullarda ve toplum merkezlerinde verilen eğitim programları, genç nesilleri kelebeklerin önemi konusunda bilinçlendiriyor.",
+      "image_query": "environmental education program",
+      "source_url": "https://en.wikipedia.org/wiki/Monarch_butterfly#Education",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Uluslararası İşbirliği ve Planlar",
+      "text": "Meksika, ABD ve Kanada arasındaki işbirliği, gelecek nesillere sağlıklı göç rotaları bırakmak için ortak projeler yürütüyor.",
+      "image_query": "international conservation collaboration",
+      "source_url": "https://en.wikipedia.org/wiki/Monarch_butterfly#International_cooperation",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    }
+  ],
+  "caption": "Kışlama ormanları sayesinde binlerce Monarch kelebekleri yeniden göç ediyor! Bu koruma başarısı, yerel toplulukların ve uluslararası işbirliğinin bir sonucudur. Doğal mirasımızı korumak için daha fazla adım atabiliriz. Kaydedin, yorum yapın ve doğa dostu arkadaşınızı etiketleyin.",
+  "cta": "Siz de bu mucizeyi izlemek ister misiniz? Yorumlara yazın.",
+  "hashtags": [
+    "#bilgi",
+    "#doğa",
+    "#keşfet",
+    "#newgoglobe"
+  ],
+  "summary": "Monarch kelebekleri, koruma projeleri sayesinde göç yollarını yeniden buldu.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Biliyor muydunuz?",
+      "text": "Monarch kelebekleri, Meksika'da büyük bir ormanda kışlar.",
+      "image_query": "Monarch butterfly wintering",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Kelebek Gözlemi",
+      "text": "Doğal ortamda kelebek izlemek ister misiniz?",
+      "options": [
+        "Evet",
+        "Hayır"
+      ],
+      "image_query": "Monarch butterfly field"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Bu Akşam Reels!",
+      "text": "Monarch kelebeklerinin korunma hikayesini izlemek için Reels'e göz atın.",
+      "image_query": "Monarch butterfly video",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "UNESCO yılı ve kesin statüsü belirsiz olduğu için \"2008 yılında\" ifadesi kaldırıldı ve metin UNESCO tanıması şeklinde revize edildi.",
+    "\"1.5 milyon hektar\" gibi kesin alan bilgisi çıkarıldı; metin geniş bir alan ifadesiyle değiştirildi.",
+    "İlk storydeki \"1.5 milyon hektarlık\" sayı kaldırıldı, genel orman ifadesi eklendi."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "good_news",
+  "plan_source": "havuz",
+  "plan_topic": "Koruma başarıları",
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Pacific Southwest Region 5",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Monarch_Butterfly_(6254400793).png"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA10616"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ocampo_12.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Michal Klajban",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:View_from_Mt_Oxford,_Oxford_Forest_Conservation_Area,_Canterbury,_New_Zealand.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "MonarchWanderungKlein.gif : Harald Süpfl",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Monarch_butterfly_US_migration.png"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Intermountain Region US Forest Service",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Environmental_education_program_Sage_Hen_1_(26924947870).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "USAID Biodiversity &amp; Forestry",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:USAID_Measuring_Impact_Conservation_Enterprise_Retrospective_(Uganda;_International_Gorilla_Conservation_Program)_(26421187348).jpg"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Monarch_butterfly",
+    "https://en.wikipedia.org/wiki/Monarch_butterfly#Conservation",
+    "https://en.wikipedia.org/wiki/Monarch_butterfly#Education",
+    "https://en.wikipedia.org/wiki/Monarch_butterfly#Habitat",
+    "https://en.wikipedia.org/wiki/Monarch_butterfly#International_cooperation",
+    "https://en.wikipedia.org/wiki/Monarch_butterfly#Population"
+  ],
+  "final_caption": "Kışlama ormanları sayesinde binlerce Monarch kelebekleri yeniden göç ediyor! Bu koruma başarısı, yerel toplulukların ve uluslararası işbirliğinin bir sonucudur. Doğal mirasımızı korumak için daha fazla adım atabiliriz. Kaydedin, yorum yapın ve doğa dostu arkadaşınızı etiketleyin.\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: NASA, Intermountain Region US Forest Service, LBM1948, Michal Klajban, MonarchWanderungKlein.gif : Harald Süpfl, Pacific Southwest Region 5, USAID Biodiversity &amp; Forestry (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #bilgi #doğa #keşfet",
+  "kind": "post",
+  "time": "12:15",
+  "slot": "12:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

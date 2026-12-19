@@ -1,0 +1,140 @@
+{
+  "topic": "Derinkuyu Yeraltı Şehri",
+  "category": "extreme_places",
+  "cover_headline": "*Derinkuyu*’nin *gizli* derinlikleri",
+  "subtitle": "Kapadokya’nın yeraltı şehri, 8 kat ve 85 m derinliğinde",
+  "cover_image_query": "Derinkuyu underground city",
+  "slides": [
+    {
+      "title": "Kapadokya’nın yeraltı harikası",
+      "text": "Derinlik 85 metre, 8 katlı bir labirent",
+      "image_query": "Derinkuyu tunnels",
+      "source_url": "https://en.wikipedia.org/wiki/Derinkuyu_Underground_City",
+      "scene": "yalnızca Reels: dar merdivenler, toprak duvarlar ve ışık hüzmesi"
+    },
+    {
+      "title": "Yaşam alanları ve odalar",
+      "text": "Mutfak, kilise, şarap odaları ve hatta at koridorları",
+      "image_query": "Derinkuyu interior",
+      "source_url": "https://en.wikipedia.org/wiki/Derinkuyu_Underground_City",
+      "scene": "yalnızca Reels: iç mekânlar, ahşap kapılar ve taş döşeme"
+    },
+    {
+      "title": "Güvenlik mekanizmaları",
+      "text": "Ağır taş kapılar, havalandırma şaftları 1 m çapında",
+      "image_query": "Derinkuyu ventilation shaft",
+      "source_url": "https://en.wikipedia.org/wiki/Derinkuyu_Underground_City",
+      "scene": "yalnızca Reels: devasa taş kapıların kapanması ve havalandırma boruları"
+    },
+    {
+      "title": "Günümüzde turizm",
+      "text": "Ziyaretçiler, tarih öncesi bir deneyim yaşıyor",
+      "image_query": "Derinkuyu tourists",
+      "source_url": "https://en.wikipedia.org/wiki/Derinkuyu_Underground_City",
+      "scene": "yalnızca Reels: kalabalık tur grubunun tünellerde yürüyüşü"
+    },
+    {
+      "title": "Siz de keşfetmek ister misiniz?",
+      "text": "Derinkuyu’nun sırlarını görmek için yorumda paylaşın",
+      "image_query": "Derinkuyu map",
+      "source_url": "https://en.wikipedia.org/wiki/Derinkuyu_Underground_City",
+      "scene": "yalnızca Reels: harita üzerinde işaretlenen konum ve 'Takip et' ifadesi"
+    }
+  ],
+  "caption": "Derinkuyu’nun karanlık dehlizleri sizi bekliyor!\nBu 8 katlı şehir, 85 metre derinliğe uzanıyor ve tarih boyunca saklanma yeri olmuş. Mutfaklar, kiliseler ve hatta at koridorlarıyla bir yeraltı metropolü.\nKaydedin, yorum bırakın ve keşfetmek istediğiniz odaları etiketleyin.",
+  "cta": "Derinkuyu’nun en ilginç odasını tahmin edin, yorumlarda paylaşın!",
+  "hashtags": [
+    "#newgoglobe",
+    "#keşfet",
+    "#bilgi",
+    "#seyahat"
+  ],
+  "summary": "Derinkuyu, 8 kat ve 85 metre derinliğindeki yeraltı şehri, tarih ve gizemi bir arada sunuyor.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Derinkuyu’nun gizli katları",
+      "text": "Şehir, yerin 3. katına kadar uzanıyor.",
+      "image_query": "Derinkuyu aerial view",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "En ilginç oda hangisi?",
+      "text": "Sizce Derinkuyu’da en büyüleyici oda hangisi?",
+      "options": [
+        "Şarap odası",
+        "Kilise"
+      ],
+      "image_query": "Derinkuyu wine cellar"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Akşam Reels’imiz",
+      "text": "Derinkuyu’nun karanlık tünellerinde bir yolculuğa çıkmak için akşamki Reels’i kaçırmayın!",
+      "image_query": "Derinkuyu night lights",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "Slide 4'te kesin sayı içeren ziyaretçi sayısı çıkarıldı, metin rakamsız hâle getirildi.",
+    "Story 1'de \"bir Bizans kalesinin altında\" ifadesi hatalı olduğu için kaldırıldı ve doğru bir açıklama eklendi."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "extreme_places",
+  "plan_source": "havuz",
+  "plan_topic": "Yeraltı şehirleri",
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Nevit Dilmen ( talk )",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_9831_Nevit_Enhancer.jpg"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "132369",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/cellar-vault-tunnel-sheets-basement-258906/"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Eman1366",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Derinkuyu,nosh_abadkashan.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Nevit Dilmen ( talk )",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Derinkuyu_Underground_City_9831_Nevit.jpg"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Habana_Inside",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/girl-model-woman-beauty-adventure-9254216/"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Codas",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Derinkuyu_main_square_02.jpg"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Derinkuyu_Underground_City"
+  ],
+  "final_caption": "Derinkuyu’nun karanlık dehlizleri sizi bekliyor!\nBu 8 katlı şehir, 85 metre derinliğe uzanıyor ve tarih boyunca saklanma yeri olmuş. Mutfaklar, kiliseler ve hatta at koridorlarıyla bir yeraltı metropolü.\nKaydedin, yorum bırakın ve keşfetmek istediğiniz odaları etiketleyin.\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: Pixabay, Codas, Eman1366, Nevit Dilmen ( talk ) (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #keşfet #bilgi #seyahat",
+  "kind": "post",
+  "time": "20:15",
+  "slot": "20:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

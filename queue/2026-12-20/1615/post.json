@@ -1,0 +1,25 @@
+{
+  "kind": "story",
+  "time": "16:15",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "16:15",
+    "type": "etkilesim",
+    "title": "En ilginç oda hangisi?",
+    "text": "Sizce Derinkuyu’da en büyüleyici oda hangisi?",
+    "options": [
+      "Şarap odası",
+      "Kilise"
+    ],
+    "image_query": "Derinkuyu wine cellar"
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "cocoparisienne",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/wine-bottles-wine-rack-363214/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Derinkuyu Yeraltı Şehri"
+}

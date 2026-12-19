@@ -1,0 +1,22 @@
+{
+  "kind": "story",
+  "time": "09:15",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:15",
+    "type": "bilgi",
+    "title": "Derinkuyu’nun gizli katları",
+    "text": "Şehir, yerin 3. katına kadar uzanıyor.",
+    "image_query": "Derinkuyu aerial view",
+    "options": []
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "ahmetyuksek",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/winding-dirt-road-10430189/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Derinkuyu Yeraltı Şehri"
+}
