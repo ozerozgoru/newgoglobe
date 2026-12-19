@@ -1,0 +1,139 @@
+{
+  "topic": "Ölüler Günü",
+  "category": "listicle",
+  "cover_headline": "Meksika’da *Ölüler Günü* Maskeleri",
+  "subtitle": "1‑2 Kasım’da renkli kalaveras ve anma ritüelleri",
+  "cover_image_query": "Day of the Dead Mexico",
+  "slides": [
+    {
+      "title": "Aztek Mitolojisinde Köken",
+      "text": "Aztekler, ölüleri anmak için kutlamalar yaparlardı.",
+      "image_query": "Aztec temple",
+      "source_url": "https://en.wikipedia.org/wiki/Day_of_the_Dead",
+      "scene": "yalnızca Reels: Aztek tapınağı ve eski kabartmalar"
+    },
+    {
+      "title": "1‑2 Kasım’da Kutlama",
+      "text": "Her yıl 1‑2 Kasım’da renkli geçitler dolar sokakları.",
+      "image_query": "Mexico Day of the Dead parade",
+      "source_url": "https://en.wikipedia.org/wiki/Day_of_the_Dead",
+      "scene": "yalnızca Reels: Meksika sokaklarında renkli geçit"
+    },
+    {
+      "title": "Şeker Kafatasları",
+      "text": "Kalaveras, renkli şekerden yapılır ve çiçekle süslenir.",
+      "image_query": "Sugar skull",
+      "source_url": "https://en.wikipedia.org/wiki/Day_of_the_Dead",
+      "scene": "yalnızca Reels: Detaylı şeker kafatası görüntüsü"
+    },
+    {
+      "title": "Aile Ofrendaları",
+      "text": "Fotoğraf ve sevgiyle dolu ofrenda evlerde kurulur.",
+      "image_query": "Day of the Dead altar",
+      "source_url": "https://en.wikipedia.org/wiki/Day_of_the_Dead",
+      "scene": "yalnızca Reels: Renkli altar düzenlemesi"
+    },
+    {
+      "title": "UNESCO’nun Listesi",
+      "text": "UNESCO’nun Somut Olmayan Kültür Mirası Listesi’ne dahil edildi.",
+      "image_query": "UNESCO heritage list",
+      "source_url": "https://en.wikipedia.org/wiki/Day_of_the_Dead",
+      "scene": "yalnızca Reels: UNESCO logosu ve kutlama"
+    }
+  ],
+  "caption": "Meksika’nın en renkli kutlamasını hiç gördünüz mü? Día de los Muertos, ölümden sonraki yaşamı kutlayan bir gelenek. Kalaveras, ofrenda ve sokak geçitleriyle dolu bir görsel şölen. Kaydedin, yorumla ve bu büyülü anı arkadaşlarınızla paylaşın!",
+  "cta": "Siz de bu geleneği deneyimlemek ister misiniz? Yorumlarda söyleyin.",
+  "hashtags": [
+    "#bilgi",
+    "#keşfet",
+    "#dünya",
+    "#ilginçbilgiler"
+  ],
+  "summary": "Día de los Muertos, 1‑2 Kasım’da renkli kalaveras ve aile ofrenda’larıyla yaşamı kutlar.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Renklerin Anlamı",
+      "text": "Kalaveras üzerindeki renkler, ölüm ve yeniden doğuşu simgeler.",
+      "image_query": "Day of the Dead colors",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Siz Hangisini Tercih Edersiniz?",
+      "text": "Kalaveras mı, yoksa ofrenda mı?",
+      "options": [
+        "Kalaveras",
+        "Ofrenda"
+      ],
+      "image_query": "Day of the Dead decoration"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Akşam Reels’imiz",
+      "text": "Bu gece 20:00’da Día de los Muertos’un büyüsünü keşfedin!",
+      "image_query": "Day of the Dead night",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "UNESCO slaytındaki yanlış yıl (2022) kaldırıldı ve doğru liste adı (Somut Olmayan Kültür Mirası Listesi) eklendi."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "listicle",
+  "plan_source": "havuz",
+  "plan_topic": "Şaşırtıcı gelenekler",
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Tomascastelazo",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Alfeniques_of_day_of_the_dead.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Simon Burchell",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Aztec_temple_models_1.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Rose04zr",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:A_Catrina_custome_from_Day_of_the_Dead_parade_in_Mexico_city.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Ehécatl Cabrera",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Ni%C3%B1o_sostiene_dos_calaveras.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Eneas de Troya",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Altardediademuertos.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Palauenc05",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:L%27%C3%89pine_Unesco_plaque.jpg"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Day_of_the_Dead"
+  ],
+  "final_caption": "Meksika’nın en renkli kutlamasını hiç gördünüz mü? Día de los Muertos, ölümden sonraki yaşamı kutlayan bir gelenek. Kalaveras, ofrenda ve sokak geçitleriyle dolu bir görsel şölen. Kaydedin, yorumla ve bu büyülü anı arkadaşlarınızla paylaşın!\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: Ehécatl Cabrera, Eneas de Troya, Palauenc05, Rose04zr, Simon Burchell, Tomascastelazo (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #bilgi #keşfet #dünya #ilginçbilgiler",
+  "kind": "post",
+  "time": "20:15",
+  "slot": "20:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

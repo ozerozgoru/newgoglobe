@@ -1,0 +1,143 @@
+{
+  "topic": "Copenhagen vs Portland",
+  "category": "comparison",
+  "cover_headline": "*Bisiklet* başkenti: Kopenhag vs Portland",
+  "subtitle": "İki şehir, iki sürdürülebilirlik vizyonu",
+  "cover_image_query": "Copenhagen Portland skyline",
+  "slides": [
+    {
+      "title": "Bisiklet kültürü",
+      "text": "Kopenhag, dünyada en yüksek bisiklet kullanım oranına sahip şehirlerden biri; Portland ise ABD’de bisiklet dostu şehirler arasında öne çıkar.",
+      "image_query": "Copenhagen bike lanes",
+      "source_url": "https://en.wikipedia.org/wiki/Bicycle-friendly_cities",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Toplu taşıma sistemi",
+      "text": "Kopenhag’da metro ve otobüs ağı sıkı bir entegrasyonla çalışırken, Portland’da hafif raylı sistem ve geniş otobüs ağı şehir içi ulaşımı destekler.",
+      "image_query": "Portland light rail",
+      "source_url": "https://en.wikipedia.org/wiki/Public_transport_in_Copenhagen",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "İklim hedefleri",
+      "text": "Kopenhag, karbon nötr bir şehir olma hedefiyle yenilenebilir enerjiye yönelirken, Portland da iklim eylem planı kapsamında temiz enerji projelerini hızlandırıyor.",
+      "image_query": "Copenhagen wind turbines",
+      "source_url": "https://en.wikipedia.org/wiki/Climate_change_in_Denmark",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Yeşil alanlar",
+      "text": "Her iki şehir de geniş park ve yeşil alanlarıyla sakinlerine doğa ile iç içe yaşam sunar; Kopenhag’ın Kral Bahçesi ve Portland’ın Forest Parkı örneklerdir.",
+      "image_query": "Portland Forest Park",
+      "source_url": "https://en.wikipedia.org/wiki/Portland,_Oregon",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Yenilenebilir enerji",
+      "text": "Kopenhag, rüzgar enerjisine büyük yatırım yaparken, Portland hidroelektrik ve güneş enerjisi projeleriyle enerji portföyünü çeşitlendiriyor.",
+      "image_query": "Copenhagen wind farm",
+      "source_url": "https://en.wikipedia.org/wiki/Renewable_energy_in_Denmark",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    }
+  ],
+  "caption": "Şehirler arası sürdürülebilir bir yolculuğa hazır mısınız? Kopenhag ve Portland, bisiklet kültüründen yenilenebilir enerjiye kadar farklı yaklaşımlarıyla ilham veriyor. Hangi şehrin vizyonu sizi daha çok etkiledi? Kaydedin, yorum yapın ve bu karşılaştırmayı bir arkadaşınıza gönderin.",
+  "cta": "Siz hangi şehrin sürdürülebilirlik modelini tercih edersiniz? Yorumlara yazın.",
+  "hashtags": [
+    "#keşfet",
+    "#bilgi",
+    "#seyahat",
+    "#science"
+  ],
+  "summary": "Kopenhag ve Portland, yeşil ulaşım ve enerji çözümleriyle geleceğin şehirlerine ışık tutuyor.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Biliyor muydunuz?",
+      "text": "Kopenhag’da bisiklet, günlük ulaşımın doğal bir parçasıdır ve şehir altyapısı bunu destekler.",
+      "image_query": "Copenhagen cyclists",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Tercih sizde!",
+      "text": "Hangisi size daha çekici geliyor?",
+      "options": [
+        "Kopenhag",
+        "Portland"
+      ],
+      "image_query": "Copenhagen vs Portland map"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Bu akşam Reels!",
+      "text": "Kopenhag ve Portland’ın sürdürülebilirlik hikayesini keşfetmek için akşamki Reels’ı kaçırmayın.",
+      "image_query": "Copenhagen Portland sustainability",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "No factual inconsistencies found; content retained as is."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "comparison",
+  "plan_source": "havuz",
+  "plan_topic": "İki şehir",
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Tony Webster from Portland, Oregon",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Rundet%C3%A5rn,_Copenhagen_Window_(23675501251).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Tony Webster from Portland, Oregon, Unit",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Copenhagen_Bike_Lane_(15729474658).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "King of Hearts",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Portland_Head_Light_October_2021.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Thomas Dahlstrøm Nielsen",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Wind_Turbine_at_Copenhagen_(Ship,_2016).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "EncMstr",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Forest_park_wildwood_trail_lazy_bend_P3861.jpeg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "HenSti",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Wind_Surf_leaving_Copenhagen_XII.jpg"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bicycle-friendly_cities",
+    "https://en.wikipedia.org/wiki/Climate_change_in_Denmark",
+    "https://en.wikipedia.org/wiki/Portland,_Oregon",
+    "https://en.wikipedia.org/wiki/Public_transport_in_Copenhagen",
+    "https://en.wikipedia.org/wiki/Renewable_energy_in_Denmark"
+  ],
+  "final_caption": "Şehirler arası sürdürülebilir bir yolculuğa hazır mısınız? Kopenhag ve Portland, bisiklet kültüründen yenilenebilir enerjiye kadar farklı yaklaşımlarıyla ilham veriyor. Hangi şehrin vizyonu sizi daha çok etkiledi? Kaydedin, yorum yapın ve bu karşılaştırmayı bir arkadaşınıza gönderin.\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: EncMstr, HenSti, King of Hearts, Thomas Dahlstrøm Nielsen, Tony Webster from Portland, Oregon, Tony Webster from Portland, Oregon, Unit (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #keşfet #bilgi #seyahat #science",
+  "kind": "post",
+  "time": "12:15",
+  "slot": "12:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

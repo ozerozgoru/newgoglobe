@@ -1,0 +1,25 @@
+{
+  "kind": "story",
+  "time": "16:15",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "16:15",
+    "type": "etkilesim",
+    "title": "Siz Hangisini Tercih Edersiniz?",
+    "text": "Kalaveras mı, yoksa ofrenda mı?",
+    "options": [
+      "Kalaveras",
+      "Ofrenda"
+    ],
+    "image_query": "Day of the Dead decoration"
+  },
+  "credit": {
+    "provider": "Wikimedia Commons",
+    "photographer": "Tomas Castelazo",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mexican_curious_01.jpg"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Ölüler Günü"
+}

@@ -169,5 +169,19 @@
     "category": "science_space",
     "format": "reel",
     "opening": "Jüpiter'in dev kırmızı fırtınasını hiç merak ettiniz mi?"
+  },
+  {
+    "date": "2026-12-19",
+    "topic": "Copenhagen vs Portland",
+    "category": "comparison",
+    "format": "carousel",
+    "opening": "Şehirler arası sürdürülebilir bir yolculuğa hazır mısınız?"
+  },
+  {
+    "date": "2026-12-19",
+    "topic": "Ölüler Günü",
+    "category": "listicle",
+    "format": "reel",
+    "opening": "Meksika’nın en renkli kutlamasını hiç gördünüz mü?"
   }
 ]

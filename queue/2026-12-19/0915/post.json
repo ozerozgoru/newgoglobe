@@ -1,0 +1,22 @@
+{
+  "kind": "story",
+  "time": "09:15",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:15",
+    "type": "bilgi",
+    "title": "Renklerin Anlamı",
+    "text": "Kalaveras üzerindeki renkler, ölüm ve yeniden doğuşu simgeler.",
+    "image_query": "Day of the Dead colors",
+    "options": []
+  },
+  "credit": {
+    "provider": "Wikimedia Commons",
+    "photographer": "Al83tito",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Day_of_the_Dead_(Dia_de_los_Muertos)_procession_in_San_Francisco,_two_people_with_paper_mache_skull_masks,_2009.JPG"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Ölüler Günü"
+}
