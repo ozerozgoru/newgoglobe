@@ -1,0 +1,22 @@
+{
+  "kind": "story",
+  "time": "09:15",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:15",
+    "type": "bilgi",
+    "title": "Bilgi",
+    "text": "Tristan da Cunha, Birleşik Krallık'ın denizaşırı bölgesidir.",
+    "image_query": "Tristan da Cunha flag",
+    "options": []
+  },
+  "credit": {
+    "provider": "Wikimedia Commons",
+    "photographer": "Brian Gratwicke from DC, USA",
+    "license": "CC BY 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:View_on_Tristan_da_Cunha.jpg"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Tristan da Cunha"
+}

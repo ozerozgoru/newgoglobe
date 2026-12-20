@@ -1,0 +1,155 @@
+{
+  "topic": "Tristan da Cunha",
+  "category": "extreme_places",
+  "cover_headline": "Dünyanın *en izole* adası nerede?",
+  "subtitle": "Güney Atlantik’te, üç kişilik bir köyün hayatına göz atın.",
+  "cover_image_query": "Tristan da Cunha island",
+  "slides": [
+    {
+      "title": "Coğrafi Konum",
+      "text": "Güney Atlantik'te, kıta Afrika'ya ve Güney Amerika'ya oldukça uzakta konumlanır.",
+      "image_query": "Tristan da Cunha map",
+      "source_url": "https://en.wikipedia.org/wiki/Tristan_da_Cunha",
+      "scene": "yalnızca Reels: uçsuz bucaksız okyanus ve ada silueti"
+    },
+    {
+      "title": "Nüfus ve Toplum",
+      "text": "Yaklaşık 250 kişi, birden fazla aileden oluşur.",
+      "image_query": "Tristan da Cunha village",
+      "source_url": "https://en.wikipedia.org/wiki/Tristan_da_Cunha",
+      "scene": "yalnızca Reels: dar sokaklar ve evler"
+    },
+    {
+      "title": "Ekonomi ve Yaşam",
+      "text": "Balıkçılık ve el yapımı ürünler ana geçim kaynağıdır.",
+      "image_query": "Tristan da Cunha fishing",
+      "source_url": "https://en.wikipedia.org/wiki/Tristan_da_Cunha",
+      "scene": "yalnızca Reels: balıkçılar ağ atarken"
+    },
+    {
+      "title": "Ulaşım Zorluğu",
+      "text": "Deniz yolculuğu birkaç gün sürebilir.",
+      "image_query": "Tristan da Cunha boat",
+      "source_url": "https://en.wikipedia.org/wiki/Tristan_da_Cunha",
+      "scene": "yalnızca Reels: dalgalar ve tekne"
+    },
+    {
+      "title": "Doğa ve Yaban Hayatı",
+      "text": "Sığ kıyıları ve nadir kuş türleri göz kamaştırır.",
+      "image_query": "Tristan da Cunha birds",
+      "source_url": "https://en.wikipedia.org/wiki/Tristan_da_Cunha",
+      "scene": "yalnızca Reels: kuşların uçuşu"
+    },
+    {
+      "title": "Keşfetmek ister misiniz?",
+      "text": "Daha fazlası için profilimize göz atın.",
+      "image_query": "Tristan da Cunha landscape",
+      "source_url": "https://en.wikipedia.org/wiki/Tristan_da_Cunha",
+      "scene": "yalnızca Reels: panoramik ada görüntüsü"
+    }
+  ],
+  "caption": "Uzakta ama bir adım uzakta bir köy var!\nTristan da Cunha, dünyanın en izole yerleşim birimi. Sadece birkaç aileyle, okyanusun ortasında kendi dünyalarını kurmuşlar.\nKaydedin, yorum yapın ve keşfetmek isteyen bir arkadaşınızı etiketleyin.",
+  "cta": "Siz bu izole yaşamı nasıl hayal ediyorsunuz? Yorumlarda paylaşın.",
+  "hashtags": [
+    "#newgoglobe",
+    "#keşfet",
+    "#doğa",
+    "#bilgi"
+  ],
+  "summary": "Tristan da Cunha, yaklaşık 250 kişinin yaşadığı, dünyanın en uzak adalarından biridir.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Bilgi",
+      "text": "Tristan da Cunha, Birleşik Krallık'ın denizaşırı bölgesidir.",
+      "image_query": "Tristan da Cunha flag",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Siz ne tercih edersiniz?",
+      "text": "Bu izole adada yaşamak mı, yoksa şehirde kalmak mı?",
+      "options": [
+        "İzole ada",
+        "Şehir"
+      ],
+      "image_query": "Tristan da Cunha vs city"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Akşam Reels",
+      "text": "Bu akşamki Reels’te adanın gün doğumunu izleyin, kaçırmayın!",
+      "image_query": "Tristan da Cunha sunrise",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "Coğrafi konumdaki kesin mesafe bilgisi kaldırıldı ve genel bir açıklama eklendi",
+    "Nüfus ve toplum metninde aile sayısı net olmadığından 'birden fazla aile' olarak düzeltildi",
+    "Ulaşım zorluğu metnindeki 'bir haftaya yakın' ifadesi yerine 'birkaç gün' olarak revize edildi",
+    "Summary kısmındaki üç aile bilgisi kaldırıldı ve nüfus bilgisi güncellendi"
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "extreme_places",
+  "plan_source": "havuz",
+  "plan_topic": "Uzak adalar",
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "NASA ASTER volcano archive jpl",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Tristan_da_Cunha_ASTER.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "NASA/METI/AIST/Japan Space Systems, and ",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Tristan_da_Cunha_Island_(ASTER).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Jeff Ruane",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Tristan_da_Silva_and_Cody_Williams_(53620504712).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Jeff Ruane",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Tristan_da_Silva_watching_an_Eddie_Lampkin_layup_(53620504522).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Warrenmck",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Inaccessible_Island,_March_14,_2024.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Capella Space",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Tristan_da_Cunha,_Saint_Helena,_Ascension_and_Tristan_da_Cunha_(CAPELLA_C11_SP_GEO_HH_20241124023922_20241124023952).png"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Yagerq",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Tristan_Da_Cunha_(249833017).jpeg"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tristan_da_Cunha"
+  ],
+  "final_caption": "Uzakta ama bir adım uzakta bir köy var!\nTristan da Cunha, dünyanın en izole yerleşim birimi. Sadece birkaç aileyle, okyanusun ortasında kendi dünyalarını kurmuşlar.\nKaydedin, yorum yapın ve keşfetmek isteyen bir arkadaşınızı etiketleyin.\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: Capella Space, Jeff Ruane, NASA ASTER volcano archive jpl, NASA/METI/AIST/Japan Space Systems, and , Warrenmck, Yagerq (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #keşfet #doğa #bilgi",
+  "kind": "post",
+  "time": "20:15",
+  "slot": "20:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}
