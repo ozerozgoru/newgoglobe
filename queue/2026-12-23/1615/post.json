@@ -1,0 +1,25 @@
+{
+  "kind": "story",
+  "time": "16:15",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "16:15",
+    "type": "etkilesim",
+    "title": "Tahmin edin",
+    "text": "K2-18b'nin yüzeyi nasıl olabilir?",
+    "options": [
+      "Kayalık",
+      "Okyanusal"
+    ],
+    "image_query": "exoplanet surface"
+  },
+  "credit": {
+    "provider": "NASA",
+    "photographer": "JPL",
+    "license": "Public domain",
+    "url": "https://images.nasa.gov/details/PIA23690"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "K2-18b'de Su Buharı Keşfi"
+}

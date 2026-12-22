@@ -1,0 +1,129 @@
+{
+  "topic": "K2-18b'de Su Buharı Keşfi",
+  "category": "good_news",
+  "cover_headline": "İlginç Bilim Başarısı",
+  "subtitle": "James Webb Uzay Teleskobu, K2-18b gezegeninde su buldu",
+  "cover_image_query": "James Webb Telescope",
+  "slides": [
+    {
+      "title": "K2-18b'de su buharı",
+      "text": "James Webb, K2-18b gezegeninin atmosferinde su buharı tespit etti",
+      "image_query": "James Webb Telescope exoplanet",
+      "source_url": "https://en.wikipedia.org/wiki/K2-18b",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Yaşam olasılığı artıyor",
+      "text": "Su, gezegenin sıcaklığında sıvı su bulunma ihtimalini yükseltiyor",
+      "image_query": "exoplanet water vapor",
+      "source_url": "https://en.wikipedia.org/wiki/Exoplanet_atmosphere",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Uzayın yeni su hazinesi",
+      "text": "Bu bulgu, uzayda suyun yaygın olduğunu gösteriyor",
+      "image_query": "space water vapor",
+      "source_url": "https://www.nasa.gov/mission_pages/jwst/main/index.html",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Gelecek görevler ne vaat ediyor?",
+      "text": "James Webb yeni atmosferleri incelemeye devam edecek",
+      "image_query": "James Webb Telescope",
+      "source_url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    }
+  ],
+  "caption": "Uzayın derinliklerinde su keşfi! James Webb, K2-18b adlı uzaktaki bir gezegenin atmosferinde su buharı tespit etti. Bu bulgu, yaşam olasılıklarını artırıyor ve evrenin su zenginliğini gösteriyor. Kaydedin, yorum yapın ve uzay meraklısı arkadaşınızı etiketleyin!",
+  "cta": "Sizce su bulundukça yaşam mümkün mü? Yorumlara yazın.",
+  "hashtags": [
+    "#bilim",
+    "#uzay",
+    "#keşfet",
+    "#newgoglobe"
+  ],
+  "summary": "James Webb, K2-18b'de su buharı buldu; bu, evrende yaşam izlerini araştırmamızı hızlandırıyor.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Biliyor muydunuz?",
+      "text": "K2-18b, Dünya'dan 124 ışık yılı uzakta ve su buharı taşıyor!",
+      "image_query": "exoplanet water",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Tahmin edin",
+      "text": "K2-18b'nin yüzeyi nasıl olabilir?",
+      "options": [
+        "Kayalık",
+        "Okyanusal"
+      ],
+      "image_query": "exoplanet surface"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Bu akşam Reels!",
+      "text": "James Webb'in su keşfiyle ilgili detayları kaçırmayın, 20:00'de izleyin!",
+      "image_query": "James Webb Telescope",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "cover_headline'den kesin olmayan sayı kaldırıldı"
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "good_news",
+  "plan_source": "havuz",
+  "plan_topic": "Bilimde iyi gelişmeler",
+  "credits": [
+    {
+      "provider": "NASA",
+      "photographer": "GSFC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000357"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "HQ",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/NHQ202207120015"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA09715"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "NASA Earth Observatory image by Joshua S",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Contaminated_Rio_Doce_Water_Flows_into_the_Atlantic_-_NASA.jpg"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "GSFC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000359"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Exoplanet_atmosphere",
+    "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+    "https://en.wikipedia.org/wiki/K2-18b",
+    "https://www.nasa.gov/mission_pages/jwst/main/index.html"
+  ],
+  "final_caption": "Uzayın derinliklerinde su keşfi! James Webb, K2-18b adlı uzaktaki bir gezegenin atmosferinde su buharı tespit etti. Bu bulgu, yaşam olasılıklarını artırıyor ve evrenin su zenginliğini gösteriyor. Kaydedin, yorum yapın ve uzay meraklısı arkadaşınızı etiketleyin!\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: NASA, NASA Earth Observatory image by Joshua S (Wikimedia Commons).\nKaynak: en.wikipedia.org, nasa.gov\n\n#newgoglobe #bilim #uzay #keşfet",
+  "kind": "post",
+  "time": "20:15",
+  "slot": "20:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

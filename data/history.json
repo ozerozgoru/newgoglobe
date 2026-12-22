@@ -218,5 +218,19 @@
     "category": "science_space",
     "format": "reel",
     "opening": "Gökyüzünün en şapkalı galaksisini hiç gördünüz mü?"
+  },
+  {
+    "date": "2026-12-23",
+    "topic": "James Webb Uzay Teleskobu",
+    "category": "science_space",
+    "format": "carousel",
+    "opening": "İnfrared evrenin kapılarını aralayan JWST'yi keşfedin!"
+  },
+  {
+    "date": "2026-12-23",
+    "topic": "K2-18b'de Su Buharı Keşfi",
+    "category": "good_news",
+    "format": "reel",
+    "opening": "Uzayın derinliklerinde su keşfi!"
   }
 ]

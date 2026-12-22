@@ -1,0 +1,22 @@
+{
+  "kind": "story",
+  "time": "09:15",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:15",
+    "type": "bilgi",
+    "title": "Biliyor muydunuz?",
+    "text": "K2-18b, Dünya'dan 124 ışık yılı uzakta ve su buharı taşıyor!",
+    "image_query": "exoplanet water",
+    "options": []
+  },
+  "credit": {
+    "provider": "NASA",
+    "photographer": "JPL",
+    "license": "Public domain",
+    "url": "https://images.nasa.gov/details/PIA18839"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "K2-18b'de Su Buharı Keşfi"
+}

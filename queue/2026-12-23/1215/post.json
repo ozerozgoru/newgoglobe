@@ -1,0 +1,130 @@
+{
+  "topic": "James Webb Uzay Teleskobu",
+  "category": "science_space",
+  "cover_headline": "*James Webb* uzay teleskobunun sırları",
+  "subtitle": "İnfrared gökyüzünü keşfeden dev uzay gözlemcisi",
+  "cover_image_query": "James Webb Space Telescope",
+  "slides": [
+    {
+      "title": "Görev ve Hedefler",
+      "text": "JWST, kızılötesi ışığı inceleyerek evrenin ilk galaksilerini, yıldız oluşumunu ve dış dünyaların atmosferlerini araştırıyor.",
+      "image_query": "James Webb Space Telescope",
+      "source_url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Başarıyla Fırlatıldı",
+      "text": "25 Aralık 2021'de Fransa Guyanası'ndaki Kourou uzay üssünden başarıyla fırlatıldı ve uzayda sorunsuz bir yolculuk yaptı.",
+      "image_query": "Ariane 5 launch",
+      "source_url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope#Launch",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Dev Ayna ve Boyut",
+      "text": "6.5 metre çapındaki birincil aynası 18 altıgen segmentten oluşur; bu, Hubble'dan çok daha büyük bir ışık toplama gücüne sahiptir.",
+      "image_query": "James Webb mirror",
+      "source_url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope#Design",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "İlk Görüntüler ve Keşifler",
+      "text": "Ocak 2022'de yayımlanan ilk fotoğraflar, derin uzaydaki galaksileri ve Jüpiter benzeri bir gezegenin atmosferini gösterdi.",
+      "image_query": "James Webb first images",
+      "source_url": "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope#First_images",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    }
+  ],
+  "caption": "İnfrared evrenin kapılarını aralayan JWST'yi keşfedin! Bu dev teleskop, evrenin en eski ışıklarını yakalıyor ve dış gezegenlerdeki kimyasal izleri inceliyor. İlk görüntüleri, gökyüzünün daha önce görülmemiş detaylarını gözler önüne serdi. Kaydedin, yorum yapın ve uzayın meraklısı arkadaşınızı etiketleyin.",
+  "cta": "Siz hangi JWST görüntüsünü en etkileyici buluyorsunuz? Yorumlarda paylaşın.",
+  "hashtags": [
+    "#bilim",
+    "#uzay",
+    "#keşfet",
+    "#newgoglobe"
+  ],
+  "summary": "James Webb, kızılötesi gözlem gücüyle evrenin sırlarını ortaya çıkarıyor.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Biliyor muydunuz?",
+      "text": "JWST, Dünya'dan yaklaşık 1.5 milyon km uzakta L2 noktasında konumlanıyor.",
+      "image_query": "James Webb Space Telescope L2 point",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Favori Görüntünüz?",
+      "text": "İlk JWST fotoğrafları arasında en çok hangisini beğendiniz?",
+      "options": [
+        "Derin Evren",
+        "Jüpiter Atmosferi"
+      ],
+      "image_query": "James Webb first images"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Bu akşam Reels!",
+      "text": "JWST'nin büyüleyici keşiflerini anlatan yeni Reels'imizle uzaya yolculuk yapmaya hazır olun.",
+      "image_query": "James Webb Space Telescope",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "Slide 3'te \"üç kat daha büyük bir ışık toplama gücü\" ifadesi yanlış olduğu için kaldırıldı ve \"Hubble'dan çok daha büyük bir ışık toplama gücüne sahiptir\" olarak değiştirildi.",
+    "Story 1'de konum açıklaması \"Güneş'ten\" yerine \"Dünya'dan\" olarak düzeltildi."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "science_space",
+  "plan_source": "havuz",
+  "plan_topic": "Uzay görevleri",
+  "credits": [
+    {
+      "provider": "NASA",
+      "photographer": "GSFC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/by-the-dozen-nasas-james-webb-space-telescope-mirrors_23938941370_o"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "GSFC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/by-the-dozen-nasas-james-webb-space-telescope-mirrors_23607727573_o"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "HQ",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/NHQ202112250011"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "GSFC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/GSFC_20161102_2016-21507_012"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "HQ",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/NHQ202207120037"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope",
+    "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope#Design",
+    "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope#First_images",
+    "https://en.wikipedia.org/wiki/James_Webb_Space_Telescope#Launch"
+  ],
+  "final_caption": "İnfrared evrenin kapılarını aralayan JWST'yi keşfedin! Bu dev teleskop, evrenin en eski ışıklarını yakalıyor ve dış gezegenlerdeki kimyasal izleri inceliyor. İlk görüntüleri, gökyüzünün daha önce görülmemiş detaylarını gözler önüne serdi. Kaydedin, yorum yapın ve uzayın meraklısı arkadaşınızı etiketleyin.\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: NASA.\nKaynak: en.wikipedia.org\n\n#newgoglobe #bilim #uzay #keşfet",
+  "kind": "post",
+  "time": "12:15",
+  "slot": "12:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}
