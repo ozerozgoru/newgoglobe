@@ -1,0 +1,22 @@
+{
+  "kind": "story",
+  "time": "09:15",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:15",
+    "type": "bilgi",
+    "title": "Biliyor muydunuz?",
+    "text": "Sombrero Galaksisi, adını şapka şeklindeki toz halkasından alır.",
+    "image_query": "Sombrero Galaxy dust",
+    "options": []
+  },
+  "credit": {
+    "provider": "NASA",
+    "photographer": "JPL",
+    "license": "Public domain",
+    "url": "https://images.nasa.gov/details/PIA07899"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Sombrero Galaksi"
+}

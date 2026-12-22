@@ -1,0 +1,127 @@
+{
+  "topic": "Sombrero Galaksi",
+  "category": "science_space",
+  "cover_headline": "*Sombrero* Galaksisi Keşfi",
+  "subtitle": "Karmaşık toz halkaları ve devasa çekirdeğiyle",
+  "cover_image_query": "Sombrero Galaxy",
+  "slides": [
+    {
+      "title": "Toz Halkasının Sırrı",
+      "text": "Koyu toz bandı, galaksinin merkezinden gelen ışığı süzüyor.",
+      "image_query": "Sombrero Galaxy dust lane",
+      "source_url": "https://en.wikipedia.org/wiki/Sombrero_Galaxy",
+      "scene": "yalnızca Reels: toz halkasını gösteren geniş açı"
+    },
+    {
+      "title": "Dev Çekirdek",
+      "text": "Süper kütleli kara delik, ışığın bile kaçamadığı bir bölge.",
+      "image_query": "Sombrero Galaxy core",
+      "source_url": "https://en.wikipedia.org/wiki/Sombrero_Galaxy",
+      "scene": "yalnızca Reels: çekirdeğin parlak merkez görüntüsü"
+    },
+    {
+      "title": "Yıldızların Dağılımı",
+      "text": "Parlak yıldızlar halkadan dışarı, galaksinin diskinde yoğunlaşır.",
+      "image_query": "Sombrero Galaxy stars",
+      "source_url": "https://en.wikipedia.org/wiki/Sombrero_Galaxy",
+      "scene": "yalnızca Reels: yıldız dolu disk animasyonu"
+    },
+    {
+      "title": "Siz de Keşfetmek İster misiniz?",
+      "text": "Sombrero Galaksisi hakkında daha fazla bilgi almak için kaydedin!",
+      "image_query": "Sombrero Galaxy illustration",
+      "source_url": "https://en.wikipedia.org/wiki/Sombrero_Galaxy",
+      "scene": "yalnızca Reels: CTA animasyonu"
+    }
+  ],
+  "caption": "Gökyüzünün en şapkalı galaksisini hiç gördünüz mü?\nSombrero Galaksisi, devasa toz halkası ve parlak çekirdeğiyle dikkat çeker. Bu galaksinin yapısı, evrendeki çeşitliliğe ışık tutar.\nKaydedin, yorum yapın ve arkadaşlarınızı etiketleyin!",
+  "cta": "Sombrero Galaksisini keşfetmek ister misiniz? Yorumlarda bize söyleyin.",
+  "hashtags": [
+    "#newgoglobe",
+    "#bilim",
+    "#uzay",
+    "#keşfet"
+  ],
+  "summary": "Sombrero Galaksisi, toz halkası ve dev kara deliğiyle evrenin gizemli yapısını gözler önüne seriyor.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Biliyor muydunuz?",
+      "text": "Sombrero Galaksisi, adını şapka şeklindeki toz halkasından alır.",
+      "image_query": "Sombrero Galaxy dust",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Tahmin?",
+      "text": "Galaksinin merkezindeki kara delik neye daha çok benzer?",
+      "options": [
+        "Daha büyük",
+        "Daha yoğun"
+      ],
+      "image_query": "Sombrero Galaxy black hole"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Bu akşam Reels!",
+      "text": "Sombrero Galaksisinin gizemli yapısını keşfetmek için akşamki Reels'imize göz atın.",
+      "image_query": "Sombrero Galaxy animation",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "Slide 1'deki 'Mavi‑beyaz halka' ifadesi, Sombrero Galaksisi'ndeki toz bandının görünümüyle uyumsuz olduğundan 'Koyu toz bandı' olarak düzeltildi.",
+    "Slide 2'deki 'Karanlık süper kütleli kara delik' ifadesi gereksiz sıfat içerdiği için 'Süper kütleli kara delik' olarak sadeleştirildi."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "science_space",
+  "plan_source": "havuz",
+  "plan_topic": "Yıldızlar ve galaksiler",
+  "credits": [
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA15426"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "MSFC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/0700064"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "MSFC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/0700065"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA15427"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "GSFC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000794"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sombrero_Galaxy"
+  ],
+  "final_caption": "Gökyüzünün en şapkalı galaksisini hiç gördünüz mü?\nSombrero Galaksisi, devasa toz halkası ve parlak çekirdeğiyle dikkat çeker. Bu galaksinin yapısı, evrendeki çeşitliliğe ışık tutar.\nKaydedin, yorum yapın ve arkadaşlarınızı etiketleyin!\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: NASA.\nKaynak: en.wikipedia.org\n\n#newgoglobe #bilim #uzay #keşfet",
+  "kind": "post",
+  "time": "20:15",
+  "slot": "20:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

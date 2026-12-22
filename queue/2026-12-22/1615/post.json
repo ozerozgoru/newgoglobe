@@ -1,0 +1,25 @@
+{
+  "kind": "story",
+  "time": "16:15",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "16:15",
+    "type": "etkilesim",
+    "title": "Tahmin?",
+    "text": "Galaksinin merkezindeki kara delik neye daha çok benzer?",
+    "options": [
+      "Daha büyük",
+      "Daha yoğun"
+    ],
+    "image_query": "Sombrero Galaxy black hole"
+  },
+  "credit": {
+    "provider": "NASA",
+    "photographer": "JPL",
+    "license": "Public domain",
+    "url": "https://images.nasa.gov/details/PIA15226"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Sombrero Galaksi"
+}

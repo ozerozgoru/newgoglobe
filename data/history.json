@@ -204,5 +204,19 @@
     "category": "extreme_places",
     "format": "reel",
     "opening": "Uzakta ama bir adım uzakta bir köy var!"
+  },
+  {
+    "date": "2026-12-22",
+    "topic": "Kakapo'nun geri dönüşü",
+    "category": "good_news",
+    "format": "carousel",
+    "opening": "Uçamayan bir papağanın gökyüzüne dönüşüne tanık olun!"
+  },
+  {
+    "date": "2026-12-22",
+    "topic": "Sombrero Galaksi",
+    "category": "science_space",
+    "format": "reel",
+    "opening": "Gökyüzünün en şapkalı galaksisini hiç gördünüz mü?"
   }
 ]

@@ -1,0 +1,154 @@
+{
+  "topic": "Kakapo'nun geri dönüşü",
+  "category": "good_news",
+  "cover_headline": "Kakapo'nun *geri dönüşü*: Yeni Nesil Uçuşa Hazır",
+  "subtitle": "Yeni nesil koruma çabalarıyla uçamayan papağan yeniden gökyüzüne çıkıyor",
+  "cover_image_query": "Kakapo New Zealand",
+  "slides": [
+    {
+      "title": "Kakapo Nedir?",
+      "text": "Kakapo, Yeni Zelanda'ya özgü, uçamayan ve gece aktif bir papağandır.",
+      "image_query": "Kakapo bird",
+      "source_url": "https://en.wikipedia.org/wiki/Kakapo",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Neden Neredeyse Yok Sayıldı?",
+      "text": "Avlanma, habitat kaybı ve avcılık, türü neredeyse yok etti.",
+      "image_query": "Kakapo forest",
+      "source_url": "https://en.wikipedia.org/wiki/Kakapo",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Koruma Çabaları",
+      "text": "Yeni Zelanda hükümeti ve koruma kuruluşları, adada izole alanlarda yumurta toplama ve yapay döllenme programları yürütüyor.",
+      "image_query": "Kakapo conservation",
+      "source_url": "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kakapo/",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Yeniden Doğuş Başlangıcı",
+      "text": "İlk başarılı yapay döllenme denemeleri ve civciv doğumu, yeni nesil programların başlangıcını işaret etti.",
+      "image_query": "Kakapo eggs",
+      "source_url": "https://en.wikipedia.org/wiki/Kakapo",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Kakapo'nun Günümüzdeki Durumu",
+      "text": "Bugün bireyler, koruma alanlarında serbestçe dolaşarak nesli sürdürmeye çalışıyor.",
+      "image_query": "Kakapo free",
+      "source_url": "https://en.wikipedia.org/wiki/Kakapo",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Gelecek ve Umut",
+      "text": "Koruma çabaları devam ederken, bilim insanları kakaponun doğal ortama tam dönüşünü hedefliyor.",
+      "image_query": "Kakapo future",
+      "source_url": "https://en.wikipedia.org/wiki/Kakapo",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    }
+  ],
+  "caption": "Uçamayan bir papağanın gökyüzüne dönüşüne tanık olun! Kakapo, nesli tükenmek üzereyken, kapsamlı koruma programları sayesinde yeniden doğdu. Bu eşsiz çabanın detaylarını keşfedin. Kaydedin ve yorumda düşüncelerinizi paylaşın.",
+  "cta": "Kakapo'nun geleceği hakkında ne düşünüyorsunuz? Yorumlarda paylaşın.",
+  "hashtags": [
+    "#bilgi",
+    "#doğa",
+    "#bilim",
+    "#keşfet"
+  ],
+  "summary": "Kakapo, insan çabalarıyla neredeyse yok olma sınırından döndü; nesli sürdürmek için umut dolu bir yolculuk sürüyor.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Kakapo'nun Sesini Biliyor musunuz?",
+      "text": "Kakapo, gece sesli bir şarkı söyleyerek eşlerini çeker; bu ses sadece geceleri duyulur.",
+      "image_query": "Kakapo night call",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Kakapo'yu Nerede Görmek İstersiniz?",
+      "text": "Bu nadir kuşu doğal ortamında mı yoksa koruma merkezinde mi görmek istersiniz?",
+      "options": [
+        "Doğal ortam",
+        "Koruma merkezi"
+      ],
+      "image_query": "Kakapo habitat"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Akşam Reels'imizde Buluşalım!",
+      "text": "Kakapo'nun büyüleyici dönüş hikayesini akşamki Reels videomuzda izleyin.",
+      "image_query": "Kakapo video",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "Slide 4'te tarih ve sayı kaldırıldı, sadece ilk başarılı yapay döllenme ve doğum vurgulandı",
+    "Slide 5'te kesin sayı ifadesi çıkarıldı, nüfus tanımı genel hâle getirildi"
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "good_news",
+  "plan_source": "havuz",
+  "plan_topic": "Geri dönen türler",
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Department of Conservation",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kakapo_Sirocco_1.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Kimberley Collins",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:K%C4%81k%C4%81p%C5%8D_head.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Geoff McKay from Palmerston North, New Z",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:NZ_Native_Rimu_-_Manawatu_Gorge_Track_(51246878972).jpg"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Kanenori",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/green-sea-turtle-green-turtle-8199770/"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Joseph Wolf",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:PZSL1852PlateAves46.png"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "StudioFriluma",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/cow-pasture-nature-meadow-trees-10441555/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "geralt",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/earth-globe-hand-balance-finger-10233281/"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kakapo",
+    "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kakapo/"
+  ],
+  "final_caption": "Uçamayan bir papağanın gökyüzüne dönüşüne tanık olun! Kakapo, nesli tükenmek üzereyken, kapsamlı koruma programları sayesinde yeniden doğdu. Bu eşsiz çabanın detaylarını keşfedin. Kaydedin ve yorumda düşüncelerinizi paylaşın.\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: Pixabay, Department of Conservation, Geoff McKay from Palmerston North, New Z, Joseph Wolf, Kimberley Collins (Wikimedia Commons).\nKaynak: doc.govt.nz, en.wikipedia.org\n\n#newgoglobe #bilgi #doğa #bilim #keşfet",
+  "kind": "post",
+  "time": "12:15",
+  "slot": "12:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}
