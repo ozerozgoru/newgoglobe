@@ -1,0 +1,153 @@
+{
+  "topic": "Masdar City – Songdo Sürdürülebilir Şehir Karşılaştırması",
+  "category": "comparison",
+  "cover_headline": "*Masdar* vs *Songdo*: Sürdürülebilir Şehirler",
+  "subtitle": "İki farklı kıtada yeşil şehir vizyonu nasıl şekilleniyor?",
+  "cover_image_query": "Masdar City UAE",
+  "slides": [
+    {
+      "title": "Enerji Kaynağı",
+      "text": "Masdar, büyük ölçüde güneş enerjisiyle çalışırken Songdo, çeşitli yenilenebilir kaynakları birleştiriyor.",
+      "image_query": "Masdar City solar",
+      "source_url": "https://en.wikipedia.org/wiki/Masdar_City",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Ulaşım",
+      "text": "Masdar’da otonom elektrikli araçlar ve bisiklet yolları öne çıkıyor; Songdo’da ise geniş toplu taşıma ağı ve yürünebilir sokaklar bulunuyor.",
+      "image_query": "Songdo autonomous vehicles",
+      "source_url": "https://en.wikipedia.org/wiki/Songdo",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Su Yönetimi",
+      "text": "Masdar, suyu geri dönüştürerek tüketimini azaltırken Songdo, yağmur suyunu toplama ve yeniden kullanım sistemleriyle su ayak izini küçültüyor.",
+      "image_query": "Masdar City water recycling",
+      "source_url": "https://en.wikipedia.org/wiki/Masdar_City",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Bina Tasarımı",
+      "text": "Masdar’da pasif tasarım ve yüksek yalıtım ön planda; Songdo’da ise akıllı sensörler ve enerji verimliliği odaklı modern mimari hakim.",
+      "image_query": "Songdo smart buildings",
+      "source_url": "https://en.wikipedia.org/wiki/Songdo",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Toplumsal Yaşam",
+      "text": "Masdar, sürdürülebilir yaşam atölyeleri ve topluluk bahçeleriyle katılımı teşvik eder; Songdo, kültürel etkinlikler ve dijital altyapıyla sosyal etkileşimi artırır.",
+      "image_query": "Masdar City community garden",
+      "source_url": "https://en.wikipedia.org/wiki/Masdar_City",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Gelecek Vizyonu",
+      "text": "Masdar, karbon nötr bir şehir hedeflerken Songdo, küresel akıllı şehir ağının bir parçası olmayı amaçlar.",
+      "image_query": "Songdo future city",
+      "source_url": "https://en.wikipedia.org/wiki/Songdo",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    }
+  ],
+  "caption": "Sürdürülebilir şehirlerin iki farklı yaklaşımini keşfetmeye hazır mısınız? Masdar ve Songdo, enerji, ulaşım ve toplumsal yaşamda nasıl farklılaşıyor? Hangi model size daha ilham veriyor, kaydedin ve yorumla!",
+  "cta": "Siz hangi şehri daha yenilikçi buluyorsunuz? Yorumlara yazın.",
+  "hashtags": [
+    "#keşfet",
+    "#bilgi",
+    "#seyahat",
+    "#bilim"
+  ],
+  "summary": "Masdar ve Songdo, sürdürülebilir şehircilikte farklı ama etkili yollar sunuyor.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Biliyor muydunuz?",
+      "text": "Masdar City, büyük ölçekli bir güneş enerjili kampüse ev sahipliği yapıyor.",
+      "image_query": "Masdar City solar",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Hangisi daha ilham verici?",
+      "text": "Masdar mı yoksa Songdo mu?",
+      "options": [
+        "Masdar",
+        "Songdo"
+      ],
+      "image_query": "Sustainable city"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Akşam Reels'i kaçırmayın!",
+      "text": "Bu akşamki Reels’te iki şehirdeki akıllı sokakları ve yenilikçi tasarımları keşfedin.",
+      "image_query": "Smart city street",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "Story 1'de 'dünyanın en büyük' ifadesi doğrulanamadığı için kaldırıldı."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "comparison",
+  "plan_source": "havuz",
+  "plan_topic": "İki mimari yaklaşım",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "GizmoPhotography",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/buildings-road-dubai-uae-city-7414472/"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "TVP SOLAR SA",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:MT-Power_Masdar_City.jpg"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "crinca",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/incheon-songdo-building-i-phone6-2197528/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "StockSnap",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/bokeh-lights-wet-gutter-2592859/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "crinca",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/songdo-cents-loaded-cloud-i-phone6-2197525/"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Renek78",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Masdar_City_in_March_2022_01.jpg"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "daggguitarra",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/outdoors-nature-people-tree-adult-3020415/"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Masdar_City",
+    "https://en.wikipedia.org/wiki/Songdo"
+  ],
+  "final_caption": "Sürdürülebilir şehirlerin iki farklı yaklaşımini keşfetmeye hazır mısınız? Masdar ve Songdo, enerji, ulaşım ve toplumsal yaşamda nasıl farklılaşıyor? Hangi model size daha ilham veriyor, kaydedin ve yorumla!\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: Pixabay, Renek78, TVP SOLAR SA (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #keşfet #bilgi #seyahat #bilim",
+  "kind": "post",
+  "time": "12:15",
+  "slot": "12:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

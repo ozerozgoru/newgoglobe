@@ -1,0 +1,22 @@
+{
+  "kind": "story",
+  "time": "09:15",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:15",
+    "type": "bilgi",
+    "title": "Biliyor muydunuz?",
+    "text": "İstanbul'un ilk elektrikli tramvayı erken 20. yüzyılda hizmete girmiş, şehir turizminin simgelerinden biri olmuş.",
+    "image_query": "Istanbul historic tram",
+    "options": []
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "Anestiev",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/tram-taksim-square-city-taksim-3420869/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "İstanbul Tramvayı vs Metro"
+}

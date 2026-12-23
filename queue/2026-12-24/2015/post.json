@@ -1,0 +1,129 @@
+{
+  "topic": "İstanbul Tramvayı vs Metro",
+  "category": "comparison",
+  "cover_headline": "*Eski* Tramvay vs *Yeni* Metro: İstanbul’da Yolculuk",
+  "subtitle": "Şehrin nostaljik sokaklarıyla modern hatları nasıl karşılaştırıyor?",
+  "cover_image_query": "Istanbul historic tram",
+  "slides": [
+    {
+      "title": "Tarihi Tramvayın İzleri",
+      "text": "Yüzyıllar öncesinden gelen tramvay, nostaljik bir yolculuk sunuyor.",
+      "image_query": "Istanbul vintage tram",
+      "source_url": "https://en.wikipedia.org/wiki/Tram_in_Istanbul",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Modern Metronun Hızı",
+      "text": "Günümüzün hızlı metro hatları, şehri dakikalar içinde birleştiriyor.",
+      "image_query": "Istanbul metro train",
+      "source_url": "https://en.wikipedia.org/wiki/Istanbul_Metro",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Enerji ve Çevre",
+      "text": "Enerji verimliliği açısından metro, genellikle daha avantajlı.",
+      "image_query": "Istanbul metro energy efficiency",
+      "source_url": "https://en.wikipedia.org/wiki/Metro_rail",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Siz Hangisini Tercih Edersiniz?",
+      "text": "Yorumlarda eski romantizmi mi, yoksa yeni hızı mı seçersiniz?",
+      "image_query": "Istanbul tram vs metro comparison",
+      "source_url": "https://en.wikipedia.org/wiki/Transportation_in_Istanbul",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    }
+  ],
+  "caption": "İstanbul’da bir yanda nostalji, diğer yanda hız var. 🚋🚇 Eski tramvayın sessiz rüzgarını ve metroyun çarpıcı temposunu keşfedin. Hangi yolculuk size daha çekici? Kaydedin, yorum bırakın ve bir arkadaşınızı etiketleyin!",
+  "cta": "Siz hangisini tercih edersiniz? Yorumlara yazın.",
+  "hashtags": [
+    "#keşfet",
+    "#bilgi",
+    "#seyahat",
+    "#science"
+  ],
+  "summary": "İstanbul'un tarih kokan tramvayı ile modern metrosunu karşılaştırdık; tercih sizin!",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Biliyor muydunuz?",
+      "text": "İstanbul'un ilk elektrikli tramvayı erken 20. yüzyılda hizmete girmiş, şehir turizminin simgelerinden biri olmuş.",
+      "image_query": "Istanbul historic tram",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Tercih Sizin",
+      "text": "Şehir içinde seyahat ederken hangisini tercih edersiniz?",
+      "options": [
+        "Tramvay",
+        "Metro"
+      ],
+      "image_query": "Istanbul tram vs metro"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Akşam Reels'imiz",
+      "text": "Gece ışıkları altında tramvay ve metroyun büyüleyici görüntülerini kaçırmayın!",
+      "image_query": "Istanbul night metro",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "Story 1'deki kesin tarih (1910'larda) kaldırıldı ve tarih belirtmeden yeniden yazıldı."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "comparison",
+  "plan_source": "havuz",
+  "plan_topic": "Eski ve yeni",
+  "credits": [
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA02665"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "calflier001",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:VINTAGE_TRAM_AT_TAKSIM_SQUARE_ISTANBUL_TURKEY_JUL_2011_(6018761587).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "MacBookator",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Istanbul_M3-M9_Metro_Train_Route_Schema.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Jelican9",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Interior_of_the_M7_Metro_of_Istanbul.jpg"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "BilgenMPhotography",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/taksim-istanbul-tram-istiklal-7507498/"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Istanbul_Metro",
+    "https://en.wikipedia.org/wiki/Metro_rail",
+    "https://en.wikipedia.org/wiki/Tram_in_Istanbul",
+    "https://en.wikipedia.org/wiki/Transportation_in_Istanbul"
+  ],
+  "final_caption": "İstanbul’da bir yanda nostalji, diğer yanda hız var. 🚋🚇 Eski tramvayın sessiz rüzgarını ve metroyun çarpıcı temposunu keşfedin. Hangi yolculuk size daha çekici? Kaydedin, yorum bırakın ve bir arkadaşınızı etiketleyin!\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: NASA, Pixabay, Jelican9, MacBookator, calflier001 (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #keşfet #bilgi #seyahat #science",
+  "kind": "post",
+  "time": "20:15",
+  "slot": "20:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

@@ -232,5 +232,19 @@
     "category": "good_news",
     "format": "reel",
     "opening": "Uzayın derinliklerinde su keşfi!"
+  },
+  {
+    "date": "2026-12-24",
+    "topic": "Masdar City – Songdo Sürdürülebilir Şehir Karşılaştırması",
+    "category": "comparison",
+    "format": "carousel",
+    "opening": "Sürdürülebilir şehirlerin iki farklı yaklaşımini keşfetmeye hazır mısınız?"
+  },
+  {
+    "date": "2026-12-24",
+    "topic": "İstanbul Tramvayı vs Metro",
+    "category": "comparison",
+    "format": "reel",
+    "opening": "İstanbul’da bir yanda nostalji, diğer yanda hız var."
   }
 ]
