@@ -1,0 +1,144 @@
+{
+  "topic": "Þorrablót",
+  "category": "listicle",
+  "cover_headline": "*6* şaşırtıcı *Þorrablót* gelenekleri",
+  "subtitle": "İzlanda’nın kış şenliği ve geleneksel lezzetleri",
+  "cover_image_query": "Thorrablot Iceland",
+  "slides": [
+    {
+      "title": "Yüzyıllık Kış Şenliği",
+      "text": "Þorrablót, kışın ortasında kutlanan geleneksel bir İskandinav festivali.",
+      "image_query": "Northern lights Iceland festival",
+      "source_url": "https://en.wikipedia.org/wiki/Þorrablót",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Eski Kahraman Yemekleri",
+      "text": "Festivale katılanlar, Svið (koyun kafası) ve Hákarl (fermente köpek balığı) gibi geleneksel yemekleri tadar.",
+      "image_query": "Icelandic traditional food",
+      "source_url": "https://en.wikipedia.org/wiki/Þorrablót",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Bira ve Şarap Ritüeli",
+      "text": "Katılımcılar, geleneksel içecekler eşliğinde kutlamaya katılır.",
+      "image_query": "Icelandic mead",
+      "source_url": "https://en.wikipedia.org/wiki/Þorrablót",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Kahraman Şarkılar",
+      "text": "Şenlikte, eski İskandinav destanları ve şarkılar söylenir, topluluk bir araya gelir.",
+      "image_query": "Icelandic folk singing",
+      "source_url": "https://en.wikipedia.org/wiki/Þorrablót",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Kıyafet ve Sembolizm",
+      "text": "Katılımcılar, Viking tarzı kıyafetler giyer ve tarihî motifler taşır.",
+      "image_query": "Viking costume Iceland",
+      "source_url": "https://en.wikipedia.org/wiki/Þorrablót",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Modern Kutlamalar",
+      "text": "Bugün Reykjavík’de, festival konser, sergi ve turistik turlar ile şehirde büyük bir etkinlik haline geldi.",
+      "image_query": "Reykjavik winter festival",
+      "source_url": "https://en.wikipedia.org/wiki/Þorrablót",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    }
+  ],
+  "caption": "İzlanda’nın kış gecelerinde neyin tadını alıyorsunuz?\nÞorrablót, yüzyıllar öncesine dayanan bir kutlama ve eşsiz lezzetlerle dolu. Geleneksel yemeklerden Viking kıyafetlerine kadar her detay sizi şaşırtacak.\nKaydedin, yorumlayın ve bu eşsiz deneyimi bir arkadaşınızla paylaşın.",
+  "cta": "Siz de bu kış şenliğine katılmak ister misiniz? Yorumlara yazın.",
+  "hashtags": [
+    "#ilginçbilgiler",
+    "#keşfet",
+    "#dünya",
+    "#bilim"
+  ],
+  "summary": "Þorrablót, İzlanda’nın kış şenliğinde geleneksel lezzetler ve kültür bir arada.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Biliyor muydunuz?",
+      "text": "Þorrablót, eski bir pagan kutlaması olup, günümüzde de büyük bir turistik etkinliktir.",
+      "image_query": "Icelandic winter festival",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "En çok merak ettiğiniz yemek?",
+      "text": "Hangisi size daha ilginç geliyor?",
+      "options": [
+        "Svið",
+        "Hákarl"
+      ],
+      "image_query": "Icelandic food"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Bu akşamki Reels",
+      "text": "İzlanda’nın kış şenliğinin renkli anlarını kaçırmayın, şimdi izleyin!",
+      "image_query": "Northern lights Reykjavik",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "Slide 1'de kutup ışıkları iddiası kaldırıldı; festivalin genel tanımı güncellendi.",
+    "Slide 3'te çanla çalınan ritüel, bira ve şarap detayları çıkarıldı; daha genel bir içecek ifadesi eklendi.",
+    "Slide 5'te kuzey yıldızı sembolü kaldırıldı; tarihî motifler ifadesi konuldu.",
+    "Caption'da \"binlerce yıl\" ifadesi \"yüzyıllar\" olarak düzeltildi.",
+    "Diğer metinlerde kesin bilgi olmayan sayısal ve tarihsel unsurlar çıkarıldı."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "listicle",
+  "plan_source": "havuz",
+  "plan_topic": "Şaşırtıcı gelenekler",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "nicos_fotowelt",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/iceland-landscape-water-heaven-sun-5104369/"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA15368"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "12019",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/horse-wild-iceland-landscape-2184823/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "DagMary",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/performance-choir-singers-girls-4783685/"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "GSFC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001531"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Þorrablót"
+  ],
+  "final_caption": "İzlanda’nın kış gecelerinde neyin tadını alıyorsunuz?\nÞorrablót, yüzyıllar öncesine dayanan bir kutlama ve eşsiz lezzetlerle dolu. Geleneksel yemeklerden Viking kıyafetlerine kadar her detay sizi şaşırtacak.\nKaydedin, yorumlayın ve bu eşsiz deneyimi bir arkadaşınızla paylaşın.\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: NASA, Pixabay.\nKaynak: en.wikipedia.org\n\n#newgoglobe #ilginçbilgiler #keşfet #dünya #bilim",
+  "kind": "post",
+  "time": "12:15",
+  "slot": "12:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

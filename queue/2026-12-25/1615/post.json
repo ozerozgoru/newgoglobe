@@ -1,0 +1,25 @@
+{
+  "kind": "story",
+  "time": "16:15",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "16:15",
+    "type": "etkilesim",
+    "title": "Tahmin",
+    "text": "Bu bacalardaki en büyük çok hücreli canlı hangisidir?",
+    "options": [
+      "Dev tüp solucan",
+      "Bakteri kolonisi"
+    ],
+    "image_query": "deep sea creatures"
+  },
+  "credit": {
+    "provider": "NASA",
+    "photographer": "JPL",
+    "license": "Public domain",
+    "url": "https://images.nasa.gov/details/PIA12080"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Pasifik Hidrotermal Bacaları"
+}

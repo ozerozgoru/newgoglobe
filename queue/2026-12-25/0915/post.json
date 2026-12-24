@@ -1,0 +1,22 @@
+{
+  "kind": "story",
+  "time": "09:15",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:15",
+    "type": "bilgi",
+    "title": "Bilgi",
+    "text": "Biliyor muydunuz? Hidrotermal bacalardaki su, yüzeydeki sudan çok daha sıcak olabilir.",
+    "image_query": "hydrothermal vent",
+    "options": []
+  },
+  "credit": {
+    "provider": "NASA",
+    "photographer": "JPL",
+    "license": "Public domain",
+    "url": "https://images.nasa.gov/details/PIA23173"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Pasifik Hidrotermal Bacaları"
+}

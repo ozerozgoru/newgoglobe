@@ -1,0 +1,128 @@
+{
+  "topic": "Pasifik Hidrotermal Bacaları",
+  "category": "science_space",
+  "cover_headline": "*Derin* denizlerdeki sıcak kaynaklar",
+  "subtitle": "Pasifik'teki hidrotermal bacaların gizemi ve yaşamı",
+  "cover_image_query": "hydrothermal vent",
+  "slides": [
+    {
+      "title": "Sıcak su çıkışı",
+      "text": "Derinlerdeki volkanik çatlaklardan süzülen su, yaşam için enerji verir.",
+      "image_query": "hydrothermal vent",
+      "source_url": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+      "scene": "Sıcak su jetleri ve etrafındaki tüylü bakteriler"
+    },
+    {
+      "title": "Tüylü bakteriler",
+      "text": "Bu mikroorganizmalar, kimyasal enerjiyi besin zincirine çevirir.",
+      "image_query": "chemosynthetic bacteria",
+      "source_url": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+      "scene": "Bakteri kolonileri ışıldayan beyaz tüyler gibi"
+    },
+    {
+      "title": "Büyük vent yengeçleri",
+      "text": "Vent bölgelerinde yaşayan Rimicaris exoculata gibi büyük boyutlu yengeçler, ekosistemde önemli bir rol oynar.",
+      "image_query": "giant vent crab",
+      "source_url": "https://en.wikipedia.org/wiki/Rimicaris_exoculata",
+      "scene": "Kırmızı kabuklu dev yengeç kayalar arasında yürür"
+    },
+    {
+      "title": "Keşfetmek ister misiniz?",
+      "text": "Daha fazlası için profilimizi takip edin ve keşfetmeye devam edin.",
+      "image_query": "deep sea life",
+      "source_url": "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+      "scene": "Kapanış ekranı, logo ve takip çağrısı"
+    }
+  ],
+  "caption": "Derin denizlerin gizli ısı kaynakları sizi bekliyor!\nBu bacalardan çıkan sıcak su, benzersiz ekosistemleri besliyor. Kimyasal enerjiyi besine çeviren mikroorganizmalar, yaşamın sınırlarını yeniden tanımlıyor.\nKaydedin, yorum yapın ve keşfetmeye devam edin.",
+  "cta": "Siz de bu derin deniz yaşamını görmek ister misiniz? Yorumlara yazın.",
+  "hashtags": [
+    "#bilim",
+    "#doğa",
+    "#keşfet",
+    "#uzay"
+  ],
+  "summary": "Hidrotermal ventler, derin denizlerdeki eşsiz yaşamın kapısını aralıyor.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Bilgi",
+      "text": "Biliyor muydunuz? Hidrotermal bacalardaki su, yüzeydeki sudan çok daha sıcak olabilir.",
+      "image_query": "hydrothermal vent",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Tahmin",
+      "text": "Bu bacalardaki en büyük çok hücreli canlı hangisidir?",
+      "options": [
+        "Dev tüp solucan",
+        "Bakteri kolonisi"
+      ],
+      "image_query": "deep sea creatures"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Reels",
+      "text": "Akşamki Reels’te bu sıcak bacaları ve gizli yaşamı yakından izleyin!",
+      "image_query": "underwater vent",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "Slide 3'te abartılı \"dev\" ve \"ekosistemin kralı\" ifadeleri düzeltildi.",
+    "Story 2'de yanlış seçenekler güncellendi; en büyük vent hayvanı olarak dev tüp solucan eklendi."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "science_space",
+  "plan_source": "havuz",
+  "plan_topic": "Okyanus derinlikleri",
+  "credits": [
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA23688"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA16636"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "ivabalk",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/drape-mouthpiece-protection-face-4947594/"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "KSC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/KSC-06pd2040"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JSC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/iss073e0118830"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Hydrothermal_vent",
+    "https://en.wikipedia.org/wiki/Rimicaris_exoculata"
+  ],
+  "final_caption": "Derin denizlerin gizli ısı kaynakları sizi bekliyor!\nBu bacalardan çıkan sıcak su, benzersiz ekosistemleri besliyor. Kimyasal enerjiyi besine çeviren mikroorganizmalar, yaşamın sınırlarını yeniden tanımlıyor.\nKaydedin, yorum yapın ve keşfetmeye devam edin.\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: NASA, Pixabay.\nKaynak: en.wikipedia.org\n\n#newgoglobe #bilim #doğa #keşfet #uzay",
+  "kind": "post",
+  "time": "20:15",
+  "slot": "20:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

@@ -246,5 +246,19 @@
     "category": "comparison",
     "format": "reel",
     "opening": "İstanbul’da bir yanda nostalji, diğer yanda hız var."
+  },
+  {
+    "date": "2026-12-25",
+    "topic": "Þorrablót",
+    "category": "listicle",
+    "format": "carousel",
+    "opening": "İzlanda’nın kış gecelerinde neyin tadını alıyorsunuz?"
+  },
+  {
+    "date": "2026-12-25",
+    "topic": "Pasifik Hidrotermal Bacaları",
+    "category": "science_space",
+    "format": "reel",
+    "opening": "Derin denizlerin gizli ısı kaynakları sizi bekliyor!"
   }
 ]
