@@ -17,6 +17,10 @@
     "url": "https://pixabay.com/photos/tram-taksim-square-city-taksim-3420869/"
   },
   "approved": true,
-  "instagram": null,
-  "topic": "İstanbul Tramvayı vs Metro"
+  "instagram": {
+    "media_id": "18175534885467910",
+    "published_at": "2026-12-24T09:21:25.893249+03:00"
+  },
+  "topic": "İstanbul Tramvayı vs Metro",
+  "attempts": 1
 }
