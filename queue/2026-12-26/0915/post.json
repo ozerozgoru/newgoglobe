@@ -1,0 +1,22 @@
+{
+  "kind": "story",
+  "time": "09:15",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:15",
+    "type": "bilgi",
+    "title": "Sabahların Sırrı",
+    "text": "İspanya’da kahvaltı genelde hafif, Kore’de ise sıcak çorbayla başlar.",
+    "image_query": "Spanish breakfast",
+    "options": []
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "blandinejoannic",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/breakfast-waffle-bed-morning-6526807/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "İspanya vs Güney Kore Yemek Kültürü"
+}

@@ -1,0 +1,145 @@
+{
+  "topic": "Az Bilinen Yerler",
+  "category": "listicle",
+  "cover_headline": "5 *az* bilinen keşfedilmemiş yer",
+  "subtitle": "Dünyanın dört bir yanındaki gizli güzellikleri keşfedin",
+  "cover_image_query": "pink lake Australia",
+  "slides": [
+    {
+      "title": "Avustralya’nın Pembe Gölü: Lake Hillier",
+      "text": "Batı Avustralya’da, tuzlu suyun eşsiz pembeliğiyle göz kamaştıran bir göl. Renk, mikroskobik algler ve bakteriler nedeniyle oluşur.",
+      "image_query": "Lake Hillier Australia",
+      "source_url": "https://en.wikipedia.org/wiki/Lake_Hillier",
+      "scene": "only Reels: aerial view"
+    },
+    {
+      "title": "Bhutan’un Tırmanılamayan Zirvesi: Gangkhar Puensum",
+      "text": "Dünyanın en yüksek tırmanılamayan dağı, kutsal sayılır ve izni olmayanlara kapalıdır.",
+      "image_query": "Gangkhar Puensum Bhutan",
+      "source_url": "https://en.wikipedia.org/wiki/Gangkhar_Puensum",
+      "scene": "only Reels: mountain silhouette"
+    },
+    {
+      "title": "Belize’in Büyük Mavi Deliği",
+      "text": "Karayip denizinde, dev bir çukur; dalış ve fotoğrafçılık cenneti.",
+      "image_query": "Great Blue Hole Belize",
+      "source_url": "https://en.wikipedia.org/wiki/Great_Blue_Hole",
+      "scene": "only Reels: underwater shot"
+    },
+    {
+      "title": "Bolivya’nın Tuz Düzlüğü: Salar de Uyuni",
+      "text": "Dünya’nın en büyük tuz çölü, yağmur sonrası gökyüzünü yansıtan sonsuz bir ayna.",
+      "image_query": "Salar de Uyuni Bolivia",
+      "source_url": "https://en.wikipedia.org/wiki/Salar_de_Uyuni",
+      "scene": "only Reels: mirror effect"
+    },
+    {
+      "title": "Paris’in Yeraltı Katakombları",
+      "text": "Şehrin altındaki uzun tünellerde, tarih boyunca toplama mezarlar yer alır.",
+      "image_query": "Paris Catacombs",
+      "source_url": "https://en.wikipedia.org/wiki/Catacombs_of_Paris",
+      "scene": "only Reels: dim tunnel"
+    }
+  ],
+  "caption": "Bu gizli köşeler, seyahat listenize eklenmeyi bekliyor! Her biri benzersiz bir doğa harikası ya da tarihî sır sunar. Hangi yeri ilk keşfetmek istersiniz? Kaydedin, yorum bırakın, arkadaşınızı etiketleyin.",
+  "cta": "Siz hangi yeri görmek isterdiniz? Yorumlara yazın.",
+  "hashtags": [
+    "#keşfet",
+    "#dünya",
+    "#bilgi",
+    "#seyahat"
+  ],
+  "summary": "Dünya üzerindeki beş az bilinen yer, renkli göllerden gizli tünellere uzanıyor.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Bilgi",
+      "text": "Lake Hillier’in pembe rengi, suyun içinde yaşayan alg ve bakterilerden kaynaklanır.",
+      "image_query": "Lake Hillier algae",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Tahmin?",
+      "text": "Hangisi daha derin?",
+      "options": [
+        "Great Blue Hole",
+        "Salar de Uyuni"
+      ],
+      "image_query": "Blue Hole vs Salar"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Reels zamanı",
+      "text": "Akşamki Reels’te bu gizli yerlerin havadan görüntülerini izleyin!",
+      "image_query": "drone aerial view",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "Removed uncertain numeric detail from Great Blue Hole description.",
+    "Removed uncertain tunnel length from Paris Catacombs description.",
+    "Corrected typo 'alge' to 'alg' in Lake Hillier story."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "listicle",
+  "plan_source": "havuz",
+  "plan_topic": "Az bilinen yerler",
+  "credits": [
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA26510"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "DavidClode",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/koala-sleeping-animal-adorable-8874351/"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Gradythebadger",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Gangkhar_puensum_summit.JPG"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "NASA/METI/AIST/Japan Space Systems, and ",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Great_Blue_Hole,_Belize_(ASTER).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Luca Galuzzi ( Lucag ), edit by Trialsan",
+      "license": "CC BY-SA 2.5",
+      "url": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "ChiemSeherin",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/building-window-window-cleaner-8373618/"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Catacombs_of_Paris",
+    "https://en.wikipedia.org/wiki/Gangkhar_Puensum",
+    "https://en.wikipedia.org/wiki/Great_Blue_Hole",
+    "https://en.wikipedia.org/wiki/Lake_Hillier",
+    "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+  ],
+  "final_caption": "Bu gizli köşeler, seyahat listenize eklenmeyi bekliyor! Her biri benzersiz bir doğa harikası ya da tarihî sır sunar. Hangi yeri ilk keşfetmek istersiniz? Kaydedin, yorum bırakın, arkadaşınızı etiketleyin.\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: NASA, Pixabay, Gradythebadger, Luca Galuzzi ( Lucag ), edit by Trialsan, NASA/METI/AIST/Japan Space Systems, and  (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #keşfet #dünya #bilgi #seyahat",
+  "kind": "post",
+  "time": "12:15",
+  "slot": "12:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

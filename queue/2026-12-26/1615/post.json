@@ -1,0 +1,25 @@
+{
+  "kind": "story",
+  "time": "16:15",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "16:15",
+    "type": "etkilesim",
+    "title": "Favori Lezzet",
+    "text": "Akşam yemeğinde hangisini tercih edersiniz?",
+    "options": [
+      "Paella",
+      "Bibimbap"
+    ],
+    "image_query": "Paella"
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "KALAITZAKISGEORGE",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/wine-food-mussels-gourmet-salad-1962472/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "İspanya vs Güney Kore Yemek Kültürü"
+}

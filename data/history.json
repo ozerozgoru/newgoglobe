@@ -260,5 +260,19 @@
     "category": "science_space",
     "format": "reel",
     "opening": "Derin denizlerin gizli ısı kaynakları sizi bekliyor!"
+  },
+  {
+    "date": "2026-12-26",
+    "topic": "Az Bilinen Yerler",
+    "category": "listicle",
+    "format": "carousel",
+    "opening": "Bu gizli köşeler, seyahat listenize eklenmeyi bekliyor!"
+  },
+  {
+    "date": "2026-12-26",
+    "topic": "İspanya vs Güney Kore Yemek Kültürü",
+    "category": "comparison",
+    "format": "reel",
+    "opening": "Mutfakların gizli kapılarını araladık!"
   }
 ]

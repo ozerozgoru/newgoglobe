@@ -1,0 +1,129 @@
+{
+  "topic": "İspanya vs Güney Kore Yemek Kültürü",
+  "category": "comparison",
+  "cover_headline": "*İspanya* ve *Güney Kore* mutfak sırları",
+  "subtitle": "İki farklı kültürün sabah kahvaltısından akşam yemeğine kadar günlük yemek alışkanlıklarını keşfedin.",
+  "cover_image_query": "Spanish market",
+  "slides": [
+    {
+      "title": "Sabah Kahvaltısı",
+      "text": "İspanya’da tost ve kahve, Güney Kore’de çorba ve pirinç",
+      "image_query": "Spanish breakfast",
+      "source_url": "https://en.wikipedia.org/wiki/Breakfast",
+      "scene": "yalnızca Reels: kahvaltı masası yakın çekim"
+    },
+    {
+      "title": "Öğle Yemeği",
+      "text": "İspanya’da tapas, Kore’de bibimbap ve çeşitli banchan",
+      "image_query": "Korean lunch",
+      "source_url": "https://en.wikipedia.org/wiki/Korean_cuisine",
+      "scene": "yalnızca Reels: renkli tabaklar"
+    },
+    {
+      "title": "Akşam Sofrası",
+      "text": "İspanya’da paella, Güney Kore’de samgyeopsal ateş başında",
+      "image_query": "Paella dish",
+      "source_url": "https://en.wikipedia.org/wiki/Paella",
+      "scene": "yalnızca Reels: akşam yemeği hazırlanışı"
+    },
+    {
+      "title": "Sosyal Yemek Ritüelleri",
+      "text": "İspanya’da aile sohbeti, Kore’de soju ve paylaşım",
+      "image_query": "Korean soju",
+      "source_url": "https://en.wikipedia.org/wiki/Soju",
+      "scene": "yalnızca Reels: masada sohbet"
+    }
+  ],
+  "caption": "Mutfakların gizli kapılarını araladık! İspanya ve Güney Kore’de günün her öğün nasıl farklılaşıyor, bir bakın. Kaydedin, yorum ekleyin ve arkadaşlarınızı etiketleyin.",
+  "cta": "Siz hangi mutfağı denemek isterdiniz? Yorumlarda paylaşın.",
+  "hashtags": [
+    "#keşfet",
+    "#bilgi",
+    "#seyahat",
+    "#ilginçbilgiler"
+  ],
+  "summary": "İspanya ve Güney Kore’nin günlük yemek kültürleri, lezzet ve ritüelde nasıl farklılaşıyor, bir bakışta.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Sabahların Sırrı",
+      "text": "İspanya’da kahvaltı genelde hafif, Kore’de ise sıcak çorbayla başlar.",
+      "image_query": "Spanish breakfast",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Favori Lezzet",
+      "text": "Akşam yemeğinde hangisini tercih edersiniz?",
+      "options": [
+        "Paella",
+        "Bibimbap"
+      ],
+      "image_query": "Paella"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Akşam Reels",
+      "text": "Bu akşamki reels’te mutfakların renkli anlarını kaçırmayın!",
+      "image_query": "Korean street food",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "Öğle yemeği slide'ındaki bibimbap açıklamasında banchan ile birlikte sunulduğu ifadesi düzeltildi; 'banchan eşliğinde bibimbap' ifadesi 'bibimbap ve çeşitli banchan' olarak değiştirildi. Diğer alanlarda sayı, tarih, yüzde gibi kesin doğrulanamayan bilgiler bulunmadığı için ek bir değişiklik yapılmadı."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "comparison",
+  "plan_source": "havuz",
+  "plan_topic": "İki ülkenin gündelik hayatı",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "tetyana",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/food-feast-cooking-paela-delicious-348844/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Daria-Yakovleva",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/churros-bakery-products-cookies-2188872/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "truongvandoan",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/kimbab-rice-roll-korean-tray-7862093/"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "El Nuevo Doge",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Paella_valenciana,_Mazatl%C3%A1n,_25_de_abril_de_2023.jpg"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "gteddy",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/bottle-drink-glass-alcohol-bar-2877005/"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Breakfast",
+    "https://en.wikipedia.org/wiki/Korean_cuisine",
+    "https://en.wikipedia.org/wiki/Paella",
+    "https://en.wikipedia.org/wiki/Soju"
+  ],
+  "final_caption": "Mutfakların gizli kapılarını araladık! İspanya ve Güney Kore’de günün her öğün nasıl farklılaşıyor, bir bakın. Kaydedin, yorum ekleyin ve arkadaşlarınızı etiketleyin.\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: Pixabay, El Nuevo Doge (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #keşfet #bilgi #seyahat #ilginçbilgiler",
+  "kind": "post",
+  "time": "20:15",
+  "slot": "20:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}
