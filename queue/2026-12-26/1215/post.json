@@ -142,5 +142,6 @@
   "approved": true,
   "instagram": null,
   "ai_generated": false,
-  "attempts": 3
+  "attempts": 4,
+  "rejected": true
 }
