@@ -1,0 +1,22 @@
+{
+  "kind": "story",
+  "time": "09:15",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:15",
+    "type": "bilgi",
+    "title": "Uranüs'ün Eğikliği",
+    "text": "Uranüs'ün ekseni 98° eğiktir, bu da mevsimlerin uzun olmasına neden olur.",
+    "image_query": "Uranus tilt",
+    "options": []
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "Vizslafotozas",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/dog-pet-canine-animal-fur-snout-3277414/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Uranüs'ün Eğik Mevsimleri"
+}

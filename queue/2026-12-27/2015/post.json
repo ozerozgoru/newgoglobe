@@ -1,0 +1,142 @@
+{
+  "topic": "Uranüs'ün Eğik Mevsimleri",
+  "category": "science_space",
+  "cover_headline": "*Uranüs*'ün eğik yüzeyi, mevsimler?",
+  "subtitle": "Uranüs'ün 98° eğik ekseni, her 84 yılda bir güneş etrafında döner.",
+  "cover_image_query": "Uranus planet tilt",
+  "slides": [
+    {
+      "title": "Eksen Eğikliği Nedir?",
+      "text": "Uranüs'ün ekseni neredeyse yan yatmış, 98° eğik.",
+      "image_query": "Uranus planet tilt",
+      "source_url": "https://en.wikipedia.org/wiki/Uranus",
+      "scene": "yalnızca Reels: Uranüs'ün eksen eğikliği görseli"
+    },
+    {
+      "title": "Mevsimler Nasıl Çalışır?",
+      "text": "Güneş ışığı kutuplardan gelir, uzun gün ve uzun gece oluşur.",
+      "image_query": "Uranus seasons",
+      "source_url": "https://en.wikipedia.org/wiki/Uranus#Seasons",
+      "scene": "yalnızca Reels: Uranüs mevsim döngüsü animasyonu"
+    },
+    {
+      "title": "Atmosfer ve Rüzgarlar",
+      "text": "Güçlü rüzgarlar, atmosferi kutuplardan ekvatora taşır.",
+      "image_query": "Uranus atmosphere",
+      "source_url": "https://en.wikipedia.org/wiki/Uranus#Atmosphere",
+      "scene": "yalnızca Reels: Uranüs atmosferi ve rüzgarları görseli"
+    },
+    {
+      "title": "Halkalar ve Görünüm",
+      "text": "Uranüs'ün ince halkaları, eğik eksende gökyüzünde yanar.",
+      "image_query": "Uranus rings",
+      "source_url": "https://en.wikipedia.org/wiki/Uranus#Rings",
+      "scene": "yalnızca Reels: Uranüs halkaları yakın çekim"
+    },
+    {
+      "title": "Keşfetmeye Hazır mısınız?",
+      "text": "Uranüs'ün gizemli dünyasını daha fazla öğrenmek için kaydedin!",
+      "image_query": "Uranus telescope",
+      "source_url": "https://en.wikipedia.org/wiki/Uranus",
+      "scene": "yalnızca Reels: teleskopla Uranüs görüntüsü"
+    }
+  ],
+  "caption": "Uranüs'ün yan yatmış ekseni, mevsimlerin çılgınca uzamasına sebep oluyor. Bu dev gezegenin garip iklimini keşfedin. Kaydedin, yorum yapın ve uzay meraklısı bir arkadaşınızı etiketleyin!",
+  "cta": "Uranüs'ün mevsim sırlarını siz de keşfedin! Yorumlarda paylaşın.",
+  "hashtags": [
+    "#bilim",
+    "#uzay",
+    "#keşfet",
+    "#newgoglobe"
+  ],
+  "summary": "Uranüs'ün 98° eğik ekseni, uzun mevsim döngüleri ve ince halkalarıyla benzersiz bir gezegen.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Uranüs'ün Eğikliği",
+      "text": "Uranüs'ün ekseni 98° eğiktir, bu da mevsimlerin uzun olmasına neden olur.",
+      "image_query": "Uranus tilt",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Mevsim Favoriniz?",
+      "text": "Uranüs'ün uzun kışını mı, yoksa uzun yazını mı tercih edersiniz?",
+      "options": [
+        "Kış",
+        "Yaz"
+      ],
+      "image_query": "Uranus seasons illustration"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Akşam Reels'imiz",
+      "text": "Uranüs'ün şaşırtıcı mevsim döngüsünü keşfetmek için Reels'i izleyin!",
+      "image_query": "Uranus night sky",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "Slide 3'te rüzgar yönüyle ilgili yanlış bilgi düzeltildi: 'batı rüzgârları' ifadesi 'güçlü rüzgarlar' olarak değiştirildi."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "science_space",
+  "plan_source": "havuz",
+  "plan_topic": "Gezegenler",
+  "credits": [
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA01360"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA18182"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "NASA , ESA , L. Sromovsky (University of",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Uranus_and_Ariel_(opo0642a).jpg"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA01535"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA01984"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA01279"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Uranus",
+    "https://en.wikipedia.org/wiki/Uranus#Atmosphere",
+    "https://en.wikipedia.org/wiki/Uranus#Rings",
+    "https://en.wikipedia.org/wiki/Uranus#Seasons"
+  ],
+  "final_caption": "Uranüs'ün yan yatmış ekseni, mevsimlerin çılgınca uzamasına sebep oluyor. Bu dev gezegenin garip iklimini keşfedin. Kaydedin, yorum yapın ve uzay meraklısı bir arkadaşınızı etiketleyin!\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: NASA, NASA , ESA , L. Sromovsky (University of (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #bilim #uzay #keşfet",
+  "kind": "post",
+  "time": "20:15",
+  "slot": "20:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

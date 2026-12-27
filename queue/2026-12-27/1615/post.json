@@ -1,0 +1,25 @@
+{
+  "kind": "story",
+  "time": "16:15",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "16:15",
+    "type": "etkilesim",
+    "title": "Mevsim Favoriniz?",
+    "text": "Uranüs'ün uzun kışını mı, yoksa uzun yazını mı tercih edersiniz?",
+    "options": [
+      "Kış",
+      "Yaz"
+    ],
+    "image_query": "Uranus seasons illustration"
+  },
+  "credit": {
+    "provider": "Wikimedia Commons",
+    "photographer": "Image: NASA, ESA, Erich Karkoschka (LPL)",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:20_Years_of_Uranus_Observations_(2025-011).png"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Uranüs'ün Eğik Mevsimleri"
+}

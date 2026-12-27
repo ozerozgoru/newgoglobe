@@ -274,5 +274,19 @@
     "category": "comparison",
     "format": "reel",
     "opening": "Mutfakların gizli kapılarını araladık!"
+  },
+  {
+    "date": "2026-12-27",
+    "topic": "Atacama Çölü ve Gökyüzü",
+    "category": "extreme_places",
+    "format": "carousel",
+    "opening": "Karanlıkta parlayan bir cennet: Atacama Çölü."
+  },
+  {
+    "date": "2026-12-27",
+    "topic": "Uranüs'ün Eğik Mevsimleri",
+    "category": "science_space",
+    "format": "reel",
+    "opening": "Uranüs'ün yan yatmış ekseni, mevsimlerin çılgınca uzamasına sebep oluyor."
   }
 ]

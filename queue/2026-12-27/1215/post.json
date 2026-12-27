@@ -1,0 +1,143 @@
+{
+  "topic": "Atacama Çölü ve Gökyüzü",
+  "category": "extreme_places",
+  "cover_headline": "*Atacama* Çölünde *Gökyüzü* Sırları",
+  "subtitle": "Kuraklık, astronomi ve yenilenebilir enerji bir arada.",
+  "cover_image_query": "Atacama night sky",
+  "slides": [
+    {
+      "title": "Atacama’nın Kuraklığı",
+      "text": "Dünyanın en kurak çölü olarak bilinen Atacama, bazı bölgelerinde yağış neredeyse hiç gerçekleşmez.",
+      "image_query": "Atacama desert",
+      "source_url": "https://en.wikipedia.org/wiki/Atacama_Desert",
+      "scene": "Reels: Atacama desert landscape"
+    },
+    {
+      "title": "Gökyüzü Gözlemi",
+      "text": "Düşük ışık kirliliği ve yüksek rakımı sayesinde Atacama, astronomlar için ideal bir gözlem noktasıdır.",
+      "image_query": "Atacama Observatory",
+      "source_url": "https://en.wikipedia.org/wiki/Atacama_Observatory",
+      "scene": "Reels: Telescope under Atacama stars"
+    },
+    {
+      "title": "Güneş Enerjisi Potansiyeli",
+      "text": "Bölgede güneş ışığı yılın büyük bir kısmını kaplar, bu da devasa fotovoltaik çiftliklerin kurulmasını mümkün kılar.",
+      "image_query": "Atacama solar farm",
+      "source_url": "https://en.wikipedia.org/wiki/Solar_power_in_Chile",
+      "scene": "Reels: Solar panels in Atacama"
+    },
+    {
+      "title": "Tuz Düzlükleri ve Mineral Birikintileri",
+      "text": "Çöl içinde tuzlu göller ve antik göl yatakları bulunur; zamanla bu alanlar değerli mineral birikintilerine dönüşür.",
+      "image_query": "Atacama salt flats",
+      "source_url": "https://en.wikipedia.org/wiki/Atacama_Desert#Salt_flats",
+      "scene": "Reels: Salt flats at sunrise"
+    },
+    {
+      "title": "Yerel Kültür ve Astronomi",
+      "text": "Yerleşik halk, gökyüzüyle ilgili geleneksel hikayeler taşır; modern bilimle buluştuğunda yeni bir miras yaratır.",
+      "image_query": "Atacama indigenous astronomy",
+      "source_url": "https://en.wikipedia.org/wiki/Indigenous_Astronomy",
+      "scene": "Reels: Indigenous storytelling under stars"
+    }
+  ],
+  "caption": "Karanlıkta parlayan bir cennet: Atacama Çölü.\nBu çöl, neredeyse hiç yağmur almazken astronomlar için en saf gökyüzünü sunar. Güneş enerjisi potansiyeliyle de geleceğin enerji kaynaklarını besliyor.\nKaydedin, yorum yapın ve uzayın meraklıları arkadaşınızı etiketleyin!",
+  "cta": "Siz de Atacama’da bir gece hayal ediyor musunuz? Yorumlarda paylaşın.",
+  "hashtags": [
+    "#newgoglobe",
+    "#keşfet",
+    "#doğa",
+    "#bilim"
+  ],
+  "summary": "Atacama Çölü, kuraklığı ve yıldızlı gökyüzüyle bilim ve enerji dünyasını birleştiriyor.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Biliyor muydunuz?",
+      "text": "Atacama’da gökyüzü, çok düşük ışık kirliliği seviyesi sunar.",
+      "image_query": "Atacama night sky",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Soru",
+      "text": "Atacama’da en çok hangi aktiviteyi tercih edersiniz?",
+      "options": [
+        "Yıldız izlemek",
+        "Güneş enerjisi turları"
+      ],
+      "image_query": "Atacama desert"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Bu akşamki Reels",
+      "text": "Atacama’nın gizemli gecelerini ve enerji potansiyelini keşfetmek için Reels’imizde buluşalım!",
+      "image_query": "Atacama desert night",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "Story 1 metni revize edildi; kesin olmayan 'en karanlık noktalardan birine eşdeğer' ifadesi kaldırıldı."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "extreme_places",
+  "plan_source": "havuz",
+  "plan_topic": "Çöller ve vahalar",
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "ESO/B.Tafreshi ( twanight.org )",
+      "license": "CC BY 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Atacama_night_sky_revealed_(uhd_img_2563pv1-cc).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Kabelleger / David Gubler ( )",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:FCAB_Clyde_GL22C_Prat_-_Cumbre_pass.jpg"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "GSFC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/stsci-h-p1708c-m-2000x2000"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JSC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/iss019e014473"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Luca Galuzzi ( Lucag )",
+      "license": "CC BY-SA 2.5",
+      "url": "https://commons.wikimedia.org/wiki/File:Miscanti_Lagoon_near_San_Pedro_de_Atacama_Chile_Luca_Galuzzi_2006.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Anagoria",
+      "license": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mumie_Atacama_Chile_Peru_anagoria.JPG"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Atacama_Desert",
+    "https://en.wikipedia.org/wiki/Atacama_Desert#Salt_flats",
+    "https://en.wikipedia.org/wiki/Atacama_Observatory",
+    "https://en.wikipedia.org/wiki/Indigenous_Astronomy",
+    "https://en.wikipedia.org/wiki/Solar_power_in_Chile"
+  ],
+  "final_caption": "Karanlıkta parlayan bir cennet: Atacama Çölü.\nBu çöl, neredeyse hiç yağmur almazken astronomlar için en saf gökyüzünü sunar. Güneş enerjisi potansiyeliyle de geleceğin enerji kaynaklarını besliyor.\nKaydedin, yorum yapın ve uzayın meraklıları arkadaşınızı etiketleyin!\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: NASA, Anagoria, ESO/B.Tafreshi ( twanight.org ), Kabelleger / David Gubler ( ), Luca Galuzzi ( Lucag ) (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #keşfet #doğa #bilim",
+  "kind": "post",
+  "time": "12:15",
+  "slot": "12:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}
