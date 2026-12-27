@@ -1,0 +1,22 @@
+{
+  "kind": "story",
+  "time": "09:15",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:15",
+    "type": "bilgi",
+    "title": "Derin Bir Geçit",
+    "text": "Kaymakli, 8 katı ile Kapadokya’nın önemli yeraltı şehirlerinden biridir.",
+    "image_query": "Kaymakli underground city interior",
+    "options": []
+  },
+  "credit": {
+    "provider": "Wikimedia Commons",
+    "photographer": "Nevit Dilmen ( talk )",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kaymakli_underground_city_8972_Nevit.jpg"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Kaymakli Yeraltı Şehri"
+}

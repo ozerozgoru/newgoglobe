@@ -1,0 +1,154 @@
+{
+  "topic": "Kakapo'nun geri dönüşü",
+  "category": "science_space",
+  "cover_headline": "*Kakapo*'nun gizli dönüş hikayesi",
+  "subtitle": "Uçamayan papağanın yeni nesil umutları ve koruma çabaları",
+  "cover_image_query": "Kakapo New Zealand forest",
+  "slides": [
+    {
+      "title": "Uçmak yerine yürümeyi seçen kuş",
+      "text": "Kakapo, uçamayan bir papağan olup, gece aktif ve yerden yürür; bu eşsiz yaşam tarzı onu diğer kuşlardan ayırır.",
+      "image_query": "Kakapo night forest",
+      "source_url": "https://en.wikipedia.org/wiki/Kakapo",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Tuhaf üreme ritüeli",
+      "text": "Erkek kakapo, toprakta büyük bir ses çıkartan ‘booming’ çağrısıyla dişileri çeker; bu ses uzun mesafelere duyulabilir.",
+      "image_query": "Kakapo booming call",
+      "source_url": "https://en.wikipedia.org/wiki/Kakapo",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Neredeyse yok oluşun eşi",
+      "text": "Geçmişte nüfusu çok azalmış, tür yok olma tehlikesiyle karşı karşıyaydı.",
+      "image_query": "Kakapo endangered",
+      "source_url": "https://en.wikipedia.org/wiki/Kakapo",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Başarılı koruma programı",
+      "text": "Yeni Zelanda’nın yoğun koruma çabaları sayesinde, kakapo sayısı yavaş yavaş artıyor ve yeni yumurtalar da çıkarılıyor.",
+      "image_query": "Kakapo conservation New Zealand",
+      "source_url": "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kakapo/",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Tek yumurta, tek şans",
+      "text": "Kakapo yalnızca bir yumurta bırakır; bu yüzden her doğum, türün geleceği için kritik öneme sahiptir.",
+      "image_query": "Kakapo egg",
+      "source_url": "https://en.wikipedia.org/wiki/Kakapo",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Geleceğe umut",
+      "text": "Koruma projeleri, genç nesillerin bu eşsiz kuşu tanıması ve desteklemesiyle sürdürülebilir bir gelecek vaat ediyor.",
+      "image_query": "Kakapo chick",
+      "source_url": "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kakapo/",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    }
+  ],
+  "caption": "Kakapo'nun gizli yaşam sırlarını keşfetmeye hazır mısınız?\nBu eşsiz papağanın geçmişi, korunma mücadelesi ve geleceği hakkında merak ettiğiniz her şey burada.\nKaydedin, yorum ekleyin ve doğa dostu arkadaşınızı etiketleyin!",
+  "cta": "Siz kakapo hakkında daha fazla ne öğrenmek isterdiniz? Yorumlarda paylaşın.",
+  "hashtags": [
+    "#kakapo",
+    "#doğabiyolojisi",
+    "#koruma",
+    "#newzealand"
+  ],
+  "summary": "Kakapo, uçamayan bir papağan olarak koruma çabaları sayesinde umutlu bir geleceğe adım atıyor.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Kakapo'nun sesi",
+      "text": "Kakapo, gece büyük bir 'boom' sesiyle dişilerini çeker; bu ses uzun mesafelerde duyulabilir.",
+      "image_query": "Kakapo booming night",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Koruma tercihi",
+      "text": "Kakapo'nun korunması için en etkili yöntem sizce hangisi?",
+      "options": [
+        "Doğal habitatı genişletmek",
+        "Yavru bakımı programları"
+      ],
+      "image_query": "Kakapo conservation effort"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Akşam Reels'i kaçırmayın!",
+      "text": "Kakapo'nun nadir görüntüleri ve uzman yorumlarıyla dolu özel Reels'imiz bu akşam sizleri bekliyor.",
+      "image_query": "Kakapo video reel",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "Slide 3'te \"birkaç yüz\" gibi kesin sayı kaldırıldı, genel ifadeye dönüştürüldü",
+    "Story 1'de \"kilometrelerce\" gibi kesin mesafe ifadesi kaldırıldı, \"uzun mesafelerde\" olarak değiştirildi"
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "science_space",
+  "plan_source": "havuz",
+  "plan_topic": "Doğa bilimleri",
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Department of Conservation",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kakapo_Sirocco_1.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Wikimedia",
+      "license": "CC0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kakapo,_Bedrohte_Art.png"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Geoff McKay from Palmerston North, New Z",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:NZ_Native_Rimu_-_Manawatu_Gorge_Track_(51246878972).jpg"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Kanenori",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/green-sea-turtle-green-turtle-8199770/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "RachelleChristensen",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/vintage-mirror-broken-mirror-4052203/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Smacznadietetyka",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/healthy-breakfast-food-dish-meal-7213383/"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Kimberley Collins",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:K%C4%81k%C4%81p%C5%8D_feeding.jpg"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kakapo",
+    "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kakapo/"
+  ],
+  "final_caption": "Kakapo'nun gizli yaşam sırlarını keşfetmeye hazır mısınız?\nBu eşsiz papağanın geçmişi, korunma mücadelesi ve geleceği hakkında merak ettiğiniz her şey burada.\nKaydedin, yorum ekleyin ve doğa dostu arkadaşınızı etiketleyin!\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: Pixabay, Department of Conservation, Geoff McKay from Palmerston North, New Z, Kimberley Collins, Wikimedia (Wikimedia Commons).\nKaynak: doc.govt.nz, en.wikipedia.org\n\n#newgoglobe #kakapo #doğabiyolojisi #koruma #newzealand",
+  "kind": "post",
+  "time": "12:15",
+  "slot": "12:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

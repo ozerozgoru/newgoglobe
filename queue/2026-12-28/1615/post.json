@@ -1,0 +1,25 @@
+{
+  "kind": "story",
+  "time": "16:15",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "16:15",
+    "type": "etkilesim",
+    "title": "Kat Sayısı Savaşı",
+    "text": "Hangisi daha fazla kat içeriyor?",
+    "options": [
+      "Kaymakli",
+      "Derinkuyu"
+    ],
+    "image_query": "Kaymakli vs Derinkuyu map"
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "markusspiske",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/globe-africa-europe-continents-map-599486/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Kaymakli Yeraltı Şehri"
+}

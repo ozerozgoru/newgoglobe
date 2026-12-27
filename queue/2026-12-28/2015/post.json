@@ -1,0 +1,126 @@
+{
+  "topic": "Kaymakli Yeraltı Şehri",
+  "category": "extreme_places",
+  "cover_headline": "*Kaymakli* Yeraltı Şehri'nde *Gizli* Tüneller",
+  "subtitle": "Kapadokya’nın 8 katlı labirenti, tarih ve mimarinin sırlarını saklıyor",
+  "cover_image_query": "Kaymakli underground city",
+  "slides": [
+    {
+      "title": "Şehrin Altındaki Dünya",
+      "text": "Kaymakli, Kapadokya’nın en büyük yeraltı şehirlerinden biri.",
+      "image_query": "Kaymakli underground city",
+      "source_url": "https://en.wikipedia.org/wiki/Kaymakli_Underground_City",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "8 Katlı Labirent",
+      "text": "Sekiz kat, dar geçitlerle birbirine bağlanıyor.",
+      "image_query": "Kaymakli underground city tunnels",
+      "source_url": "https://en.wikipedia.org/wiki/Kaymakli_Underground_City",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Günlük Yaşam Alanları",
+      "text": "Mutfak, şarap mahzeni ve hayvan barınakları yer alıyor.",
+      "image_query": "Kaymakli underground city interior",
+      "source_url": "https://en.wikipedia.org/wiki/Kaymakli_Underground_City",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Siz de Keşfedin",
+      "text": "Kaymakli’nin sırlarını yorumlarda paylaşın!",
+      "image_query": "Kaymakli underground city entrance",
+      "source_url": "https://en.wikipedia.org/wiki/Kaymakli_Underground_City",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    }
+  ],
+  "caption": "Kapadokya’nın yeraltı harikası Kaymakli sizi bekliyor. Dar tüneller, eski yaşam alanları ve 8 katlı labirent bir arada. Kaydetmeyi, yorumlamayı ve arkadaşınızı etiketlemeyi unutmayın!",
+  "cta": "Kaymakli’nin gizemini sizin için nasıl anlatabiliriz? Yorumlara yazın.",
+  "hashtags": [
+    "#keşfet",
+    "#bilgi",
+    "#seyahat",
+    "#doğa"
+  ],
+  "summary": "Kaymakli, Kapadokya’nın 8 katlı yeraltı şehri; tarih, mimari ve gizli tünelleri keşfedin.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Derin Bir Geçit",
+      "text": "Kaymakli, 8 katı ile Kapadokya’nın önemli yeraltı şehirlerinden biridir.",
+      "image_query": "Kaymakli underground city interior",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Kat Sayısı Savaşı",
+      "text": "Hangisi daha fazla kat içeriyor?",
+      "options": [
+        "Kaymakli",
+        "Derinkuyu"
+      ],
+      "image_query": "Kaymakli vs Derinkuyu map"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Bu Akşam Reels!",
+      "text": "Kaymakli’nin gizli tünellerini keşfetmek için Reels’imize göz atın!",
+      "image_query": "Kaymakli underground city night",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "'En derin' ifadesi kesin olmadığı için kaldırıldı ve daha genel bir ifade eklendi."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "extreme_places",
+  "plan_source": "havuz",
+  "plan_topic": "Yeraltı şehirleri",
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Slyronit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:A_circular_door_at_Kaymakli_Underground_City.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Nevit Dilmen ( talk )",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kaymakli_underground_city_9003_Nevit_Enhancer.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Slyronit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Water_trickling_through_the_rocks_at_Kaymakli_Underground_City.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Slyronit",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Water_trickling_through_the_rocks_at_Kaymakli_Underground_City_2.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "MusikAnimal",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Kaymakl%C4%B1_Underground_City_large_room.JPG"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kaymakli_Underground_City"
+  ],
+  "final_caption": "Kapadokya’nın yeraltı harikası Kaymakli sizi bekliyor. Dar tüneller, eski yaşam alanları ve 8 katlı labirent bir arada. Kaydetmeyi, yorumlamayı ve arkadaşınızı etiketlemeyi unutmayın!\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: MusikAnimal, Nevit Dilmen ( talk ), Slyronit (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #keşfet #bilgi #seyahat #doğa",
+  "kind": "post",
+  "time": "20:15",
+  "slot": "20:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}
