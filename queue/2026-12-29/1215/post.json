@@ -1,0 +1,158 @@
+{
+  "topic": "Namib Çölü’ndeki Çöl Bahçeleri",
+  "category": "extreme_places",
+  "cover_headline": "Namib Çölü'nün *gizli* bahçelerini keşfedin",
+  "subtitle": "Sıradışı çöl yaşamı ve doğal harikaları",
+  "cover_image_query": "Namib Desert",
+  "slides": [
+    {
+      "title": "Namib’in sabah sisleri",
+      "text": "Bu soğuk sis, okyanustan gelen nemle oluşur ve çöl bitkilerine yaşam verir.",
+      "image_query": "Namib Desert fog",
+      "source_url": "https://en.wikipedia.org/wiki/Namib_Desert",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Welwitschia mirabilis",
+      "text": "Dünyada tek iki yaprağa sahip bu bitki, çok uzun bir ömür sürebilir ve çölün sembolüdür.",
+      "image_query": "Welwitschia plant",
+      "source_url": "https://en.wikipedia.org/wiki/Welwitschia_mirabilis",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Dev kum tepeleri",
+      "text": "Sossusvlei’deki kırmızı kum tepeleri, rüzgarın şekillendirdiği doğal heykeller gibidir.",
+      "image_query": "Sossusvlei dunes",
+      "source_url": "https://en.wikipedia.org/wiki/Sossusvlei",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Çöl camı (Desert glass)",
+      "text": "Meteor çarpmasıyla oluşan cam, çölün gecelerinde parıldayan bir ayna gibi görünür.",
+      "image_query": "Desert glass Namibia",
+      "source_url": "https://en.wikipedia.org/wiki/Impact_glass",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Namib’in sessiz sakinleri",
+      "text": "Gece avlanan çöl foku ve su toplama becerisi yüksek karınca karıncaları, bu ekosistemi dengeler.",
+      "image_query": "Namib desert wildlife",
+      "source_url": "https://en.wikipedia.org/wiki/Namib_Desert#Fauna",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Kadim kaya resimleri",
+      "text": "Eski röfleler, çölün tarihini taşlarda saklar ve keşfe davet eder.",
+      "image_query": "Namib rock art",
+      "source_url": "https://en.wikipedia.org/wiki/Namib_Desert#Rock_art",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    }
+  ],
+  "caption": "Namib Çölü’nün şaşırtıcı sırlarını öğrenmeye hazır mısınız? Bu çöl, sadece kumdan ibaret değil; sis, dev bitkiler ve antik sanatla dolu. Her kaydırmada çölün farklı bir yüzünü keşfedeceksiniz. Kaydedin, yorum yapın ve arkadaşınızı etiketleyin.",
+  "cta": "Siz hangi çöl harikasını görmek isterdiniz? Yorumlara yazın.",
+  "hashtags": [
+    "#keşfet",
+    "#doğa",
+    "#bilgi",
+    "#travel"
+  ],
+  "summary": "Namib Çölü, sisli sabahları, uzun ömürlü bitkileri ve antik resimleriyle doğanın gizli bahçesi.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Biliyor muydunuz?",
+      "text": "Namib Çölü, dünyanın en eski çöllerinden biri olarak kabul edilir ve hâlâ büyüyen bir ekosisteme sahiptir.",
+      "image_query": "Namib Desert aerial",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Sizce hangisi daha etkileyici?",
+      "text": "Sossusvlei’nin kırmızı kumları mı yoksa Welwitschia’nin uzun ömür mü?",
+      "options": [
+        "Kumlar",
+        "Bitki"
+      ],
+      "image_query": "Sossusvlei dunes"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Bu akşam Reels’imizde",
+      "text": "Namib’in gizli bahçelerini keşfederken sizi sürpriz bir detay bekliyor!",
+      "image_query": "Namib desert night sky",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "Slide 2'de kesin olmayan \"binlerce yıl\" ifadesi kaldırıldı ve \"çok uzun bir ömür sürebilir\" olarak güncellendi",
+    "Slide 6'da \"Binlerce yıl öncesine ait\" ifadesi kaldırıldı, \"Eski\" şeklinde yeniden yazıldı"
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "extreme_places",
+  "plan_source": "havuz",
+  "plan_topic": "Çöller ve vahalar",
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Giles Laurent",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:084_Sun_setting_in_the_Namib_desert_Photo_by_Giles_Laurent.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Hp.Baumeler",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Desert_Fog_in_Namib_Desert_(2010).jpg"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "lnitsyk",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/houseplant-potted-plant-decor-7367379/"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Daniel Kraft",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sossusvlei_Dune_Rippled_cropped.jpg"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JPL",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/PIA03711"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Diego Delso",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Puesta_de_sol,_desierto_de_Namib,_Namibia,_2018-08-05,_DD_84-90_PAN.jpg"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JSC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/sts072-738-036"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Impact_glass",
+    "https://en.wikipedia.org/wiki/Namib_Desert",
+    "https://en.wikipedia.org/wiki/Namib_Desert#Fauna",
+    "https://en.wikipedia.org/wiki/Namib_Desert#Rock_art",
+    "https://en.wikipedia.org/wiki/Sossusvlei",
+    "https://en.wikipedia.org/wiki/Welwitschia_mirabilis"
+  ],
+  "final_caption": "Namib Çölü’nün şaşırtıcı sırlarını öğrenmeye hazır mısınız? Bu çöl, sadece kumdan ibaret değil; sis, dev bitkiler ve antik sanatla dolu. Her kaydırmada çölün farklı bir yüzünü keşfedeceksiniz. Kaydedin, yorum yapın ve arkadaşınızı etiketleyin.\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: NASA, Pixabay, Daniel Kraft, Diego Delso, Giles Laurent, Hp.Baumeler (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #keşfet #doğa #bilgi #travel",
+  "kind": "post",
+  "time": "12:15",
+  "slot": "12:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

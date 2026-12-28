@@ -302,5 +302,19 @@
     "category": "extreme_places",
     "format": "reel",
     "opening": "Kapadokya’nın yeraltı harikası Kaymakli sizi bekliyor."
+  },
+  {
+    "date": "2026-12-29",
+    "topic": "Namib Çölü’ndeki Çöl Bahçeleri",
+    "category": "extreme_places",
+    "format": "carousel",
+    "opening": "Namib Çölü’nün şaşırtıcı sırlarını öğrenmeye hazır mısınız?"
+  },
+  {
+    "date": "2026-12-29",
+    "topic": "Çanakkale 1915 Köprüsü",
+    "category": "listicle",
+    "format": "reel",
+    "opening": "Türkiye'nin yeni gururu: Çanakkale 1915 Köprüsü!"
   }
 ]

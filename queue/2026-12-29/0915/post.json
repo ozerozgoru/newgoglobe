@@ -1,0 +1,22 @@
+{
+  "kind": "story",
+  "time": "09:15",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:15",
+    "type": "bilgi",
+    "title": "Biliyor muydunuz?",
+    "text": "Köprünün ana kabloları, bir uçakta taşıyabileceğiniz kadar uzun çelik tellerden oluşur.",
+    "image_query": "Çanakkale Bridge cable length",
+    "options": []
+  },
+  "credit": {
+    "provider": "Wikimedia Commons",
+    "photographer": "Kızıldeniz",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:1915_%C3%87anakkale_Bridge.jpg"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Çanakkale 1915 Köprüsü"
+}

@@ -1,0 +1,25 @@
+{
+  "kind": "story",
+  "time": "16:15",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "16:15",
+    "type": "etkilesim",
+    "title": "Sizce en etkileyici özellik?",
+    "text": "Köprünün hangi özelliği sizi daha çok büyülüyor?",
+    "options": [
+      "Ana açıklık uzunluğu",
+      "Mühendislik tasarımı"
+    ],
+    "image_query": "Çanakkale Bridge overview"
+  },
+  "credit": {
+    "provider": "Wikimedia Commons",
+    "photographer": "Homonihilis",
+    "license": "CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:%C3%87anakkale_1915_Bridge_construction_June_2021_2.jpg"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Çanakkale 1915 Köprüsü"
+}

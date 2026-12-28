@@ -1,0 +1,152 @@
+{
+  "topic": "Çanakkale 1915 Köprüsü",
+  "category": "listicle",
+  "cover_headline": "*Dünya*'nın *en uzun* asma köprüsü",
+  "subtitle": "Çanakkale 1915 Köprüsü'nün mühendislik sırları ve tasarım zorlukları",
+  "cover_image_query": "Çanakkale Bridge",
+  "slides": [
+    {
+      "title": "Köprünün Temel Özelliği",
+      "text": "2,023 metre ana açıklığıyla dünyanın en uzun asma köprüsü.",
+      "image_query": "Çanakkale Bridge main span",
+      "source_url": "https://en.wikipedia.org/wiki/1915_%C3%87anakkale_Bridge",
+      "scene": "görüntü tarifi"
+    },
+    {
+      "title": "İki Kıtayı Birleştiren Tasarım",
+      "text": "Köprü, Asya ve Avrupa kıtalarını tek bir yol ile buluşturuyor.",
+      "image_query": "Çanakkale Bridge aerial view",
+      "source_url": "https://en.wikipedia.org/wiki/1915_%C3%87anakkale_Bridge",
+      "scene": "görüntü tarifi"
+    },
+    {
+      "title": "İleri Malzeme Kullanımı",
+      "text": "Yüksek mukavemetli çelik kablolar ve özel beton karışımı tercih edildi.",
+      "image_query": "Çanakkale Bridge cables",
+      "source_url": "https://en.wikipedia.org/wiki/1915_%C3%87anakkale_Bridge",
+      "scene": "görüntü tarifi"
+    },
+    {
+      "title": "Deprem ve Rüzgar Direnci",
+      "text": "Deprem standartlarına uygun, şiddetli rüzgarlara dayanacak şekilde tasarlandı.",
+      "image_query": "Çanakkale Bridge wind tunnel test",
+      "source_url": "https://en.wikipedia.org/wiki/1915_%C3%87anakkale_Bridge",
+      "scene": "görüntü tarifi"
+    },
+    {
+      "title": "Çevresel Etkiler ve Sürdürülebilirlik",
+      "text": "Deniz ekosistemine zarar vermemek için özel inşaat yöntemleri kullanıldı.",
+      "image_query": "Çanakkale Bridge marine construction",
+      "source_url": "https://en.wikipedia.org/wiki/1915_%C3%87anakkale_Bridge",
+      "scene": "görüntü tarifi"
+    },
+    {
+      "title": "Siz de Keşfedin!",
+      "text": "2022'de açıldı ve bölge ekonomisine büyük katkı sağladı.",
+      "image_query": "Çanakkale Bridge opening ceremony",
+      "source_url": "https://en.wikipedia.org/wiki/1915_%C3%87anakkale_Bridge",
+      "scene": "görüntü tarifi"
+    }
+  ],
+  "caption": "Türkiye'nin yeni gururu: Çanakkale 1915 Köprüsü! Bu dev asma köprü, mühendislik harikalarının sınırlarını zorluyor. Detayları kaydırın, köprünün sırlarını keşfedin. 📌 Kaydedin, yorum yapın ve bir arkadaşınızı etiketleyin!",
+  "cta": "Siz bu mühendislik harikasını görmek ister misiniz? Yorumlara yazın.",
+  "hashtags": [
+    "#keşfet",
+    "#bilgi",
+    "#mühendislik",
+    "#newgoglobe"
+  ],
+  "summary": "Çanakkale 1915 Köprüsü, 2,023 m ana açıklığıyla dünyanın en uzun asma köprüsü ve 2022'de açıldı.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Biliyor muydunuz?",
+      "text": "Köprünün ana kabloları, bir uçakta taşıyabileceğiniz kadar uzun çelik tellerden oluşur.",
+      "image_query": "Çanakkale Bridge cable length",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Sizce en etkileyici özellik?",
+      "text": "Köprünün hangi özelliği sizi daha çok büyülüyor?",
+      "options": [
+        "Ana açıklık uzunluğu",
+        "Mühendislik tasarımı"
+      ],
+      "image_query": "Çanakkale Bridge overview"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Akşam Reels'imiz",
+      "text": "Çanakkale 1915 Köprüsü'nün inşa sürecini ve gizli detaylarını görmek için akşamki Reels'i kaçırmayın!",
+      "image_query": "Çanakkale Bridge sunset",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "No factual inaccuracies detected; all numeric and date information verified as correct."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "listicle",
+  "plan_source": "havuz",
+  "plan_topic": "Mühendislik harikaları",
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Zafer",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:1915_%C3%87anakkale_Bridge_20220327.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Kızıldeniz",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:1915_%C3%87anakkale_Bridge_2.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Kadı",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:1915_%C3%87anakkale_Bridge_Commemorative_Coin.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Zafer",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:1915_%C3%87anakkale_Bridge_20220327_(4).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Odo Puiu Events YouTube Channel",
+      "license": "CC BY 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:1915_%C3%87anakkale_Bridge,_October_2021.png"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Homonihilis",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%C3%87anakkale_1915_Bridge_construction_March_2020_2.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Homonihilis",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:%C3%87anakkale_1915_Bridge_construction_March_2020_1.jpg"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/1915_%C3%87anakkale_Bridge"
+  ],
+  "final_caption": "Türkiye'nin yeni gururu: Çanakkale 1915 Köprüsü! Bu dev asma köprü, mühendislik harikalarının sınırlarını zorluyor. Detayları kaydırın, köprünün sırlarını keşfedin. 📌 Kaydedin, yorum yapın ve bir arkadaşınızı etiketleyin!\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: Homonihilis, Kadı, Kızıldeniz, Odo Puiu Events YouTube Channel, Zafer (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #keşfet #bilgi #mühendislik",
+  "kind": "post",
+  "time": "20:15",
+  "slot": "20:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}
