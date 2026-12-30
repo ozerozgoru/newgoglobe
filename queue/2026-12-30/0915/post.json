@@ -1,0 +1,22 @@
+{
+  "kind": "story",
+  "time": "09:15",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:15",
+    "type": "bilgi",
+    "title": "Biliyor muydunuz?",
+    "text": "Mjøstårnet, 18 katlı ve 85 metre yüksekliğinde, ahşap bir gökdelen.",
+    "image_query": "Mjøstårnet height",
+    "options": []
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "Icsilviu",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/people-men-workers-machinery-5088069/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Mjøstårnet – Rekor Kıran Ahşap Gökdelen"
+}

@@ -316,5 +316,19 @@
     "category": "listicle",
     "format": "reel",
     "opening": "Türkiye'nin yeni gururu: Çanakkale 1915 Köprüsü!"
+  },
+  {
+    "date": "2026-12-30",
+    "topic": "Kamerun Dağ Gorili Koruma Başarısı",
+    "category": "good_news",
+    "format": "carousel",
+    "opening": "Kamerun’da dağ gorilleri yeniden umut buluyor."
+  },
+  {
+    "date": "2026-12-30",
+    "topic": "Mjøstårnet – Rekor Kıran Ahşap Gökdelen",
+    "category": "listicle",
+    "format": "reel",
+    "opening": "Ahşapta yeni bir döneme tanık olmaya hazır mısınız?"
   }
 ]

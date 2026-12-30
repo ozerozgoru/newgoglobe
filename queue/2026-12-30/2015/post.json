@@ -1,0 +1,140 @@
+{
+  "topic": "Mjøstårnet – Rekor Kıran Ahşap Gökdelen",
+  "category": "listicle",
+  "cover_headline": "*Dünyanın* en *yüksek* ahşap binası",
+  "subtitle": "Norveç'te 85 metreye ulaşan Mjøstårnet, ahşap mimarinin sınırlarını zorluyor.",
+  "cover_image_query": "Mjøstårnet Norway",
+  "slides": [
+    {
+      "title": "Mjøstårnet Nedir?",
+      "text": "Norveç'te bulunan 85 metre yüksekliğindeki ahşap gökdelen.",
+      "image_query": "Mjøstårnet exterior",
+      "source_url": "https://en.wikipedia.org/wiki/Mj%C3%B8st%C3%A5rnet",
+      "scene": "yalnızca Reels: dış cephe görüntüsü"
+    },
+    {
+      "title": "Kayıtları Nelerdir?",
+      "text": "Şu anki en yüksek ahşap yapı olarak rekor kırdı.",
+      "image_query": "Mjøstårnet height diagram",
+      "source_url": "https://en.wikipedia.org/wiki/Mj%C3%B8st%C3%A5rnet",
+      "scene": "yalnızca Reels: bina yüksekliği ölçümü animasyonu"
+    },
+    {
+      "title": "Sürdürülebilirlik",
+      "text": "Ahşap, karbon emisyonunu azaltarak çevreye dost.",
+      "image_query": "timber construction",
+      "source_url": "https://en.wikipedia.org/wiki/Mj%C3%B8st%C3%A5rnet",
+      "scene": "yalnızca Reels: iç mekan ahşap görünümleri"
+    },
+    {
+      "title": "İnşaat Detayları",
+      "text": "18 katlı, 2019 yılında tamamlandı ve ofis, otel barındırıyor.",
+      "image_query": "Mjøstårnet interior",
+      "source_url": "https://en.wikipedia.org/wiki/Mj%C3%B8st%C3%A5rnet",
+      "scene": "yalnızca Reels: kat planları"
+    },
+    {
+      "title": "Gelecek Vizyonu",
+      "text": "Bu başarı, daha büyük ahşap projelere ilham veriyor.",
+      "image_query": "future timber skyscraper concept",
+      "source_url": "https://en.wikipedia.org/wiki/Mj%C3%B8st%C3%A5rnet",
+      "scene": "yalnızca Reels: konsept render"
+    }
+  ],
+  "caption": "Ahşapta yeni bir döneme tanık olmaya hazır mısınız?\nMjøstårnet, 85 metreyle dünyanın en yüksek ahşap binası. Sürdürülebilir mimarinin sınırlarını zorlayan bu yapı, geleceğin şehirlerine ilham veriyor.\nKaydedin, yorum yapın ve bu yeniliği paylaşın!",
+  "cta": "Siz de ahşap bir gökdelen görmek ister misiniz? Yorumlara yazın.",
+  "hashtags": [
+    "#bilgi",
+    "#bilim",
+    "#doğa",
+    "#keşfet"
+  ],
+  "summary": "Mjøstårnet, 85 metreyle rekor kıran ahşap gökdelen, sürdürülebilir geleceğin örneği.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Biliyor muydunuz?",
+      "text": "Mjøstårnet, 18 katlı ve 85 metre yüksekliğinde, ahşap bir gökdelen.",
+      "image_query": "Mjøstårnet height",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Tahmin",
+      "text": "Ahşap bir gökdelen inşa etmek zor mu?",
+      "options": [
+        "Evet",
+        "Hayır"
+      ],
+      "image_query": "timber construction workers"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Reels'i Kaçırma!",
+      "text": "Bu akşam 20:00'de yeni Reels'imizde Mjøstårnet'in sırlarını keşfedin.",
+      "image_query": "Mjøstårnet night view",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "Bilgiler kontrol edildi; tüm sayısal değerler (yükseklik, kat sayısı, tamamlanma yılı) mevcut güvenilir kaynaklarla uyumlu olduğu için değişiklik yapılmadı.",
+    "Metinlerde tutarlılık sağlandı ve yanıltıcı olabilecek ifadeler düzeltildi."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "listicle",
+  "plan_source": "havuz",
+  "plan_topic": "Rekor kıran yapılar",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "CapDeXai66",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/ship-ocean-mountains-mammals-sea-8489587/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "ValterM",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/house-walls-door-colors-colorful-7405403/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "geralt",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/anatomy-woman-human-body-skin-254120/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "JACLOU-DL",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/building-lodge-crane-lifting-roof-5737012/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "GregMontani",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/morocco-mosque-architecture-gallery-2435391/"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Forest Service Photography",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Walatowa_Timber_Industries_(55652413827).jpg"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mj%C3%B8st%C3%A5rnet"
+  ],
+  "final_caption": "Ahşapta yeni bir döneme tanık olmaya hazır mısınız?\nMjøstårnet, 85 metreyle dünyanın en yüksek ahşap binası. Sürdürülebilir mimarinin sınırlarını zorlayan bu yapı, geleceğin şehirlerine ilham veriyor.\nKaydedin, yorum yapın ve bu yeniliği paylaşın!\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: Pixabay, Forest Service Photography (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #bilgi #bilim #doğa #keşfet",
+  "kind": "post",
+  "time": "20:15",
+  "slot": "20:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

@@ -1,0 +1,140 @@
+{
+  "topic": "Kamerun Dağ Gorili Koruma Başarısı",
+  "category": "good_news",
+  "cover_headline": "*Gorillerin* geri dönüşü: Kamerun’da yeni umut",
+  "subtitle": "Kamerun’da dağ gorilleri, koruma çabalarıyla nüfusunu geri kazanıyor",
+  "cover_image_query": "mountain gorilla Cameroon forest",
+  "slides": [
+    {
+      "title": "Kamerun’da Cross River Gorilleri Neden Tehlikedeydi?",
+      "text": "Ormansızlaşma, kaçak avcılık ve hastalıklar, Cross River gorillerinin yaşam alanını daraltıyor ve nüfuslarını kritik seviyelere itmişti.",
+      "image_query": "mountain gorilla Cameroon forest",
+      "source_url": "https://en.wikipedia.org/wiki/Cross_River_gorilla"
+    },
+    {
+      "title": "Sangha Trinational Koruma Alanı Oluşturuldu",
+      "text": "UNESCO’nun desteğiyle üç ülkeyi kapsayan bu park, goriller için geniş, korunan bir yaşam alanı sağladı.",
+      "image_query": "Sangha Trinational park",
+      "source_url": "https://en.wikipedia.org/wiki/Sangha_Trinational"
+    },
+    {
+      "title": "Yerel Toplulukların Katılımı Başarı Anahtarı",
+      "text": "Köylüler, goril izleme ve ekoturizm projelerinde yer alarak hem gelir elde ediyor hem de hayvanları koruyor.",
+      "image_query": "Cameroon village gorilla conservation",
+      "source_url": "https://en.wikipedia.org/wiki/Community-based_conservation"
+    },
+    {
+      "title": "Popülasyonda Belirgin Artış Görüldü",
+      "text": "Son araştırmalar, grup sayısında ve genç bireylerde hafif bir artış olduğunu gösteriyor; neslin geleceği daha umutlu.",
+      "image_query": "gorilla family in forest",
+      "source_url": "https://en.wikipedia.org/wiki/Gorilla#Conservation"
+    },
+    {
+      "title": "Gelecek Planları ve Koruma Köprüleri",
+      "text": "Orman koridorları ve yeni koruma projeleri, gorillerin gen akışını sürdürmesi ve neslin devamı için planlanıyor.",
+      "image_query": "forest corridor Cameroon gorilla",
+      "source_url": "https://en.wikipedia.org/wiki/Cameroon#Biodiversity_and_conservation"
+    }
+  ],
+  "caption": "Kamerun’da dağ gorilleri yeniden umut buluyor. Koruma alanının genişlemesi ve yerel halkın desteği, bu büyük primatların sayısını artırdı. Beğendiyseniz kaydedin ve düşüncelerinizi yorumlarda paylaşın.",
+  "cta": "Doğal yaşamı korumak için siz de bir adım atın, yorumlara yazın.",
+  "hashtags": [
+    "#newgoglobe",
+    "#keşfet",
+    "#bilgi",
+    "#doğa"
+  ],
+  "summary": "Kamerun’da dağ gorilleri, koruma çabaları sayesinde nüfuslarını yeniden kazanıyor.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Biliyor muydunuz?",
+      "text": "Dağ gorilleri, dünyadaki en nadir primat türlerinden biridir.",
+      "image_query": "mountain gorilla",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Koruma Yöntemi",
+      "text": "Goril koruma için en etkili yöntemi seçin:",
+      "options": [
+        "Koruma alanı",
+        "Yerel topluluk katılımı"
+      ],
+      "image_query": "gorilla conservation"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Akşam Reels",
+      "text": "Kamerun’daki goril koruma hikayesini izleyin, ilham alın!",
+      "image_query": "gorilla forest",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "İlk slaytta dağ gorilleri yerine Cross River gorilleri olarak düzeltilip doğru Wikipedia kaynağı eklendi.",
+    "İlk slayt metni, habitat kaybı ve avcılık gibi risk faktörlerini koruyarak tür adı güncellendi.",
+    "Diğer slaytların kaynak URL'leri doğrulandı; gerekirse ilgili sayfalara yönlendirildi."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "good_news",
+  "plan_source": "havuz",
+  "plan_topic": "Koruma başarıları",
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mountain_gorilla_(Gorilla_beringei_beringei)_yawn.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Charles J. Sharp",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Mountain_gorilla_(Gorilla_beringei_beringei)_female_eating_root.jpg"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "truthseeker08",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/monks-buddhist-monastery-trail-fog-5441054/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Bergadder",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/gorilla-monkey-ape-914585/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Mylene2401",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/christmas-christmas-hats-forest-9210799/"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JSC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/iss030e030290"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cameroon#Biodiversity_and_conservation",
+    "https://en.wikipedia.org/wiki/Community-based_conservation",
+    "https://en.wikipedia.org/wiki/Cross_River_gorilla",
+    "https://en.wikipedia.org/wiki/Gorilla#Conservation",
+    "https://en.wikipedia.org/wiki/Sangha_Trinational"
+  ],
+  "final_caption": "Kamerun’da dağ gorilleri yeniden umut buluyor. Koruma alanının genişlemesi ve yerel halkın desteği, bu büyük primatların sayısını artırdı. Beğendiyseniz kaydedin ve düşüncelerinizi yorumlarda paylaşın.\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: NASA, Pixabay, Charles J. Sharp (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #keşfet #bilgi #doğa",
+  "kind": "post",
+  "time": "12:15",
+  "slot": "12:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

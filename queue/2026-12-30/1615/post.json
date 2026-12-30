@@ -1,0 +1,25 @@
+{
+  "kind": "story",
+  "time": "16:15",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "16:15",
+    "type": "etkilesim",
+    "title": "Tahmin",
+    "text": "Ahşap bir gökdelen inşa etmek zor mu?",
+    "options": [
+      "Evet",
+      "Hayır"
+    ],
+    "image_query": "timber construction workers"
+  },
+  "credit": {
+    "provider": "Wikimedia Commons",
+    "photographer": "Adam Jones from Kelowna, BC, Canada",
+    "license": "CC BY-SA 2.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Construction_Workers_against_Mud-and-Timber_Facade_-_Tashkent_-_Uzbekistan_(7466985120).jpg"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Mjøstårnet – Rekor Kıran Ahşap Gökdelen"
+}
