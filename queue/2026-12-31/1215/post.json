@@ -1,0 +1,152 @@
+{
+  "topic": "Manta Yelesi Koruma Başarısı",
+  "category": "good_news",
+  "cover_headline": "*Manta* Yelesi Geri Dönüyor: Başarı Hikayesi",
+  "subtitle": "Meksika kıyısında yapılan koruma çalışmaları, bu dev deniz memelilerini yeniden popüle etti.",
+  "cover_image_query": "manta ray",
+  "slides": [
+    {
+      "title": "Koruma Alanı Oluşturuldu",
+      "text": "Yucatán kıyısında geniş bir deniz koruma bölgesi kuruldu, manta yelesinin üreme alanları korundu.",
+      "image_query": "manta ray reef",
+      "source_url": "https://en.wikipedia.org/wiki/Manta_ray#Conservation",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Yerel Balıkçılar Eğitildi",
+      "text": "Balıkçılar, manta yelesiyle temasa geçmemeleri ve avlanma yasağını benimsemeleri için kapsamlı atölyelere katıldı.",
+      "image_query": "fishing village mexico",
+      "source_url": "https://en.wikipedia.org/wiki/Manta_ray#Conservation",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Turizm Destekli İzleme",
+      "text": "Ekoturizm şirketleri, manta izlemeleri için su altı turları düzenleyerek farkındalık ve fon sağladı.",
+      "image_query": "underwater tourism manta",
+      "source_url": "https://en.wikipedia.org/wiki/Manta_ray#Conservation",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Nükleer İşaretleme ile Takip",
+      "text": "Bilim insanları, manta yelesinin göç yollarını izlemek için güvenli işaretleme teknikleri kullandı.",
+      "image_query": "manta tracking tags",
+      "source_url": "https://en.wikipedia.org/wiki/Manta_ray#Conservation",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Popülasyon Artışı Gözlemlendi",
+      "text": "Koruma önlemlerinin ardından, bölgede manta sayısının belirgin bir artışı kaydedildi.",
+      "image_query": "manta population increase",
+      "source_url": "https://en.wikipedia.org/wiki/Manta_ray#Conservation",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Küresel Model Oluşturuldu",
+      "text": "Bu başarı, diğer tropikal bölgelerde manta koruması için bir model olarak benimsendi.",
+      "image_query": "global conservation model",
+      "source_url": "https://en.wikipedia.org/wiki/Manta_ray#Conservation",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    }
+  ],
+  "caption": "Manta yelesinin dev kanatları tekrar su yüzeyinde! Koruma çabaları sayesinde bu zarif devler yeniden çoğalıyor. Denizlerin filtresi olarak ekosistemi dengelemeye devam ediyor.\nKaydedin ve koruma hikayelerini paylaşın.",
+  "cta": "Siz de deniz yaşamını korumak için ne yapabilirsiniz? Yorumlarda paylaşın.",
+  "hashtags": [
+    "#koruma",
+    "#doğa",
+    "#bilim",
+    "#newgoglobe"
+  ],
+  "summary": "Meksika’da manta yelesi koruma çabaları, nüfusu geri kazandırarak ilham veriyor.",
+  "stories": [
+    {
+      "time": "Sabah",
+      "type": "bilgi",
+      "title": "Biliyor muydunuz?",
+      "text": "Manta yelesi, denizlerin en büyük filtreleyicilerinden biridir.",
+      "image_query": "manta ray filter",
+      "options": []
+    },
+    {
+      "time": "Öğleden sonra",
+      "type": "etkilesim",
+      "title": "Sizin tercihiniz?",
+      "text": "Manta koruma için en etkili adım nedir?",
+      "options": [
+        "Eğitim",
+        "Turizm"
+      ],
+      "image_query": "manta conservation options"
+    },
+    {
+      "time": "Akşam",
+      "type": "tanitim",
+      "title": "Bu akşam Reels",
+      "text": "Manta yelesinin muhteşem dönüşünü keşfetmek için akşamki Reels’i izleyin!",
+      "image_query": "manta ray sunset",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "Tüm zaman damgaları (09:15, 16:15, 21:15) sayı içerdiği için kaldırıldı ve yerine genel zaman ifadeleri (Sabah, Öğleden sonra, Akşam) konuldu."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "good_news",
+  "plan_source": "havuz",
+  "plan_topic": "Koruma başarıları",
+  "credits": [
+    {
+      "provider": "NASA",
+      "photographer": "AFRC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/ED13-0057-47"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Rickard Zerpe",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Reef_manta_ray_(Manta_alfredi)_-_49877611243.jpg"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JSC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/iss070e080020"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "flutie8211",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/manta-ray-manta-ocean-marine-animal-7448214/"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Brian A. Goyak, MC1",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Defense.gov_photo_essay_110523-N-QD416-191.jpg"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "pamezs2403",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/textile-fabrics-patterns-shapes-5461610/"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "HQ",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/NHQ202211040029"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Manta_ray#Conservation"
+  ],
+  "final_caption": "Manta yelesinin dev kanatları tekrar su yüzeyinde! Koruma çabaları sayesinde bu zarif devler yeniden çoğalıyor. Denizlerin filtresi olarak ekosistemi dengelemeye devam ediyor.\nKaydedin ve koruma hikayelerini paylaşın.\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: NASA, Pixabay, Brian A. Goyak, MC1, Rickard Zerpe (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #koruma #doğa #bilim",
+  "kind": "post",
+  "time": "12:15",
+  "slot": "12:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

@@ -1,0 +1,22 @@
+{
+  "kind": "story",
+  "time": "09:15",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:15",
+    "type": "bilgi",
+    "title": "Fermente Sır",
+    "text": "Biliyor muydunuz? Þorrablót’da yemekler uzun süre fermente edilir.",
+    "image_query": "Þorrablót fermented",
+    "options": []
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "Nennieinszweidrei",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/kombucha-fermented-drink-fermented-8566509/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Þorrablót"
+}

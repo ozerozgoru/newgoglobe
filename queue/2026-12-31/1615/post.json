@@ -1,0 +1,25 @@
+{
+  "kind": "story",
+  "time": "16:15",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "16:15",
+    "type": "etkilesim",
+    "title": "En Merak Edilen Yemek?",
+    "text": "Hangi fermente lezzet sizi daha çok cezbediyor?",
+    "options": [
+      "Blanda",
+      "Hákarl"
+    ],
+    "image_query": "Iceland traditional food"
+  },
+  "credit": {
+    "provider": "Wikimedia Commons",
+    "photographer": "TommyBee",
+    "license": "Public domain",
+    "url": "https://commons.wikimedia.org/wiki/File:TraditionalIcelandicCod.JPG"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Þorrablót"
+}

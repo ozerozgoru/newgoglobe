@@ -1,0 +1,127 @@
+{
+  "topic": "Þorrablót",
+  "category": "listicle",
+  "cover_headline": "*Þorrablót* Kış Şenliği: İzlanda’da Lezzet Macerası",
+  "subtitle": "Kışın en soğuk günlerinde İzlanda’nın geleneksel ziyafeti nasıl kutlanıyor?",
+  "cover_image_query": "Þorrablót Iceland",
+  "slides": [
+    {
+      "title": "Köklü Tarih",
+      "text": "Þorrablót, köylüler tarafından kutlanmaya başladı.",
+      "image_query": "Þorrablót feast",
+      "source_url": "https://en.wikipedia.org/wiki/Þorrablót",
+      "scene": "Reels: geleneksel kış kutlaması görüntüsü"
+    },
+    {
+      "title": "Fermente Lezzetler",
+      "text": "Blanda, hákarl ve svið gibi fermente yemekler sunulur.",
+      "image_query": "Iceland fermented food",
+      "source_url": "https://en.wikipedia.org/wiki/Þorrablót",
+      "scene": "Reels: fermente yemek tabakları"
+    },
+    {
+      "title": "Şarkı ve Dans",
+      "text": "Katılımcılar eski şarkılar söyler, halk dansları yapar.",
+      "image_query": "Iceland traditional dance",
+      "source_url": "https://en.wikipedia.org/wiki/Þorrablót",
+      "scene": "Reels: grup dansı"
+    },
+    {
+      "title": "Modern Dokunuş",
+      "text": "Bugün gençler bu geleneği partilerle birleştiriyor.",
+      "image_query": "Iceland modern party",
+      "source_url": "https://en.wikipedia.org/wiki/Þorrablót",
+      "scene": "Reels: gençler kutlama"
+    }
+  ],
+  "caption": "Kışın soğuğunda bile kalpler ısınır! İzlanda’nın Þorrablót şenliği, fermente lezzetler ve eski şarkılarla dolu. Kaydedin, yorum yapın ve bu eşsiz geleneği keşfeden bir arkadaşınızı etiketleyin.",
+  "cta": "Siz de bu lezzetleri denemek ister misiniz? Yorumlara yazın.",
+  "hashtags": [
+    "#keşfet",
+    "#bilgi",
+    "#seyahat",
+    "#ilginçbilgiler"
+  ],
+  "summary": "Þorrablót, İzlanda’nın kış şenliği, fermente lezzetler ve eski şarkılarla dolu bir kutlama.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Fermente Sır",
+      "text": "Biliyor muydunuz? Þorrablót’da yemekler uzun süre fermente edilir.",
+      "image_query": "Þorrablót fermented",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "En Merak Edilen Yemek?",
+      "text": "Hangi fermente lezzet sizi daha çok cezbediyor?",
+      "options": [
+        "Blanda",
+        "Hákarl"
+      ],
+      "image_query": "Iceland traditional food"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Bu Akşam Reels",
+      "text": "Kışın büyüsünü izlemek için akşam Reels’imizi kaçırmayın!",
+      "image_query": "Iceland winter celebration",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "Removed specific fermentation duration (6 ay) from story 1 text.",
+    "Removed specific broadcast time (20:00) from story 3 text."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "listicle",
+  "plan_source": "havuz",
+  "plan_topic": "Şaşırtıcı gelenekler",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "nicos_fotowelt",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/iceland-landscape-water-heaven-sun-5104369/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "bibinjosephkuriankuri",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/indian-culture-onam-king-mahabali-10350309/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "nicolasjaegergaard",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/waterfall-adventure-travel-7087571/"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Thayne Tuason, user name: Biscuitroot",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Red_Vest_Elders_Dancing_Feet.jpg"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "adege",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/waterfall-nature-iceland-landscape-7929685/"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Þorrablót"
+  ],
+  "final_caption": "Kışın soğuğunda bile kalpler ısınır! İzlanda’nın Þorrablót şenliği, fermente lezzetler ve eski şarkılarla dolu. Kaydedin, yorum yapın ve bu eşsiz geleneği keşfeden bir arkadaşınızı etiketleyin.\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: Pixabay, Thayne Tuason, user name: Biscuitroot (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #keşfet #bilgi #seyahat #ilginçbilgiler",
+  "kind": "post",
+  "time": "20:15",
+  "slot": "20:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

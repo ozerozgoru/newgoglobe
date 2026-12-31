@@ -330,5 +330,19 @@
     "category": "listicle",
     "format": "reel",
     "opening": "Ahşapta yeni bir döneme tanık olmaya hazır mısınız?"
+  },
+  {
+    "date": "2026-12-31",
+    "topic": "Manta Yelesi Koruma Başarısı",
+    "category": "good_news",
+    "format": "carousel",
+    "opening": "Manta yelesinin dev kanatları tekrar su yüzeyinde!"
+  },
+  {
+    "date": "2026-12-31",
+    "topic": "Þorrablót",
+    "category": "listicle",
+    "format": "reel",
+    "opening": "Kışın soğuğunda bile kalpler ısınır!"
   }
 ]
