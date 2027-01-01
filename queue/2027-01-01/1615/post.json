@@ -1,0 +1,25 @@
+{
+  "kind": "story",
+  "time": "16:15",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "16:15",
+    "type": "etkilesim",
+    "title": "Tercih?",
+    "text": "Hangisi daha etkileyici?",
+    "options": [
+      "Iguazu",
+      "Victoria"
+    ],
+    "image_query": "waterfall comparison"
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "Chasing_Endless_Horizons",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/waterfall-cave-long-exposure-nature-10520849/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Iguazu vs Victoria Şelaleleri"
+}

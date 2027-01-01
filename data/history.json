@@ -344,5 +344,19 @@
     "category": "listicle",
     "format": "reel",
     "opening": "Kışın soğuğunda bile kalpler ısınır!"
+  },
+  {
+    "date": "2027-01-01",
+    "topic": "Nushabad Yeraltı Şehri",
+    "category": "extreme_places",
+    "format": "carousel",
+    "opening": "Yeraltı labirentlerini keşfetmeye hazır mısınız?"
+  },
+  {
+    "date": "2027-01-01",
+    "topic": "Iguazu vs Victoria Şelaleleri",
+    "category": "comparison",
+    "format": "reel",
+    "opening": "İki kıta, iki dev şelale, tek bir karşılaştırma!"
   }
 ]

@@ -1,0 +1,22 @@
+{
+  "kind": "story",
+  "time": "09:15",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:15",
+    "type": "bilgi",
+    "title": "Biliyor muydunuz?",
+    "text": "Iguazu, dünyanın en geniş şelale sistemlerinden biridir.",
+    "image_query": "Iguazu aerial",
+    "options": []
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "ahmetyuksek",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/winter-forest-snow-covered-path-10600723/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Iguazu vs Victoria Şelaleleri"
+}

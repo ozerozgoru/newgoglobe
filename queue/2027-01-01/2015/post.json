@@ -1,0 +1,153 @@
+{
+  "topic": "Iguazu vs Victoria Şelaleleri",
+  "category": "comparison",
+  "cover_headline": "*Iguazu* vs *Victoria*: Şelale Şöleni",
+  "subtitle": "Güney Amerika’nın iki devasa şelalesinin farklarını keşfedin",
+  "cover_image_query": "Iguazu Falls",
+  "slides": [
+    {
+      "title": "Yükseklik",
+      "text": "Iguazu daha alçak bir profil sunarken, Victoria daha dik bir perde oluşturur.",
+      "image_query": "Iguazu Falls",
+      "source_url": "https://en.wikipedia.org/wiki/Iguazu_Falls",
+      "scene": "yalnızca Reels: Iguazu şelalesinin yüksek açıdan görüntüsü"
+    },
+    {
+      "title": "Genişlik",
+      "text": "Iguazu uzun bir kıyı boyunca yayılır; Victoria ise daha dar ama devasa bir perdeyle etkileyici.",
+      "image_query": "Victoria Falls",
+      "source_url": "https://en.wikipedia.org/wiki/Victoria_Falls",
+      "scene": "yalnızca Reels: Victoria şelalesinin geniş manzarası"
+    },
+    {
+      "title": "Su Debisi",
+      "text": "Her iki şelale de devasa su akışı sağlar; akış miktarları mevsimsel olarak değişir ve her iki şelale de dünyanın en yüksek debili şelaleleri arasında yer alır.",
+      "image_query": "Victoria Falls water flow",
+      "source_url": "https://en.wikipedia.org/wiki/Victoria_Falls",
+      "scene": "yalnızca Reels: yoğun su akışının yakın çekimi"
+    },
+    {
+      "title": "Çevre",
+      "text": "Iguazu tropikal yağmur ormanlarıyla çevrili; Victoria ise savan ve ormanlık alanda yer alır.",
+      "image_query": "Iguazu rainforest",
+      "source_url": "https://en.wikipedia.org/wiki/Iguazu_Falls",
+      "scene": "yalnızca Reels: etrafındaki doğal yaşam görüntüsü"
+    },
+    {
+      "title": "Ziyaret",
+      "text": "Iguazu’da yürüyüş yolları çok, Victoria’da ise tek bir izleme noktası öne çıkar.",
+      "image_query": "Victoria Falls viewpoint",
+      "source_url": "https://en.wikipedia.org/wiki/Victoria_Falls",
+      "scene": "yalnızca Reels: ziyaretçi bakış açıları"
+    },
+    {
+      "title": "Siz Hangisini Görmek İstersiniz?",
+      "text": "Bu iki muhteşem şelaleden birini seçin ve yorumlarda paylaşın.",
+      "image_query": "waterfall silhouette",
+      "source_url": "https://en.wikipedia.org/wiki/Iguazu_Falls",
+      "scene": "yalnızca Reels: CTA – Yorumlarda tercih edin"
+    }
+  ],
+  "caption": "İki kıta, iki dev şelale, tek bir karşılaştırma! Iguazu’nun tropik kaskları ve Victoria’nın devasa perdesi arasında ne fark var? Detayları kaydırarak keşfedin ve favorinizi yorumda belirtin.",
+  "cta": "Siz hangi şelaleyi tercih edersiniz? Yorumlara yazın.",
+  "hashtags": [
+    "#doğa",
+    "#seyahat",
+    "#bilgi",
+    "#keşfet"
+  ],
+  "summary": "Iguazu ve Victoria şelalelerinin yükseklik, genişlik ve çevre farklarını kısa bir bakışta öğrenin.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Biliyor muydunuz?",
+      "text": "Iguazu, dünyanın en geniş şelale sistemlerinden biridir.",
+      "image_query": "Iguazu aerial",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Tercih?",
+      "text": "Hangisi daha etkileyici?",
+      "options": [
+        "Iguazu",
+        "Victoria"
+      ],
+      "image_query": "waterfall comparison"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Bu akşam Reels!",
+      "text": "Şelalelerin muhteşem görüntülerini kaçırmayın, akşamki videomuzu izleyin.",
+      "image_query": "waterfall sunset",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "Slide 3'teki su debisi karşılaştırması kesin rakam içermediği için düzeltildi; 'Victoria genellikle daha yüksek debiye sahiptir.' ifadesi kaldırıldı ve nötr bir açıklama eklendi."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "comparison",
+  "plan_source": "havuz",
+  "plan_topic": "İki doğa harikası",
+  "credits": [
+    {
+      "provider": "Pixabay",
+      "photographer": "jerzykwpodrozy",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/cataratas-do-igua%C3%A7u-brazil-waterfall-2188922/"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "W. Bulach",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:00_1838_Iguazu_Falls_from_the_Brazilian_side.jpg"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JSC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/iss007e14361"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "europeanspaceagency",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Victoria_Falls_(49653894783).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Falk2",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:J31_048_Warnschild_Weg%C3%BCbergang.jpg"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Foto-Rabe",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/victoria-crowned-pigeon-bird-animal-4486154/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Dylanleagh",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/waterfall-mountains-fog-water-7468593/"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Iguazu_Falls",
+    "https://en.wikipedia.org/wiki/Victoria_Falls"
+  ],
+  "final_caption": "İki kıta, iki dev şelale, tek bir karşılaştırma! Iguazu’nun tropik kaskları ve Victoria’nın devasa perdesi arasında ne fark var? Detayları kaydırarak keşfedin ve favorinizi yorumda belirtin.\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: NASA, Pixabay, Falk2, W. Bulach, europeanspaceagency (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #doğa #seyahat #bilgi #keşfet",
+  "kind": "post",
+  "time": "20:15",
+  "slot": "20:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

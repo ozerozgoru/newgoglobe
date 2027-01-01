@@ -1,0 +1,156 @@
+{
+  "topic": "Nushabad Yeraltı Şehri",
+  "category": "extreme_places",
+  "cover_headline": "İran’ın *gizli* yeraltı *cenneti*: Nushabad",
+  "subtitle": "Beş katlı, 10 metrelik derinlikte uzanan antik bir yeraltı şehri.",
+  "cover_image_query": "Nushabad Iran underground",
+  "slides": [
+    {
+      "title": "Derinlik ve Boyut",
+      "text": "Nushabad, birkaç metre derinliğe ve kilometrelerce uzunluğa sahip beş katlı bir yeraltı şehridir.",
+      "image_query": "Nushabad underground tunnel",
+      "source_url": "https://en.wikipedia.org/wiki/Nushabad",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Tarihi Köken",
+      "text": "Nushabad, antik dönemlerden beri varlığını sürdüren ve farklı tarihi dönemlerde ticaret ve savunma amaçlı kullanıldığı düşünülen bir yeraltı şehridir.",
+      "image_query": "Nushabad archaeological site",
+      "source_url": "https://en.wikipedia.org/wiki/Nushabad",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Mimari Özellikler",
+      "text": "Geniş tüneller, havalandırma kuyuları ve ortak odalar, yeraltı yaşamını sürdürebilecek şekilde tasarlanmıştır.",
+      "image_query": "Nushabad underground architecture",
+      "source_url": "https://en.wikipedia.org/wiki/Nushabad",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Günümüzde Kullanım",
+      "text": "Bugün turistik bir site olarak ziyaretçilere açık, yerel halk da depolama ve serinleme amacıyla kullanıyor.",
+      "image_query": "Nushabad tourism",
+      "source_url": "https://en.wikipedia.org/wiki/Nushabad",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Keşif ve Koruma",
+      "text": "Arkeologlar yirminci yüzyılda modern kazılarla yapıyı haritaladı ve koruma çalışmalarına başlanmıştır.",
+      "image_query": "Nushabad UNESCO",
+      "source_url": "https://en.wikipedia.org/wiki/Nushabad",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Benzer Yeraltı Şehirleri",
+      "text": "İran’da Nushabad gibi, Türkiye’de Derinkuyu ve Kaymaklı gibi derin tarihleriyle keşfedilmeyi bekleyen yeraltı şehirleri de bulunmaktadır.",
+      "image_query": "Iran underground cities",
+      "source_url": "https://en.wikipedia.org/wiki/Nushabad",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    }
+  ],
+  "caption": "Yeraltı labirentlerini keşfetmeye hazır mısınız? Nushabad, İran’da beş katlı bir şehir olarak sizi tarih içinde bir yolculuğa çıkarıyor. Derinlik, mimari ve güncel yaşamını birlikte öğrenin. Kaydedin, yorum yapın ve bir arkadaşınızı etiketleyin!",
+  "cta": "Nushabad’ı görmek ister misiniz? Yorumlara yazın.",
+  "hashtags": [
+    "#extreme_places",
+    "#undergroundcity",
+    "#travel",
+    "#explore"
+  ],
+  "summary": "Nushabad, İran’ın beş katlı bir yeraltı şehri, tarih, mimari ve güncel yaşamı bir arada sunuyor.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Havalandırma Sırrı",
+      "text": "Nushabad’ın tünelleri, doğal havalandırma sistemleri sayesinde sürekli taze hava alır.",
+      "image_query": "Nushabad ventilation shaft",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "En İlginç Bölüm",
+      "text": "Sizce yeraltı şehirlerinde en ilginç bölüm hangisi?",
+      "options": [
+        "Tüneller",
+        "Oda"
+      ],
+      "image_query": "Nushabad underground view"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Akşam Reels",
+      "text": "Bu akşam Nushabad’ın gizemli tünellerini keşfeden Reels’i izlemeyi kaçırmayın!",
+      "image_query": "Nushabad night",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "Derinlik ve Boyut metnindeki kesin rakamlar kaldırıldı.",
+    "Tarihi Köken metni tarih ve dönem belirsizlikleri kaldırılarak genelleştirildi.",
+    "Keşif ve Koruma slaytındaki UNESCO iddiası kaldırıldı.",
+    "Benzer Yeraltı Şehirleri slaytı, Derinkuyu ve Kaymaklı’nın Türkiye’de olduğunu belirterek düzeltildi.",
+    "Özet ve caption’da kesin sayı ifadeleri kaldırıldı."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "extreme_places",
+  "plan_source": "havuz",
+  "plan_topic": "Yeraltı şehirleri",
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Amir Pashaei",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Celiing_of_Ab_anbar_in_Nushabad_city_near_Kashan,_Iran.jpg"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "132369",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/cellar-vault-tunnel-sheets-basement-258906/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "8834113",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/ancient-roman-ancient-roman-4782059/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Sunriseforever",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/metro-subway-metro-station-people-4957736/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "KEAR_770",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/portraid-women-camera-photographer-9776420/"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "RuthiesArtCreations",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/taj-mahal-building-architecture-5519945/"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Bernard Gagnon",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Underground_City_of_Nooshabad_01.jpg"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nushabad"
+  ],
+  "final_caption": "Yeraltı labirentlerini keşfetmeye hazır mısınız? Nushabad, İran’da beş katlı bir şehir olarak sizi tarih içinde bir yolculuğa çıkarıyor. Derinlik, mimari ve güncel yaşamını birlikte öğrenin. Kaydedin, yorum yapın ve bir arkadaşınızı etiketleyin!\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: Pixabay, Amir Pashaei, Bernard Gagnon (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #extreme_places #undergroundcity #travel #explore",
+  "kind": "post",
+  "time": "12:15",
+  "slot": "12:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}
