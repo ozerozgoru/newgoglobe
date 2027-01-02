@@ -1,0 +1,25 @@
+{
+  "kind": "story",
+  "time": "16:15",
+  "story_type": "etkilesim",
+  "story": {
+    "time": "16:15",
+    "type": "etkilesim",
+    "title": "Hangisi daha yenilikçi?",
+    "text": "Seoul'un veri yönetimi vs Barcelona'nın yeşil altyapısı",
+    "options": [
+      "Seoul",
+      "Barcelona"
+    ],
+    "image_query": "Seoul vs Barcelona comparison"
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "viarami",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/bar-restaurant-shield-night-life-5475279/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Seoul vs Barcelona Akıllı Şehir"
+}

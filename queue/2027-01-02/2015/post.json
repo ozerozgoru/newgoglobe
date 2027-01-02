@@ -1,0 +1,127 @@
+{
+  "topic": "Seoul vs Barcelona Akıllı Şehir",
+  "category": "comparison",
+  "cover_headline": "*Akıllı* Şehirler: Seoul vs Barcelona",
+  "subtitle": "İki kültür, iki vizyon: akıllı şehirde yenilikler",
+  "cover_image_query": "Seoul Barcelona skyline",
+  "slides": [
+    {
+      "title": "Veriyle Yönetim",
+      "text": "Seoul, geniş sensör ağıyla trafiği anlık izliyor.",
+      "image_query": "Seoul smart traffic",
+      "source_url": "https://en.wikipedia.org/wiki/Seoul",
+      "scene": "yalnızca Reels: şehir trafiği sensörleri görüntüsü"
+    },
+    {
+      "title": "Yeşil Altyapı",
+      "text": "Barcelona, akıllı aydınlatmayla enerji tasarrufu sağlıyor.",
+      "image_query": "Barcelona smart lighting",
+      "source_url": "https://en.wikipedia.org/wiki/Barcelona",
+      "scene": "yalnızca Reels: sokak lambaları ve yeşil alanlar"
+    },
+    {
+      "title": "Dijital Katılım",
+      "text": "Seoul, mobil uygulama ile vatandaş geri bildirimini topluyor.",
+      "image_query": "Seoul citizen app",
+      "source_url": "https://en.wikipedia.org/wiki/Seoul",
+      "scene": "yalnızca Reels: akıllı telefon ekranı şehir hizmetleri"
+    },
+    {
+      "title": "Sürdürülebilir Ulaşım",
+      "text": "Barcelona, bisiklet paylaşım sistemini akıllı platforma bağladı.",
+      "image_query": "Barcelona bike sharing",
+      "source_url": "https://en.wikipedia.org/wiki/Barcelona",
+      "scene": "yalnızca Reels: bisiklet istasyonları ve harita"
+    }
+  ],
+  "caption": "Şehirlerin geleceği burada şekilleniyor! Seoul ve Barcelona, akıllı çözümlerle yaşamı kolaylaştırıyor. Hangi uygulama sizin şehrinizde eksik? Kaydedin, yorum yapın ve bir arkadaşınızı etiketleyin.",
+  "cta": "Siz hangi şehrin akıllı çözümlerini tercih edersiniz? Yorumlara yazın.",
+  "hashtags": [
+    "#smartcity",
+    "#Seoul",
+    "#Barcelona",
+    "#comparison"
+  ],
+  "summary": "Seoul ve Barcelona, akıllı şehirde farklı yaklaşımlarla öne çıkıyor.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Bilgi: Sensör Şehri",
+      "text": "Seoul, sensör ağıyla trafik akışını ölçüyor.",
+      "image_query": "Seoul sensor network",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Hangisi daha yenilikçi?",
+      "text": "Seoul'un veri yönetimi vs Barcelona'nın yeşil altyapısı",
+      "options": [
+        "Seoul",
+        "Barcelona"
+      ],
+      "image_query": "Seoul vs Barcelona comparison"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Bu akşam Reels",
+      "text": "Akıllı şehirlerin sırlarını keşfetmek için Reels'ı kaçırmayın!",
+      "image_query": "Smart city night skyline",
+      "options": []
+    }
+  ],
+  "format": "reel",
+  "review_notes": [
+    "\"Bilgi: Sensör Şehri\" hikâyesindeki \"her 100 metrede bir\" ifadesi kesin doğrulanamadığı için sayı çıkarıldı ve metin \"Seoul, sensör ağıyla trafik akışını ölçüyor.\" olarak değiştirildi."
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "comparison",
+  "plan_source": "havuz",
+  "plan_topic": "İki şehir",
+  "credits": [
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "bongs Lee from Seoul, South Korea",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Barcelona_2016_(33890436195).jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Wikiwater2020",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Seoul_Smart_Shelter_outside.jpg"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "Antonio_Cansino",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/el-born-alley-village-old-town-5301517/"
+    },
+    {
+      "provider": "NASA",
+      "photographer": "JSC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/iss038e038300"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Pere prlpz",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bed_%26_Bike_Barcelona.jpg"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Barcelona",
+    "https://en.wikipedia.org/wiki/Seoul"
+  ],
+  "final_caption": "Şehirlerin geleceği burada şekilleniyor! Seoul ve Barcelona, akıllı çözümlerle yaşamı kolaylaştırıyor. Hangi uygulama sizin şehrinizde eksik? Kaydedin, yorum yapın ve bir arkadaşınızı etiketleyin.\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: NASA, Pixabay, Pere prlpz, Wikiwater2020, bongs Lee from Seoul, South Korea (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #smartcity #Seoul #Barcelona #comparison",
+  "kind": "post",
+  "time": "20:15",
+  "slot": "20:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

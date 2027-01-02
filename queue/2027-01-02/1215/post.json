@@ -1,0 +1,130 @@
+{
+  "topic": "Salar de Uyuni Tuhaflıkları",
+  "category": "listicle",
+  "cover_headline": "Salar de Uyuni'nin Tuhaf Özellikleri",
+  "subtitle": "Bu dev tuz düzlükte doğa nasıl şaşırtıcı oyunlar oynar?",
+  "cover_image_query": "Salar de Uyuni",
+  "slides": [
+    {
+      "title": "Devasa Tuz Gölü ve Doğal Ayna",
+      "text": "Salar de Uyuni, ince su tabakasıyla gökyüzünü yansıtan doğal bir ayna gibi davranır.",
+      "image_query": "Salar de Uyuni salt flat",
+      "source_url": "https://en.wikipedia.org/wiki/Salar_de_Uyuni",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Yağmurda Gökyüzü Yansımaları",
+      "text": "Yağmur sonrası göl yüzeyi, gökyüzünün tam bir yansımasını sunar; fotoğrafçılar bu anı “gökyüzü göleti” olarak adlandırır.",
+      "image_query": "Uyuni mirror lake",
+      "source_url": "https://en.wikipedia.org/wiki/Salar_de_Uyuni",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "İncahuasi: Kaktüs Adası",
+      "text": "Salar de Uyuni’nin ortasındaki incahuasi adası, dev kaktüslerle kaplı ve ziyaretçilere tuz çölü içinde yeşil bir vaha sunar.",
+      "image_query": "Incahuasi island Uyuni",
+      "source_url": "https://en.wikipedia.org/wiki/Salar_de_Uyuni",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    },
+    {
+      "title": "Lityum Zengini Tuz Kristalleri",
+      "text": "Bu dev tuz tabakası, büyük bir lityum rezervine sahiptir; geleceğin pil teknolojisi burada önemli bir rol oynayabilir.",
+      "image_query": "Uyuni lithium salt",
+      "source_url": "https://en.wikipedia.org/wiki/Salar_de_Uyuni",
+      "scene": "yalnızca Reels: görüntü tarifi"
+    }
+  ],
+  "caption": "Salar de Uyuni, doğanın şaşırtıcı aynası! Bu dev tuz çölünde gökyüzü, kaktüs adaları ve lityum zengini kristaller bir arada. Kaydedin, yorum yapın ve bu eşsiz manzarayı paylaşın.",
+  "cta": "Sizce hangisi en büyüleyici? Yorumlara yazın.",
+  "hashtags": [
+    "#doğa",
+    "#seyahat",
+    "#bilgi",
+    "#keşfet"
+  ],
+  "summary": "Salar de Uyuni, devasa tuz düzlüğü olarak aynalı yüzeyi, kaktüs adası ve lityum rezervleriyle doğanın tuhaf yönlerini gözler önüne seriyor.",
+  "stories": [
+    {
+      "time": "09:15",
+      "type": "bilgi",
+      "title": "Biliyor muydunuz?",
+      "text": "Salar de Uyuni, yağmur sonrası yüzeyi bir ayna gibi gökyüzünü yansıtarak fotoğrafçılara eşsiz bir sahne sunar.",
+      "image_query": "Salar de Uyuni mirror",
+      "options": []
+    },
+    {
+      "time": "16:15",
+      "type": "etkilesim",
+      "title": "Siz Hangisini Tercih Edersiniz?",
+      "text": "Salar de Uyuni’de yürümek mi, yoksa aynalı gölde fotoğraf çekmek mi?",
+      "options": [
+        "Yürümek",
+        "Fotoğraf"
+      ],
+      "image_query": "Salar de Uyuni tourists"
+    },
+    {
+      "time": "21:15",
+      "type": "tanitim",
+      "title": "Bu Akşamki Reels’i Kaçırmayın!",
+      "text": "Salar de Uyuni’nin tuhaf özelliklerini keşfetmek için akşam 20:00’deki Reels’imize göz atın.",
+      "image_query": "Salar de Uyuni sunset",
+      "options": []
+    }
+  ],
+  "format": "carousel",
+  "review_notes": [
+    "Cover headline number removed",
+    "Slide 1 text revised to avoid inaccurate claim about being world’s largest salt lake",
+    "Slide 4 text revised to avoid claiming world’s largest lithium reserve",
+    "Summary updated to remove inaccurate largest lake claim",
+    "Story 3 text number removed"
+  ],
+  "reject": false,
+  "cover_ai_prompt": null,
+  "pillar": "listicle",
+  "plan_source": "havuz",
+  "plan_topic": "Doğadaki tuhaflıklar",
+  "credits": [
+    {
+      "provider": "NASA",
+      "photographer": "JSC",
+      "license": "Public domain",
+      "url": "https://images.nasa.gov/details/iss074e0796207"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Luca Galuzzi ( Lucag ), edit by Trialsan",
+      "license": "CC BY-SA 2.5",
+      "url": "https://commons.wikimedia.org/wiki/File:Piles_of_Salt_Salar_de_Uyuni_Bolivia_Luca_Galuzzi_2006_a.jpg"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "MODIS Land Rapid Response Team, NASA GSF",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:Water_in_Uyuni_Salt_Pan_(MODIS_2022-02-22).jpg"
+    },
+    {
+      "provider": "Pixabay",
+      "photographer": "oscarwcastillo",
+      "license": "Pixabay License",
+      "url": "https://pixabay.com/photos/salar-uyuni-fish-island-salt-cactus-772710/"
+    },
+    {
+      "provider": "Wikimedia Commons",
+      "photographer": "Oton Barros (DSR/OBT/INPE), Coordenação-",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Lithium_mine_at_Bolivia%C2%B4s_Uyuni_Salt_Flat,_on_a_CBERS4_MUX_yesterday%C2%B4s_image.jpg"
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Salar_de_Uyuni"
+  ],
+  "final_caption": "Salar de Uyuni, doğanın şaşırtıcı aynası! Bu dev tuz çölünde gökyüzü, kaktüs adaları ve lityum zengini kristaller bir arada. Kaydedin, yorum yapın ve bu eşsiz manzarayı paylaşın.\n\nHer gün dünyadan yeni bir merak: @newgoglobe\n\nFotoğraf: NASA, Pixabay, Luca Galuzzi ( Lucag ), edit by Trialsan, MODIS Land Rapid Response Team, NASA GSF, Oton Barros (DSR/OBT/INPE), Coordenação- (Wikimedia Commons).\nKaynak: en.wikipedia.org\n\n#newgoglobe #doğa #seyahat #bilgi #keşfet",
+  "kind": "post",
+  "time": "12:15",
+  "slot": "12:15",
+  "approved": true,
+  "instagram": null,
+  "ai_generated": false
+}

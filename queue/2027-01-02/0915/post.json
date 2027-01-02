@@ -1,0 +1,22 @@
+{
+  "kind": "story",
+  "time": "09:15",
+  "story_type": "bilgi",
+  "story": {
+    "time": "09:15",
+    "type": "bilgi",
+    "title": "Bilgi: Sensör Şehri",
+    "text": "Seoul, sensör ağıyla trafik akışını ölçüyor.",
+    "image_query": "Seoul sensor network",
+    "options": []
+  },
+  "credit": {
+    "provider": "Pixabay",
+    "photographer": "yujeong_Huh",
+    "license": "Pixabay License",
+    "url": "https://pixabay.com/photos/gyeongbok-palace-gyeongbokgung-palace-6854763/"
+  },
+  "approved": true,
+  "instagram": null,
+  "topic": "Seoul vs Barcelona Akıllı Şehir"
+}

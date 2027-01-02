@@ -358,5 +358,19 @@
     "category": "comparison",
     "format": "reel",
     "opening": "İki kıta, iki dev şelale, tek bir karşılaştırma!"
+  },
+  {
+    "date": "2027-01-02",
+    "topic": "Salar de Uyuni Tuhaflıkları",
+    "category": "listicle",
+    "format": "carousel",
+    "opening": "Salar de Uyuni, doğanın şaşırtıcı aynası!"
+  },
+  {
+    "date": "2027-01-02",
+    "topic": "Seoul vs Barcelona Akıllı Şehir",
+    "category": "comparison",
+    "format": "reel",
+    "opening": "Şehirlerin geleceği burada şekilleniyor!"
   }
 ]
